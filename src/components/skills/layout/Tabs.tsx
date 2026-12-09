@@ -40,10 +40,13 @@ export default function Tabs() {
     items-center
     overflow-x-auto
     border-b
-    border-[#2B2B2B]
-    bg-[#252526]
+    border-slate-200
+    bg-[#f3f3f3]
     scrollbar-thin
-    scrollbar-thumb-[#3A3A3A]
+    scrollbar-thumb-slate-300
+    dark:border-[#2B2B2B]
+    dark:bg-[#252526]
+    dark:scrollbar-thumb-[#3A3A3A]
   "
 >
       <AnimatePresence initial={false}>
@@ -74,12 +77,12 @@ export default function Tabs() {
               onClick={() => setActiveTab(tab.id)}
               className={`group relative flex h-full min-w-[130px]
 sm:min-w-[150px]
-md:min-w-[180px] cursor-pointer items-center gap-2 border-r border-[#2B2B2B] px-4 transition-all
+md:min-w-[180px] cursor-pointer items-center gap-2 border-r border-slate-200 px-4 transition-all dark:border-[#2B2B2B]
 
 ${
   active
-    ? "bg-[#1E1E1E] text-white"
-    : "bg-[#2D2D2D] text-[#B8B8B8] hover:bg-[#333333]"
+    ? "bg-white font-medium text-slate-900 dark:bg-[#1E1E1E] dark:text-white"
+    : "bg-[#ececec] text-slate-600 hover:bg-slate-200/70 dark:bg-[#2D2D2D] dark:text-[#B8B8B8] dark:hover:bg-[#333333]"
 }`}
             >
               {/* ==========================================
@@ -99,10 +102,10 @@ ${
 
               <Icon
                 size={14}
-                color={
+                className={
                   active
-                    ? "#4FC1FF"
-                    : "#7EBAFF"
+                    ? "text-[#007ACC] dark:text-[#4FC1FF]"
+                    : "text-blue-500 dark:text-[#7EBAFF]"
                 }
               />
 
@@ -126,7 +129,7 @@ ${
               =========================================== */}
 
               {isDirty(tab.id) && (
-                <div className="h-2 w-2 rounded-full bg-white" />
+                <div className="h-2 w-2 rounded-full bg-slate-700 dark:bg-white" />
               )}
 
               {/* ==========================================
@@ -136,7 +139,7 @@ ${
               {isPinned(tab.id) && (
                 <Pin
                   size={13}
-                  className="text-[#8E8E8E]"
+                  className="text-slate-400 dark:text-[#8E8E8E]"
                 />
               )}
 
@@ -158,7 +161,8 @@ opacity-100
 sm:opacity-0
 transition
 sm:group-hover:opacity-100
-hover:bg-[#3E3E42]
+hover:bg-slate-200
+dark:hover:bg-[#3E3E42]
 "                >
                   <X size={14} />
                 </button>

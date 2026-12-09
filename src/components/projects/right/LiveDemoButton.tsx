@@ -35,16 +35,22 @@ export function LiveDemoButton() {
           overflow-hidden
           rounded-xl
           bg-gradient-to-r
-          from-cyan-300
-          via-cyan-300
-          to-cyan-400
+          from-blue-600
+          via-indigo-600
+          to-violet-600
           font-medium
-          text-black
+          text-white
           shadow-lg
-          shadow-black-500/20
+          shadow-blue-600/25
           transition-all
           duration-300
-          hover:shadow-black-500/40
+          hover:shadow-blue-600/40
+          dark:from-cyan-300
+          dark:via-cyan-300
+          dark:to-cyan-400
+          dark:text-black
+          dark:shadow-cyan-500/20
+          dark:hover:shadow-cyan-500/40
         "
       >
         {/* Hover Glow */}

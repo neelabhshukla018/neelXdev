@@ -22,12 +22,14 @@ const CommandSidebar = ({
         w-full
         flex-col
         border-b
-        border-[#30363d]
-        bg-[#0d1117]
+        border-slate-200
+        bg-slate-50/90
         lg:w-[280px]
         lg:border-b-0
         lg:border-r
         xl:w-[300px]
+        dark:border-[#30363d]
+        dark:bg-[#0d1117]
       "
     >
       {/* Header */}
@@ -48,13 +50,13 @@ const CommandSidebar = ({
       </div>
 
       {/* Footer */}
-      <div className="border-t border-[#30363d] px-5 py-4">
-        <div className="font-mono text-xs text-gray-500">
+      <div className="border-t border-slate-200 px-5 py-4 dark:border-[#30363d]">
+        <div className="font-mono text-xs text-slate-500 dark:text-gray-500">
           <p>Portfolio v2.0.0</p>
 
           <div className="mt-2 flex items-center gap-2">
-            <span className="h-2 w-2 rounded-full bg-[#3FB950]" />
-            <span className="text-[#3FB950]">
+            <span className="h-2 w-2 rounded-full bg-emerald-600 dark:bg-[#3FB950]" />
+            <span className="text-emerald-700 dark:text-[#3FB950]">
               Terminal Ready
             </span>
           </div>

@@ -24,9 +24,16 @@ export default function Navbar() {
           z-[999]
           h-20
           border-b
-          border-white/10
-          bg-[#09090b]/80
+          border-slate-200/80
+          bg-white/80
           backdrop-blur-2xl
+          shadow-sm
+          shadow-slate-900/[0.03]
+          transition-colors
+          duration-300
+          dark:border-white/10
+          dark:bg-[#05070d]/80
+          dark:shadow-none
         "
       >
         <div
@@ -57,18 +64,26 @@ export default function Navbar() {
 
             <button
               onClick={() => setMobileOpen(!mobileOpen)}
+              aria-label={mobileOpen ? "Close menu" : "Open menu"}
               className="
                 flex
-                h-10
-                w-10
+                h-11
+                w-11
                 items-center
                 justify-center
-                rounded-xl
+                rounded-2xl
                 border
-                border-white/10
-                bg-white/5
+                border-slate-200/80
+                bg-white/75
+                text-slate-700
+                shadow-sm
                 transition-all
-                hover:bg-white/10
+                hover:bg-slate-100
+                dark:border-white/10
+                dark:bg-white/5
+                dark:text-zinc-200
+                dark:shadow-none
+                dark:hover:bg-white/10
               "
             >
               {mobileOpen ? <X size={20} /> : <Menu size={20} />}
@@ -105,15 +120,15 @@ export default function Navbar() {
             mx-4
             rounded-2xl
             border
-            border-white/10
-
-            bg-[#09090b]/95
+            border-slate-200/90
+            bg-white/95
             backdrop-blur-3xl
-
             shadow-2xl
-            shadow-black/50
-
+            shadow-slate-900/10
             overflow-hidden
+            dark:border-white/10
+            dark:bg-[#09090b]/95
+            dark:shadow-black/50
           "
         >
           <nav className="flex flex-col p-4">
@@ -128,10 +143,12 @@ export default function Navbar() {
                   py-3
                   text-base
                   font-medium
-                  text-white
+                  text-slate-800
                   transition-all
-
-                  hover:bg-white/10
+                  hover:bg-slate-100
+                  hover:text-slate-950
+                  dark:text-white
+                  dark:hover:bg-white/10
                 "
               >
                 {item.label}
@@ -139,7 +156,7 @@ export default function Navbar() {
             ))}
           </nav>
 
-          <div className="border-t border-white/10 p-4">
+          <div className="border-t border-slate-200/80 p-4 dark:border-white/10">
             <SocialLinks />
           </div>
         </div>

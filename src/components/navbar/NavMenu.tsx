@@ -18,10 +18,14 @@ export default function NavMenu() {
           gap-2
           rounded-2xl
           border
-          border-white/10
-          bg-white/5
-          p-2
+          border-slate-200/80
+          bg-slate-100/80
+          p-1.5
+          shadow-sm
           backdrop-blur-xl
+          dark:border-white/10
+          dark:bg-white/5
+          dark:shadow-none
         "
       >
         {navItems.map((item) => (
@@ -32,6 +36,7 @@ export default function NavMenu() {
               className={clsx(
                 `
                   relative
+                  inline-block
                   rounded-xl
                   px-5
                   py-2.5
@@ -42,18 +47,24 @@ export default function NavMenu() {
                 `,
                 active === item.href
                   ? `
-                      bg-slate-400
-                      text-black
-                      shadow-lg
-                      
+                      bg-slate-900
+                      text-white
+                      shadow-md
+                      shadow-slate-900/15
+                      dark:bg-white
+                      dark:text-zinc-950
+                      dark:shadow-white/15
                     `
                   : `
-                      text-zinc-300
+                      text-slate-600
                       hover:-translate-y-0.5
-                      hover:bg-white/5
-                      hover:text-white
-                      hover:shadow-md
-                      hover:shadow-white/5
+                      hover:bg-white/90
+                      hover:text-slate-950
+                      hover:shadow-sm
+                      dark:text-zinc-300
+                      dark:hover:bg-white/10
+                      dark:hover:text-white
+                      dark:hover:shadow-white/5
                     `
               )}
             >

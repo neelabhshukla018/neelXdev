@@ -41,7 +41,7 @@ export default function BottomPanel() {
 
   return (
     <div
-      className={`border-t border-[#2B2B2B] bg-[#181818] transition-all duration-300 ${
+      className={`border-t border-slate-200 bg-[#f8f8f8] transition-all duration-300 dark:border-[#2B2B2B] dark:bg-[#181818] ${
        terminalOpen
   ? "h-[220px] sm:h-[250px] lg:h-[280px]"
   : "h-10"
@@ -58,9 +58,10 @@ h-10
 items-center
 justify-between
 border-b
-border-[#2B2B2B]
+border-slate-200
 px-2
 sm:px-4
+dark:border-[#2B2B2B]
 "
 >  
         {/* Tabs */}
@@ -73,7 +74,7 @@ gap-3
 sm:gap-5
 "
 >
-          <button className="flex items-center gap-2 border-b-2 border-[#007ACC] pb-1 text-xs font-semibold uppercase tracking-wide text-white">
+          <button className="flex items-center gap-2 border-b-2 border-[#007ACC] pb-1 text-xs font-semibold uppercase tracking-wide text-slate-900 dark:text-white">
             <Terminal size={14} />
             Terminal
           </button>
@@ -87,8 +88,10 @@ sm:gap-5
       text-xs
       uppercase
       tracking-wide
-      text-[#8A8A8A]
-      hover:text-white
+      text-slate-500
+      hover:text-slate-900
+      dark:text-[#8A8A8A]
+      dark:hover:text-white
     "
   >
     <AlertCircle size={14} />
@@ -105,8 +108,10 @@ sm:gap-5
       text-xs
       uppercase
       tracking-wide
-      text-[#8A8A8A]
-      hover:text-white
+      text-slate-500
+      hover:text-slate-900
+      dark:text-[#8A8A8A]
+      dark:hover:text-white
     "
   >
     <FileText size={14} />
@@ -120,14 +125,14 @@ sm:gap-5
         <div className="flex items-center gap-2">
           <button
             onClick={clearHistory}
-            className="rounded p-1.5 text-[#8A8A8A] transition hover:bg-[#2A2D2E] hover:text-white"
+            className="rounded p-1.5 text-slate-500 transition hover:bg-slate-200/80 hover:text-slate-900 dark:text-[#8A8A8A] dark:hover:bg-[#2A2D2E] dark:hover:text-white"
           >
             <Trash2 size={15} />
           </button>
 
           <button
             onClick={toggleTerminal}
-            className="rounded p-1.5 text-[#8A8A8A] transition hover:bg-[#2A2D2E] hover:text-white"
+            className="rounded p-1.5 text-slate-500 transition hover:bg-slate-200/80 hover:text-slate-900 dark:text-[#8A8A8A] dark:hover:bg-[#2A2D2E] dark:hover:text-white"
           >
             {terminalOpen ? (
               <ChevronDown size={16} />
@@ -143,7 +148,7 @@ sm:gap-5
       ====================================================== */}
 
       {terminalOpen && (
-        <div className="flex h-[calc(100%-40px)] flex-col">
+        <div className="flex h-[calc(100%-40px)] flex-col bg-white dark:bg-[#181818]">
           {/* History */}
 
           <div className="flex-1 overflow-y-auto px-5 py-4 font-mono text-[14px]">
@@ -155,11 +160,11 @@ sm:gap-5
                 {/* Command */}
 
                 <div className="flex items-center gap-2">
-                  <span className="text-[#4CAF50]">
+                  <span className="font-semibold text-emerald-700 dark:font-normal dark:text-[#4CAF50]">
                     {prompt}
                   </span>
 
-                  <span className="text-white">
+                  <span className="text-slate-900 dark:text-white">
                     {entry.command}
                   </span>
                 </div>
@@ -171,7 +176,7 @@ sm:gap-5
                     (line, index) => (
                       <div
                         key={index}
-                        className="text-[#BDBDBD]"
+                        className="text-slate-600 dark:text-[#BDBDBD]"
                       >
                         {line}
                       </div>
@@ -192,10 +197,10 @@ sm:gap-5
 
               executeCommand(currentCommand);
             }}
-            className="border-t border-[#2B2B2B] px-5 py-3"
+            className="border-t border-slate-200 px-5 py-3 dark:border-[#2B2B2B]"
           >
             <div className="flex items-center gap-3 font-mono text-[14px]">
-              <span className="whitespace-nowrap text-[#4CAF50]">
+              <span className="whitespace-nowrap font-semibold text-emerald-700 dark:font-normal dark:text-[#4CAF50]">
                 {prompt}
               </span>
 
@@ -209,7 +214,7 @@ sm:gap-5
                   )
                 }
                 placeholder="Type a command..."
-                className="flex-1 bg-transparent text-white outline-none placeholder:text-[#6B6B6B]"
+                className="flex-1 bg-transparent text-slate-900 outline-none placeholder:text-slate-400 dark:text-white dark:placeholder:text-[#6B6B6B]"
               />
             </div>
           </form>

@@ -44,12 +44,17 @@ export function ContactInfo() {
               gap-4
               rounded-xl
               border
-              border-border/50
-              bg-background/40
+              border-slate-200/90
+              bg-slate-50/80
               p-4
               backdrop-blur-md
               transition-colors
-              hover:border-primary/30
+              hover:border-blue-500/40
+              hover:bg-white
+              dark:border-white/10
+              dark:bg-white/[0.04]
+              dark:hover:border-blue-500/40
+              dark:hover:bg-white/[0.07]
             "
           >
             {/* Icon */}

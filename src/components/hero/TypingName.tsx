@@ -55,7 +55,7 @@ export default function TypingName() {
           𝕊𝕙𝕦𝕜𝕝𝕒
         </span>
 
-        <span className="ml-2 inline-block animate-blink text-blue-500">
+        <span className="ml-2 inline-block animate-blink text-blue-600 dark:text-blue-500">
           |
         </span>
       </motion.h1>

@@ -50,21 +50,33 @@ export default function HeroButtons() {
             gap-3
             rounded-2xl
 
-            bg-slate-400
+            bg-gradient-to-r
+            from-slate-900
+            to-slate-800
+            text-white
 
             px-7
             py-4
 
             font-semibold
-            text-black
 
             shadow-lg
-            shadow-blue-500/30
+            shadow-slate-900/20
 
             transition-all
             duration-300
 
-            hover:shadow-blue-500/50
+            hover:from-blue-600
+            hover:to-indigo-600
+            hover:shadow-blue-600/30
+
+            dark:from-white
+            dark:to-zinc-100
+            dark:text-zinc-950
+            dark:shadow-blue-500/20
+            dark:hover:from-blue-400
+            dark:hover:to-cyan-300
+            dark:hover:shadow-cyan-400/30
 
             sm:w-auto
           "
@@ -104,9 +116,10 @@ export default function HeroButtons() {
             rounded-2xl
 
             border
-            border-white/10
-
-            bg-white/5
+            border-slate-200/90
+            bg-white/80
+            text-slate-900
+            shadow-sm
 
             px-7
             py-4
@@ -119,9 +132,19 @@ export default function HeroButtons() {
             duration-300
 
             hover:border-blue-500/40
-            hover:bg-blue-500/10
+            hover:bg-blue-50
+            hover:text-blue-700
             hover:shadow-lg
-            hover:shadow-blue-500/20
+            hover:shadow-blue-500/15
+
+            dark:border-white/10
+            dark:bg-white/5
+            dark:text-white
+            dark:shadow-none
+            dark:hover:border-blue-500/40
+            dark:hover:bg-blue-500/10
+            dark:hover:text-white
+            dark:hover:shadow-blue-500/20
 
             sm:w-auto
           "

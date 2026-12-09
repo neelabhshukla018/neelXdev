@@ -39,15 +39,20 @@ export function SubmitButton({
 
         rounded-xl
 
-        bg-indigo-500
+        bg-gradient-to-r
+        from-blue-600
+        to-indigo-600
         text-white
+
+        shadow-lg
+        shadow-blue-600/20
 
         transition-all
         duration-200
 
-        hover:bg-indigo-600
-        hover:shadow-lg
-        hover:shadow-indigo-500/25
+        hover:from-blue-500
+        hover:to-indigo-500
+        hover:shadow-blue-500/30
 
         disabled:pointer-events-none
         disabled:opacity-60

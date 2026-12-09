@@ -14,10 +14,12 @@ export function WindowHeader() {
         items-center
         justify-between
         border-b
-        border-white/10
-        bg-zinc-950/90
+        border-slate-200/90
+        bg-slate-100/90
         px-5
         py-3
+        dark:border-white/10
+        dark:bg-zinc-950/90
       "
     >
       {/* macOS Controls */}
@@ -60,7 +62,8 @@ export function WindowHeader() {
           text-sm
           font-medium
           tracking-wide
-          text-zinc-300
+          text-slate-700
+          dark:text-zinc-300
         "
       >
         {activeProject.title}.app

@@ -14,9 +14,9 @@ export default function HeroRight() {
     >
       {/* Ambient Glow */}
 
-      <div className="absolute right-0 top-10 h-96 w-96 rounded-full bg-cyan-500/10 blur-[160px]" />
+      <div className="absolute right-0 top-10 h-96 w-96 rounded-full bg-sky-400/20 blur-[160px] dark:bg-cyan-500/10" />
 
-      <div className="absolute bottom-0 left-0 h-96 w-96 rounded-full bg-violet-500/10 blur-[160px]" />
+      <div className="absolute bottom-0 left-0 h-96 w-96 rounded-full bg-violet-400/15 blur-[160px] dark:bg-violet-500/10" />
 
       {/* Desktop Only */}
 

@@ -85,9 +85,10 @@ export function TextAreaField({
 
             "rounded-xl",
             "border",
-            "border-border/60",
+            "border-slate-200/90 dark:border-white/10",
 
-            "bg-background/50",
+            "bg-slate-50/80 dark:bg-white/[0.04]",
+            "text-slate-900 dark:text-white",
             "backdrop-blur-md",
 
             "p-4",
@@ -97,11 +98,12 @@ export function TextAreaField({
             "transition-all",
             "duration-300",
 
-            "placeholder:text-muted-foreground/50",
+            "placeholder:text-slate-400 dark:placeholder:text-zinc-500",
 
-            "focus:border-primary",
+            "focus:border-blue-600 dark:focus:border-blue-500",
+            "focus:bg-white dark:focus:bg-white/[0.06]",
             "focus:ring-2",
-            "focus:ring-primary/20",
+            "focus:ring-blue-500/20",
             "focus:outline-none",
 
             error &&

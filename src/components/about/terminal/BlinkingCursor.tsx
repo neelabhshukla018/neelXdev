@@ -19,7 +19,7 @@ const BlinkingCursor = ({
         repeat: Infinity,
         ease: "easeInOut",
       }}
-      className={`inline-block h-5 w-[9px] rounded-sm bg-[#3FB950] align-middle ${className}`}
+      className={`inline-block h-5 w-[9px] rounded-sm bg-emerald-600 dark:bg-[#3FB950] align-middle ${className}`}
     />
   );
 };

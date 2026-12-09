@@ -47,7 +47,7 @@ export default function HeroLeft() {
 
           rounded-full
           border
-          border-blue-500/20
+          border-blue-600/20
           bg-blue-500/10
 
           px-4
@@ -55,12 +55,15 @@ export default function HeroLeft() {
 
           backdrop-blur-xl
 
+          dark:border-blue-500/25
+          dark:bg-blue-500/10
+
           sm:px-5
         "
       >
-        <span className="h-2.5 w-2.5 animate-pulse rounded-full bg-green-400" />
+        <span className="h-2.5 w-2.5 animate-pulse rounded-full bg-emerald-500 dark:bg-green-400" />
 
-        <span className="text-xs font-medium text-blue-400 sm:text-sm">
+        <span className="text-xs font-medium text-blue-700 dark:text-blue-400 sm:text-sm">
           Open to Internships • Freelance • Full-Time
         </span>
       </div>
@@ -91,22 +94,22 @@ export default function HeroLeft() {
       >
         {/* Location */}
 
-        <div className="flex items-center gap-2 text-sm text-zinc-400 sm:text-base">
-          <MapPin size={18} />
+        <div className="flex items-center gap-2 text-sm text-slate-600 dark:text-zinc-400 sm:text-base">
+          <MapPin size={18} className="text-slate-500 dark:text-zinc-400" />
           <span>Lucknow, India</span>
         </div>
 
         {/* Education */}
 
-        <div className="flex items-center gap-2 text-sm text-zinc-400 sm:text-base">
-          <GraduationCap size={18} />
+        <div className="flex items-center gap-2 text-sm text-slate-600 dark:text-zinc-400 sm:text-base">
+          <GraduationCap size={18} className="text-slate-500 dark:text-zinc-400" />
           <span>B.Tech CSE • SRMU</span>
         </div>
 
         {/* Internship */}
 
-        <div className="flex items-center gap-2 text-sm text-zinc-400 sm:text-base">
-          <Briefcase size={18} />
+        <div className="flex items-center gap-2 text-sm text-slate-600 dark:text-zinc-400 sm:text-base">
+          <Briefcase size={18} className="text-slate-500 dark:text-zinc-400" />
 
           <span>
             Full Stack Intern @{" "}
@@ -116,11 +119,13 @@ export default function HeroLeft() {
               rel="noopener noreferrer"
               className="
                 font-medium
-                text-blue-400
+                text-blue-600
                 transition-all
                 duration-300
-                hover:text-cyan-400
+                hover:text-indigo-600
                 hover:underline
+                dark:text-blue-400
+                dark:hover:text-cyan-400
               "
             >
               IITianCraft
@@ -130,7 +135,7 @@ export default function HeroLeft() {
 
         {/* Current Work */}
 
-        <div className="flex items-center gap-2 text-sm text-green-400 sm:text-base">
+        <div className="flex items-center gap-2 text-sm text-emerald-700 dark:text-green-400 sm:text-base">
           <Sparkles size={18} />
 
           <span>

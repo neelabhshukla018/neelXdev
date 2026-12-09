@@ -71,7 +71,7 @@ export function ProjectSection() {
                 inline-flex
                 rounded-full
                 border
-                border-blue-500/20
+                border-blue-600/20
                 bg-blue-500/10
                 px-4
                 py-1.5
@@ -79,7 +79,9 @@ export function ProjectSection() {
                 font-semibold
                 uppercase
                 tracking-[0.25em]
-                text-blue-400
+                text-blue-700
+                dark:border-blue-500/20
+                dark:text-blue-400
               "
             >
               Portfolio
@@ -91,7 +93,8 @@ export function ProjectSection() {
                 text-4xl
                 font-bold
                 tracking-tight
-                text-white
+                text-slate-900
+                dark:text-white
                 sm:text-5xl
                 lg:text-6xl
               "
@@ -106,7 +109,8 @@ export function ProjectSection() {
                 max-w-3xl
                 text-base
                 leading-8
-                text-zinc-400
+                text-slate-600
+                dark:text-zinc-400
                 sm:text-lg
               "
             >

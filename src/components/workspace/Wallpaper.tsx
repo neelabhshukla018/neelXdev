@@ -24,11 +24,13 @@ export default function Wallpaper() {
   }, []);
 
   return (
-    <div className="absolute inset-0 overflow-hidden bg-[#0f0b1d]">
-      {/* ... keep your glow, mountains, horizon exactly the same ... */}
+    <div className="absolute inset-0 overflow-hidden bg-gradient-to-br from-sky-200 via-indigo-100 to-purple-200 transition-colors duration-500 dark:from-[#0f0b1d] dark:via-[#120e29] dark:to-[#090d1a]">
+      {/* Daylight / Aurora Glows */}
+      <div className="absolute -left-20 -top-20 h-72 w-72 rounded-full bg-sky-300/60 blur-3xl dark:bg-cyan-500/15" />
+      <div className="absolute -right-20 bottom-0 h-80 w-80 rounded-full bg-violet-300/50 blur-3xl dark:bg-violet-500/15" />
 
-      {/* Stars */}
-      <div className="absolute inset-0">
+      {/* Stars (Dark Mode) */}
+      <div className="hidden dark:block absolute inset-0">
         {stars.map((star, i) => (
           <span
             key={i}

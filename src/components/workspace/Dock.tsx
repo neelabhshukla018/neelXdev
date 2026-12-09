@@ -59,7 +59,7 @@ const desktopApps = [
   {
     name: "Twitter",
     icon: FaXTwitter,
-    color: "text-white",
+    color: "text-slate-900 dark:text-white",
     href: "https://x.com/Neelabh01845",
   },
   {
@@ -110,7 +110,7 @@ const mobileApps = [
   {
     name: "Twitter",
     icon: FaXTwitter,
-    color: "text-white",
+    color: "text-slate-900 dark:text-white",
     href: "https://x.com/Neelabh01845",
   },
   {
@@ -136,14 +136,17 @@ export default function Dock() {
 
           rounded-[28px]
           border
-          border-white/10
-          bg-white/10
+          border-slate-200/90
+          bg-white/80
 
           px-5
           py-3
 
           backdrop-blur-3xl
-          shadow-[0_20px_60px_rgba(0,0,0,.45)]
+          shadow-[0_20px_50px_rgba(15,23,42,0.14)]
+          dark:border-white/10
+          dark:bg-zinc-900/65
+          dark:shadow-[0_20px_60px_rgba(0,0,0,.45)]
         "
       >
         {desktopApps.map((app) => {
@@ -165,14 +168,16 @@ export default function Dock() {
                   whitespace-nowrap
                   rounded-lg
 
-                  bg-black/90
+                  bg-slate-900
+                  text-white
+                  dark:bg-black/90
 
                   px-3
                   py-1
 
                   text-xs
                   font-medium
-                  text-white
+                  shadow-md
 
                   opacity-0
                   transition-all
@@ -201,9 +206,12 @@ export default function Dock() {
 
                   rounded-2xl
 
+                  border
+                  border-slate-200/80
                   bg-gradient-to-br
-                  from-white/10
-                  to-white/5
+                  from-white
+                  to-slate-100/90
+                  shadow-sm
 
                   backdrop-blur-xl
 
@@ -214,6 +222,11 @@ export default function Dock() {
                   group-hover:scale-125
 
                   active:scale-95
+
+                  dark:border-white/10
+                  dark:from-white/10
+                  dark:to-white/5
+                  dark:shadow-none
                 "
               >
                 <Icon
@@ -231,7 +244,8 @@ export default function Dock() {
                   w-1.5
 
                   rounded-full
-                  bg-white/80
+                  bg-slate-700/75
+                  dark:bg-white/80
 
                   transition-all
 
@@ -253,14 +267,17 @@ export default function Dock() {
 
           rounded-[30px]
           border
-          border-white/10
+          border-slate-200/90
+          bg-white/75
 
-          bg-black/20
           backdrop-blur-3xl
 
           p-4
 
-          shadow-[0_20px_60px_rgba(0,0,0,.45)]
+          shadow-[0_20px_50px_rgba(15,23,42,0.12)]
+          dark:border-white/10
+          dark:bg-black/25
+          dark:shadow-[0_20px_60px_rgba(0,0,0,.45)]
         "
       >
         {mobileApps.map((app) => {
@@ -287,7 +304,8 @@ export default function Dock() {
                 transition-all
                 duration-300
 
-                hover:bg-white/10
+                hover:bg-slate-900/5
+                dark:hover:bg-white/10
                 active:scale-95
               "
             >
@@ -305,17 +323,22 @@ export default function Dock() {
                   rounded-xl
 
                   border
-                  border-white/10
-
+                  border-slate-200/80
                   bg-gradient-to-br
-                  from-white/10
-                  to-white/5
+                  from-white
+                  to-slate-100
+                  shadow-sm
 
                   transition-all
                   duration-300
 
                   group-hover:scale-110
                   group-hover:shadow-lg
+
+                  dark:border-white/10
+                  dark:from-white/10
+                  dark:to-white/5
+                  dark:shadow-none
                 "
               >
                 <Icon
@@ -331,7 +354,8 @@ export default function Dock() {
                   text-center
                   text-[10px]
                   font-medium
-                  text-zinc-300
+                  text-slate-700
+                  dark:text-zinc-300
                 "
               >
                 {app.name}

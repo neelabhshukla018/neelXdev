@@ -41,12 +41,18 @@ export default function Logo() {
             overflow-hidden
             rounded-2xl
             border
-            border-white/30
+            border-slate-200/90
+            bg-white/80
+            shadow-sm
             backdrop-blur-xl
             transition-all
             duration-300
             group-hover:scale-105
             group-hover:-rotate-3
+            group-hover:border-blue-500/40
+            dark:border-white/20
+            dark:bg-white/5
+            dark:shadow-none
           "
         >
           <div
@@ -54,13 +60,20 @@ export default function Logo() {
               absolute
               inset-0
               rounded-2xl
+              bg-gradient-to-br
+              from-blue-500/10
+              to-violet-500/10
+              opacity-0
+              transition-opacity
+              duration-300
+              group-hover:opacity-100
             "
           />
 
           <CodeXml
             size={22}
             strokeWidth={2.5}
-            className="text-blue-400 sm:h-[26px] sm:w-[26px]"
+            className="relative z-10 text-blue-600 sm:h-[26px] sm:w-[26px] dark:text-blue-400"
           />
         </div>
       </div>
@@ -77,16 +90,19 @@ export default function Logo() {
             leading-none
           "
         >
-          <span className="text-white">
+          <span className="text-slate-900 dark:text-white">
             neel
           </span>
 
           <span
             className="
               bg-gradient-to-r
-              from-blue-400
-              via-cyan-400
-              to-violet-500
+              from-blue-600
+              via-indigo-500
+              to-violet-600
+              dark:from-blue-400
+              dark:via-cyan-400
+              dark:to-violet-500
               bg-clip-text
               text-transparent
             "
@@ -94,7 +110,7 @@ export default function Logo() {
             𝕏
           </span>
 
-          <span className="text-white">
+          <span className="text-slate-900 dark:text-white">
             dev
           </span>
         </h1>

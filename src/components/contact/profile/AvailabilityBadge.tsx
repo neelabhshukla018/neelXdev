@@ -21,20 +21,20 @@ const statusStyles: Record<
 > = {
   available: {
     dot: "bg-emerald-500",
-    badge: "border-emerald-500/20 bg-emerald-500/10",
-    text: "text-emerald-500",
+    badge: "border-emerald-600/20 bg-emerald-500/10 dark:border-emerald-500/20",
+    text: "text-emerald-700 dark:text-emerald-400",
   },
 
   busy: {
-    dot: "bg-yellow-500",
-    badge: "border-yellow-500/20 bg-yellow-500/10",
-    text: "text-yellow-500",
+    dot: "bg-amber-500",
+    badge: "border-amber-600/20 bg-amber-500/10 dark:border-yellow-500/20",
+    text: "text-amber-700 dark:text-yellow-400",
   },
 
   offline: {
     dot: "bg-slate-500",
     badge: "border-slate-500/20 bg-slate-500/10",
-    text: "text-slate-500",
+    text: "text-slate-600 dark:text-slate-400",
   },
 };
 

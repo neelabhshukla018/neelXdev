@@ -29,14 +29,22 @@ export function GithubButton() {
           gap-3
           rounded-xl
           border
-          border-zinc-700
-          bg-zinc-900
-          text-zinc-200
+          border-slate-200
+          bg-white
+          text-slate-800
+          shadow-sm
           transition-all
           duration-300
-          hover:border-white/20
-          hover:bg-zinc-800
-          hover:text-white
+          hover:border-slate-300
+          hover:bg-slate-50
+          hover:text-slate-950
+          dark:border-zinc-700
+          dark:bg-zinc-900
+          dark:text-zinc-200
+          dark:shadow-none
+          dark:hover:border-white/20
+          dark:hover:bg-zinc-800
+          dark:hover:text-white
         "
       >
         <FaGithub

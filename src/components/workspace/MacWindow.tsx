@@ -73,8 +73,10 @@ export default function MacWindow() {
               overflow-hidden
               rounded-[22px]
               border
-              border-black/40
-              bg-black
+              border-black/15
+              bg-slate-100
+              dark:border-black/40
+              dark:bg-black
             "
           >
             <Wallpaper />

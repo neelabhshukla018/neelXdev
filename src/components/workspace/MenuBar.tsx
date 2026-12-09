@@ -58,12 +58,15 @@ export default function MenuBar() {
         items-center
         justify-between
         border-b
-        border-white/5
-        bg-black/25
+        border-black/10
+        bg-white/60
         px-4
         text-[12px]
-        text-white
+        text-slate-900
         backdrop-blur-2xl
+        dark:border-white/5
+        dark:bg-black/25
+        dark:text-white
       "
     >
       {/* ================= Left ================= */}

@@ -41,8 +41,8 @@ const CommandItem = ({
 
         ${
           active
-            ? "bg-[#1f6feb]/10 text-[#3FB950]"
-            : "text-gray-400 hover:bg-[#161b22] hover:text-white"
+            ? "bg-blue-500/10 font-medium text-emerald-700 dark:bg-[#1f6feb]/10 dark:text-[#3FB950]"
+            : "text-slate-600 hover:bg-slate-200/60 hover:text-slate-950 dark:text-gray-400 dark:hover:bg-[#161b22] dark:hover:text-white"
         }
       `}
     >
@@ -60,8 +60,8 @@ const CommandItem = ({
 
           ${
             active
-              ? "bg-[#3FB950] opacity-100"
-              : "opacity-0 group-hover:opacity-40 bg-gray-500"
+              ? "bg-emerald-600 opacity-100 dark:bg-[#3FB950]"
+              : "opacity-0 group-hover:opacity-40 bg-slate-400 dark:bg-gray-500"
           }
         `}
       />
@@ -69,7 +69,7 @@ const CommandItem = ({
       {/* Chevron */}
       <span
         className={`transition-transform duration-200 ${
-          active ? "translate-x-1 text-[#3FB950]" : ""
+          active ? "translate-x-1 text-emerald-600 dark:text-[#3FB950]" : ""
         }`}
       >
         ❯

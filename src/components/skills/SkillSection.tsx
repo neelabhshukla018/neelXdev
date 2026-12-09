@@ -31,7 +31,6 @@ export default function SkillSection() {
         min-h-screen
         w-full
         overflow-hidden
-        bg-[#0D1117]
         py-12
 sm:py-16
 lg:py-20
@@ -47,9 +46,12 @@ lg:py-20
           pointer-events-none
           absolute
           inset-0
-          opacity-20
-          [background-image:linear-gradient(#ffffff08_1px,transparent_1px),linear-gradient(90deg,#ffffff08_1px,transparent_1px)]
+          opacity-45
+          dark:opacity-20
+          [background-image:linear-gradient(rgba(15,23,42,0.04)_1px,transparent_1px),linear-gradient(90deg,rgba(15,23,42,0.04)_1px,transparent_1px)]
+          dark:[background-image:linear-gradient(#ffffff08_1px,transparent_1px),linear-gradient(90deg,#ffffff08_1px,transparent_1px)]
           [background-size:40px_40px]
+          [mask-image:radial-gradient(ellipse_at_center,black_40%,transparent_90%)]
         "
       />
 
@@ -102,7 +104,8 @@ lg:px-8
     className="
       font-mono
       text-sm
-      text-[#007ACC]
+      text-blue-600
+      dark:text-[#4FC1FF]
     "
   >
     ~/portfolio/skills
@@ -113,7 +116,8 @@ lg:px-8
     className="
       text-2xl
       font-bold
-      text-white
+      text-slate-900
+      dark:text-white
       sm:text-3xl
       md:text-5xl
     "
@@ -127,7 +131,8 @@ lg:px-8
       max-w-full
       text-sm
       leading-6
-      text-[#9CA3AF]
+      text-slate-600
+      dark:text-[#9CA3AF]
       sm:max-w-2xl
       md:text-base
     "

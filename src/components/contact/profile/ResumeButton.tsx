@@ -29,15 +29,20 @@ export function ResumeButton() {
 
           rounded-2xl
           border
-          border-border
-
-          bg-card
+          border-slate-200/90
+          bg-slate-50/90
 
           px-6
           py-5
 
-          transition-transform
+          transition-all
           duration-200
+          hover:border-blue-500/40
+          hover:bg-white
+          dark:border-white/10
+          dark:bg-white/[0.04]
+          dark:hover:border-blue-500/40
+          dark:hover:bg-white/[0.07]
         "
       >
         {/* Left */}

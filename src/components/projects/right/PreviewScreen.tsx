@@ -24,9 +24,13 @@ export function PreviewScreen() {
           overflow-hidden
           rounded-2xl
           border
-          border-white/10
-          bg-zinc-950
-          shadow-2xl
+          border-slate-200/90
+          bg-slate-100
+          shadow-xl
+          shadow-slate-900/10
+          dark:border-white/10
+          dark:bg-zinc-950
+          dark:shadow-2xl
         "
       >
         <ProjectPreview />

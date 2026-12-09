@@ -18,7 +18,8 @@ export default function MiniVSCode() {
         w-full
         overflow-hidden
 
-        bg-[#1e1e1e]
+        bg-white
+        dark:bg-[#1e1e1e]
       "
     >
 
@@ -37,11 +38,13 @@ export default function MiniVSCode() {
             justify-between
 
             border-b
-            border-[#2d2d2d]
-
-            bg-[#252526]
+            border-slate-200
+            bg-[#f3f3f3]
 
             px-3
+
+            dark:border-[#2d2d2d]
+            dark:bg-[#252526]
           "
         >
           <div
@@ -49,16 +52,19 @@ export default function MiniVSCode() {
               rounded-t-md
 
               border-t-2
-              border-blue-500
-
-              bg-[#1e1e1e]
+              border-blue-600
+              bg-white
+              text-slate-900
 
               px-3
               py-2
 
               text-[11px]
               font-medium
-              text-white
+
+              dark:border-blue-500
+              dark:bg-[#1e1e1e]
+              dark:text-white
             "
           >
             Hero.tsx
@@ -66,7 +72,7 @@ export default function MiniVSCode() {
 
           <MoreHorizontal
             size={15}
-            className="text-zinc-500"
+            className="text-slate-500 dark:text-zinc-500"
           />
         </div>
 
@@ -79,14 +85,17 @@ export default function MiniVSCode() {
             items-center
 
             border-b
-            border-[#2d2d2d]
-
-            bg-[#202020]
+            border-slate-200
+            bg-[#fafafa]
+            text-slate-500
 
             px-3
 
             text-[10px]
-            text-zinc-500
+
+            dark:border-[#2d2d2d]
+            dark:bg-[#202020]
+            dark:text-zinc-500
           "
         >
           src / app / portfolio.tsx

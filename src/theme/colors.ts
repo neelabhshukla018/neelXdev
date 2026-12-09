@@ -1,42 +1,42 @@
 export const colors = {
   light: {
-    background: "#fafafa",
-    foreground: "#09090b",
+    background: "#f8fafc",
+    foreground: "#0f172a",
 
     card: "#ffffff",
-    editor: "#f5f5f5",
-    terminal: "#f8f8f8",
+    editor: "#ffffff",
+    terminal: "#f6f8fa",
 
-    border: "#e4e4e7",
+    border: "#e2e8f0",
 
     primary: "#2563eb",
-    secondary: "#6366f1",
+    secondary: "#4f46e5",
+
+    success: "#16a34a",
+    warning: "#d97706",
+    danger: "#dc2626",
+
+    glow: "#3b82f6",
+  },
+
+  dark: {
+    background: "#05070d",
+    foreground: "#f8fafc",
+
+    card: "#0d1322",
+    editor: "#1e1e1e",
+    terminal: "#0d1117",
+
+    border: "#27272a",
+
+    primary: "#3b82f6",
+    secondary: "#8b5cf6",
 
     success: "#22c55e",
     warning: "#f59e0b",
     danger: "#ef4444",
 
     glow: "#60a5fa",
-  },
-
-  dark: {
-    background: "#09090B",
-    foreground: "#FAFAFA",
-
-    card: "#111113",
-    editor: "#18181B",
-    terminal: "#0F172A",
-
-    border: "#27272A",
-
-    primary: "#3B82F6",
-    secondary: "#8B5CF6",
-
-    success: "#22C55E",
-    warning: "#F59E0B",
-    danger: "#EF4444",
-
-    glow: "#60A5FA",
   },
 };
 

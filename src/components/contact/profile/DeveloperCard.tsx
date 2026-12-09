@@ -34,11 +34,11 @@ export function DeveloperCard({
       }}
       className={[
         "rounded-3xl",
-        "border border-border/50",
-        "bg-background/60",
+        "border border-slate-200/90 dark:border-white/10",
+        "bg-white/85 dark:bg-zinc-900/70",
         "backdrop-blur-xl",
         "p-5 sm:p-6 lg:p-7",
-        "shadow-xl",
+        "shadow-[0_20px_60px_rgba(15,23,42,0.08)] dark:shadow-[0_25px_70px_rgba(0,0,0,0.45)]",
         "space-y-8",
         className,
       ]

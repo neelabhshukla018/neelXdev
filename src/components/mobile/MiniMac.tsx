@@ -62,11 +62,13 @@ export default function MiniMac() {
           rounded-[26px]
 
           border
-          border-white/10
+          border-slate-200/90
+          bg-white
+          shadow-[0_25px_70px_rgba(15,23,42,0.14)]
 
-          bg-[#111111]
-
-          shadow-[0_25px_80px_rgba(0,0,0,.45)]
+          dark:border-white/10
+          dark:bg-[#111111]
+          dark:shadow-[0_25px_80px_rgba(0,0,0,.45)]
         "
       >
         {/* Glass Reflection */}
@@ -79,9 +81,10 @@ export default function MiniMac() {
             inset-0
 
             bg-gradient-to-br
-            from-white/10
+            from-white/30
             via-transparent
             to-transparent
+            dark:from-white/10
           "
         />
 
@@ -94,12 +97,14 @@ export default function MiniMac() {
             justify-between
 
             border-b
-            border-white/10
-
-            bg-[#1a1a1a]
+            border-slate-200
+            bg-slate-100/90
 
             px-4
             py-3
+
+            dark:border-white/10
+            dark:bg-[#1a1a1a]
           "
         >
           {/* Traffic Lights */}
@@ -118,14 +123,20 @@ export default function MiniMac() {
             className="
               rounded-full
 
-              bg-white/5
+              bg-white
+              border
+              border-slate-200/80
+              text-slate-700
 
               px-4
               py-1
 
               text-[11px]
               font-medium
-              text-zinc-300
+
+              dark:border-transparent
+              dark:bg-white/5
+              dark:text-zinc-300
             "
           >
             neelabh's_portfolio.tsx

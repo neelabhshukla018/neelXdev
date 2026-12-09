@@ -31,11 +31,13 @@ export function Navigation() {
         justify-between
         rounded-2xl
         border
-        border-white/10
-        bg-white/[0.03]
+        border-slate-200/90
+        bg-slate-50/90
         px-5
         py-4
         backdrop-blur-md
+        dark:border-white/10
+        dark:bg-white/[0.03]
       "
     >
       {/* Previous */}
@@ -53,9 +55,11 @@ export function Navigation() {
           gap-2
           text-sm
           font-medium
-          text-zinc-300
+          text-slate-700
           transition-colors
-          hover:text-white
+          hover:text-slate-950
+          dark:text-zinc-300
+          dark:hover:text-white
         "
       >
         <ChevronLeft size={18} />
@@ -68,14 +72,17 @@ export function Navigation() {
         className="
           rounded-full
           border
-          border-white/10
-          bg-white/5
+          border-slate-200
+          bg-white
           px-4
           py-1.5
           text-xs
           font-medium
           tracking-wider
-          text-zinc-400
+          text-slate-600
+          dark:border-white/10
+          dark:bg-white/5
+          dark:text-zinc-400
         "
       >
         {String(activeIndex + 1).padStart(2, "0")}
@@ -98,9 +105,11 @@ export function Navigation() {
           gap-2
           text-sm
           font-medium
-          text-zinc-300
+          text-slate-700
           transition-colors
-          hover:text-white
+          hover:text-slate-950
+          dark:text-zinc-300
+          dark:hover:text-white
         "
       >
         Next

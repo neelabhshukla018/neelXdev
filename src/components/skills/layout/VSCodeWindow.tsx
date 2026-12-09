@@ -75,11 +75,13 @@ export default function VSCodeWindow({
 
         "border",
 
-        "border-white/10",
+        "border-slate-200/90",
+        "bg-white",
+        "shadow-[0_25px_70px_rgba(15,23,42,0.12)]",
 
-        "bg-[#1e1e1e]",
-
-        "shadow-[0_40px_100px_rgba(0,0,0,.45)]",
+        "dark:border-white/10",
+        "dark:bg-[#1e1e1e]",
+        "dark:shadow-[0_40px_100px_rgba(0,0,0,.45)]",
 
         className
       )}

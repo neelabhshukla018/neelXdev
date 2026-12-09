@@ -27,9 +27,12 @@ export default function VSCodeEditor() {
         overflow-hidden
         rounded-xl
         border
-        border-[#2d2d2d]
-        bg-[#1e1e1e]
-        shadow-[0_25px_80px_rgba(0,0,0,.45)]
+        border-slate-300/90
+        bg-white
+        shadow-[0_25px_70px_rgba(15,23,42,0.18)]
+        dark:border-[#2d2d2d]
+        dark:bg-[#1e1e1e]
+        dark:shadow-[0_25px_80px_rgba(0,0,0,.45)]
       "
     >
       {/* ================= Activity Bar ================= */}
@@ -42,44 +45,46 @@ export default function VSCodeEditor() {
           flex-col
           justify-between
           border-r
-          border-[#2d2d2d]
-          bg-[#181818]
+          border-slate-200
+          bg-[#f3f3f3]
           py-4
+          dark:border-[#2d2d2d]
+          dark:bg-[#181818]
         "
       >
         <div className="flex flex-col items-center gap-6">
-          <Files size={21} className="text-blue-400" />
+          <Files size={21} className="text-blue-600 dark:text-blue-400" />
 
           <Search
             size={18}
-            className="cursor-pointer text-zinc-500 hover:text-white"
+            className="cursor-pointer text-slate-500 hover:text-slate-900 dark:text-zinc-500 dark:hover:text-white"
           />
 
           <GitBranch
             size={18}
-            className="cursor-pointer text-zinc-500 hover:text-white"
+            className="cursor-pointer text-slate-500 hover:text-slate-900 dark:text-zinc-500 dark:hover:text-white"
           />
 
           <Play
             size={18}
-            className="cursor-pointer text-zinc-500 hover:text-white"
+            className="cursor-pointer text-slate-500 hover:text-slate-900 dark:text-zinc-500 dark:hover:text-white"
           />
 
           <Bug
             size={18}
-            className="cursor-pointer text-zinc-500 hover:text-white"
+            className="cursor-pointer text-slate-500 hover:text-slate-900 dark:text-zinc-500 dark:hover:text-white"
           />
 
           <Blocks
             size={18}
-            className="cursor-pointer text-zinc-500 hover:text-white"
+            className="cursor-pointer text-slate-500 hover:text-slate-900 dark:text-zinc-500 dark:hover:text-white"
           />
         </div>
 
         <div className="flex justify-center pb-2">
           <Settings
             size={18}
-            className="cursor-pointer text-zinc-500 hover:text-white"
+            className="cursor-pointer text-slate-500 hover:text-slate-900 dark:text-zinc-500 dark:hover:text-white"
           />
         </div>
       </aside>
@@ -94,8 +99,10 @@ export default function VSCodeEditor() {
           w-[220px]
           shrink-0
           border-r
-          border-[#2d2d2d]
-          bg-[#252526]
+          border-slate-200
+          bg-[#f8f8f8]
+          dark:border-[#2d2d2d]
+          dark:bg-[#252526]
         "
       >
         <FileExplorer />
@@ -113,10 +120,12 @@ export default function VSCodeEditor() {
             items-center
             justify-between
             border-b
-            border-[#2d2d2d]
-            bg-[#252526]
+            border-slate-200
+            bg-[#f3f3f3]
             pl-2
             pr-2
+            dark:border-[#2d2d2d]
+            dark:bg-[#252526]
           "
         >
           <div className="flex h-full overflow-hidden">
@@ -126,29 +135,33 @@ export default function VSCodeEditor() {
                 h-full
                 items-center
                 border-t-2
-                border-blue-500
-                bg-[#1e1e1e]
+                border-blue-600
+                bg-white
                 px-5
                 text-xs
-                text-white
+                font-medium
+                text-slate-900
                 whitespace-nowrap
+                dark:border-blue-500
+                dark:bg-[#1e1e1e]
+                dark:text-white
               "
             >
               portfolio.tsx
             </div>
 
-            <div className="hidden sm:flex h-full items-center px-5 text-xs text-zinc-500 whitespace-nowrap">
+            <div className="hidden sm:flex h-full items-center px-5 text-xs text-slate-500 dark:text-zinc-500 whitespace-nowrap">
               globals.css
             </div>
 
-            <div className="hidden lg:flex h-full items-center px-5 text-xs text-zinc-500 whitespace-nowrap">
+            <div className="hidden lg:flex h-full items-center px-5 text-xs text-slate-500 dark:text-zinc-500 whitespace-nowrap">
               package.json
             </div>
           </div>
 
           <MoreHorizontal
             size={16}
-            className="shrink-0 text-zinc-500"
+            className="shrink-0 text-slate-500 dark:text-zinc-500"
           />
         </div>
 
@@ -163,11 +176,14 @@ export default function VSCodeEditor() {
             items-center
             gap-2
             border-b
-            border-[#2d2d2d]
-            bg-[#1f1f1f]
+            border-slate-200
+            bg-[#fafafa]
             px-4
             text-[11px]
-            text-zinc-500
+            text-slate-500
+            dark:border-[#2d2d2d]
+            dark:bg-[#1f1f1f]
+            dark:text-zinc-500
           "
         >
           <span>src</span>
@@ -182,7 +198,7 @@ export default function VSCodeEditor() {
 
           <span>/</span>
 
-          <span className="text-white">
+          <span className="font-medium text-slate-900 dark:text-white">
             portfolio.tsx
           </span>
         </div>

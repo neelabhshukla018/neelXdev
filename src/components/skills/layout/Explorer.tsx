@@ -17,6 +17,7 @@ import {
 } from "lucide-react";
 
 import { useExplorer } from "../hooks/useExplorer";
+import { getAdaptiveIconProps } from "../utils/iconColor";
 
 
 const CATEGORY_TITLES: Record<string,string> = {
@@ -63,13 +64,16 @@ export default function Explorer() {
     <aside
       className="
         flex
+        h-full
         w-[220px]
         lg:w-[240px]
         xl:w-[270px]
         flex-col
         border-r
-        border-[#2b2b2b]
-        bg-[#1E1E1E]
+        border-slate-200
+        bg-[#f8f8f8]
+        dark:border-[#2b2b2b]
+        dark:bg-[#1E1E1E]
       "
     >
 
@@ -85,9 +89,10 @@ export default function Explorer() {
           h-10
           items-center
           border-b
-          border-[#2B2B2B]
+          border-slate-200
           px-3
           lg:px-4
+          dark:border-[#2B2B2B]
         "
       >
 
@@ -97,7 +102,8 @@ export default function Explorer() {
             font-semibold
             uppercase
             tracking-widest
-            text-[#B8B8B8]
+            text-slate-500
+            dark:text-[#B8B8B8]
           "
         >
           Explorer
@@ -142,8 +148,10 @@ export default function Explorer() {
               py-1
               text-left
               text-sm
-              text-[#D4D4D4]
-              hover:bg-[#2A2D2E]
+              text-slate-800
+              hover:bg-slate-200/70
+              dark:text-[#D4D4D4]
+              dark:hover:bg-[#2A2D2E]
             "
           >
 
@@ -164,14 +172,14 @@ export default function Explorer() {
 
               <FolderOpen
                 size={17}
-                className="text-[#E8C170]"
+                className="text-amber-500 dark:text-[#E8C170]"
               />
 
               :
 
               <Folder
                 size={17}
-                className="text-[#E8C170]"
+                className="text-amber-500 dark:text-[#E8C170]"
               />
 
             }
@@ -233,8 +241,10 @@ export default function Explorer() {
                             py-1
                             text-left
                             text-sm
-                            text-[#CCCCCC]
-                            hover:bg-[#2A2D2E]
+                            text-slate-700
+                            hover:bg-slate-200/70
+                            dark:text-[#CCCCCC]
+                            dark:hover:bg-[#2A2D2E]
                           "
                         >
 
@@ -260,14 +270,14 @@ export default function Explorer() {
 
                             <FolderOpen
                               size={16}
-                              className="text-[#E8C170]"
+                              className="text-amber-500 dark:text-[#E8C170]"
                             />
 
                             :
 
                             <Folder
                               size={16}
-                              className="text-[#E8C170]"
+                              className="text-amber-500 dark:text-[#E8C170]"
                             />
 
                           }
@@ -323,11 +333,11 @@ export default function Explorer() {
 
                                         ?
 
-                                        "bg-[#37373D] text-white"
+                                        "bg-[#007ACC]/15 font-medium text-[#005A9E] dark:bg-[#37373D] dark:text-white"
 
                                         :
 
-                                        "text-[#BDBDBD] hover:bg-[#2A2D2E]"
+                                        "text-slate-600 hover:bg-slate-200/70 dark:text-[#BDBDBD] dark:hover:bg-[#2A2D2E]"
                                       }
                                     `}
                                   >
@@ -340,13 +350,16 @@ export default function Explorer() {
 
                                         const Icon =
                                           skill.icon;
+                                        const iconProps =
+                                          getAdaptiveIconProps(skill.color);
 
 
                                         return (
 
                                           <Icon
                                             size={15}
-                                            color={skill.color}
+                                            color={iconProps.color}
+                                            className={iconProps.className}
                                           />
 
                                         );
@@ -410,11 +423,13 @@ export default function Explorer() {
       <div
         className="
           border-t
-          border-[#2B2B2B]
+          border-slate-200
           p-2
           lg:p-3
           text-[11px]
-          text-[#7D7D7D]
+          text-slate-500
+          dark:border-[#2B2B2B]
+          dark:text-[#7D7D7D]
         "
       >
 

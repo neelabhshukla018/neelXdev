@@ -36,16 +36,16 @@ const workspaceFiles = [
 
 export default function FileExplorer() {
   return (
-    <aside className="flex h-full flex-col bg-[#252526]">
+    <aside className="flex h-full flex-col bg-[#f8f8f8] text-slate-700 dark:bg-[#252526] dark:text-zinc-300">
 
       {/* Header */}
 
-      <div className="sticky top-0 z-20 flex h-9 items-center justify-between border-b border-[#313131] bg-[#252526] px-3">
-        <span className="text-[11px] font-semibold tracking-[2px] text-zinc-400">
+      <div className="sticky top-0 z-20 flex h-9 items-center justify-between border-b border-slate-200 bg-[#f8f8f8] px-3 dark:border-[#313131] dark:bg-[#252526]">
+        <span className="text-[11px] font-semibold tracking-[2px] text-slate-500 dark:text-zinc-400">
           EXPLORER
         </span>
 
-        <div className="flex items-center gap-2 text-zinc-500">
+        <div className="flex items-center gap-2 text-slate-500 dark:text-zinc-500">
           <FilePlus2 size={13} />
           <FolderPlus size={13} />
           <RefreshCw size={13} />
@@ -57,9 +57,9 @@ export default function FileExplorer() {
 
         {/* Workspace */}
 
-        <div className="mb-2 flex items-center gap-2 px-3 font-semibold text-white">
+        <div className="mb-2 flex items-center gap-2 px-3 font-semibold text-slate-900 dark:text-white">
           <ChevronDown size={13} />
-          <VscFolderOpened className="text-blue-400" />
+          <VscFolderOpened className="text-blue-600 dark:text-blue-400" />
           <span>Neelabh's-Portfolio</span>
         </div>
 
@@ -67,11 +67,11 @@ export default function FileExplorer() {
 
         <div className="px-1">
 
-          <div className="flex items-center gap-2 rounded px-2 py-[3px] text-zinc-300 transition hover:bg-[#2d2d30]">
+          <div className="flex items-center gap-2 rounded px-2 py-[3px] text-slate-700 transition hover:bg-slate-200/70 dark:text-zinc-300 dark:hover:bg-[#2d2d30]">
             <ChevronDown size={13} />
             <FolderOpen
               size={14}
-              className="text-yellow-400"
+              className="text-amber-500 dark:text-yellow-400"
             />
             <span>src</span>
           </div>
@@ -80,22 +80,22 @@ export default function FileExplorer() {
 
             {/* app */}
 
-            <div className="flex items-center gap-2 rounded px-2 py-[3px] text-zinc-400 transition hover:bg-[#2d2d30] hover:text-white">
+            <div className="flex items-center gap-2 rounded px-2 py-[3px] text-slate-600 transition hover:bg-slate-200/70 hover:text-slate-950 dark:text-zinc-400 dark:hover:bg-[#2d2d30] dark:hover:text-white">
               <Folder
                 size={14}
-                className="text-blue-400"
+                className="text-blue-600 dark:text-blue-400"
               />
               app
             </div>
 
             {/* components */}
 
-            <div className="flex items-center gap-2 rounded px-2 py-[3px] text-zinc-400 transition hover:bg-[#2d2d30] hover:text-white">
+            <div className="flex items-center gap-2 rounded px-2 py-[3px] text-slate-600 transition hover:bg-slate-200/70 hover:text-slate-950 dark:text-zinc-400 dark:hover:bg-[#2d2d30] dark:hover:text-white">
               <ChevronDown size={12} />
 
               <FolderOpen
                 size={14}
-                className="text-yellow-400"
+                className="text-amber-500 dark:text-yellow-400"
               />
 
               components
@@ -105,12 +105,12 @@ export default function FileExplorer() {
 
             <div className="ml-4">
 
-              <div className="flex items-center gap-2 rounded px-2 py-[3px] text-zinc-300">
+              <div className="flex items-center gap-2 rounded px-2 py-[3px] text-slate-700 dark:text-zinc-300">
                 <ChevronDown size={12} />
 
                 <FolderOpen
                   size={14}
-                  className="text-yellow-400"
+                  className="text-amber-500 dark:text-yellow-400"
                 />
 
                 sections
@@ -124,18 +124,18 @@ export default function FileExplorer() {
                     key={file}
                     className={`relative flex items-center gap-2 rounded px-2 py-[3px] transition-all duration-200 ${
                       file === "hero.section.tsx"
-                        ? "bg-[#37373d] text-white"
-                        : "text-zinc-400 hover:bg-[#2d2d30] hover:text-cyan-300"
+                        ? "bg-blue-500/15 font-medium text-blue-700 dark:bg-[#37373d] dark:text-white"
+                        : "text-slate-600 hover:bg-slate-200/70 hover:text-slate-950 dark:text-zinc-400 dark:hover:bg-[#2d2d30] dark:hover:text-cyan-300"
                     }`}
                   >
 
                     {file === "hero.section.tsx" && (
-                      <div className="absolute left-0 top-0 h-full w-[3px] rounded-r bg-cyan-400" />
+                      <div className="absolute left-0 top-0 h-full w-[3px] rounded-r bg-blue-600 dark:bg-cyan-400" />
                     )}
 
                     <VscFileCode
                       size={15}
-                      className="shrink-0 text-sky-400"
+                      className="shrink-0 text-sky-600 dark:text-sky-400"
                     />
 
                     <span className="truncate">
@@ -143,7 +143,7 @@ export default function FileExplorer() {
                     </span>
 
                     {file === "hero.section.tsx" && (
-                      <span className="ml-auto text-[11px] text-cyan-400">
+                      <span className="ml-auto text-[11px] text-blue-600 dark:text-cyan-400">
                         ●
                       </span>
                     )}
@@ -158,12 +158,12 @@ export default function FileExplorer() {
 
                         {/* data */}
 
-            <div className="mt-1 flex items-center gap-2 rounded px-2 py-[3px] text-zinc-400 transition hover:bg-[#2d2d30] hover:text-white">
+            <div className="mt-1 flex items-center gap-2 rounded px-2 py-[3px] text-slate-600 transition hover:bg-slate-200/70 hover:text-slate-950 dark:text-zinc-400 dark:hover:bg-[#2d2d30] dark:hover:text-white">
               <ChevronRight size={12} />
 
               <Folder
                 size={14}
-                className="text-yellow-400"
+                className="text-amber-500 dark:text-yellow-400"
               />
 
               data
@@ -171,12 +171,12 @@ export default function FileExplorer() {
 
             {/* lib */}
 
-            <div className="flex items-center gap-2 rounded px-2 py-[3px] text-zinc-400 transition hover:bg-[#2d2d30] hover:text-white">
+            <div className="flex items-center gap-2 rounded px-2 py-[3px] text-slate-600 transition hover:bg-slate-200/70 hover:text-slate-950 dark:text-zinc-400 dark:hover:bg-[#2d2d30] dark:hover:text-white">
               <ChevronRight size={12} />
 
               <Folder
                 size={14}
-                className="text-yellow-400"
+                className="text-amber-500 dark:text-yellow-400"
               />
 
               lib
@@ -184,12 +184,12 @@ export default function FileExplorer() {
 
             {/* hooks */}
 
-            <div className="flex items-center gap-2 rounded px-2 py-[3px] text-zinc-400 transition hover:bg-[#2d2d30] hover:text-white">
+            <div className="flex items-center gap-2 rounded px-2 py-[3px] text-slate-600 transition hover:bg-slate-200/70 hover:text-slate-950 dark:text-zinc-400 dark:hover:bg-[#2d2d30] dark:hover:text-white">
               <ChevronRight size={12} />
 
               <Folder
                 size={14}
-                className="text-yellow-400"
+                className="text-amber-500 dark:text-yellow-400"
               />
 
               hooks
@@ -197,12 +197,12 @@ export default function FileExplorer() {
 
             {/* utils */}
 
-            <div className="flex items-center gap-2 rounded px-2 py-[3px] text-zinc-400 transition hover:bg-[#2d2d30] hover:text-white">
+            <div className="flex items-center gap-2 rounded px-2 py-[3px] text-slate-600 transition hover:bg-slate-200/70 hover:text-slate-950 dark:text-zinc-400 dark:hover:bg-[#2d2d30] dark:hover:text-white">
               <ChevronRight size={12} />
 
               <Folder
                 size={14}
-                className="text-yellow-400"
+                className="text-amber-500 dark:text-yellow-400"
               />
 
               utils
@@ -210,12 +210,12 @@ export default function FileExplorer() {
 
             {/* assets */}
 
-            <div className="flex items-center gap-2 rounded px-2 py-[3px] text-zinc-400 transition hover:bg-[#2d2d30] hover:text-white">
+            <div className="flex items-center gap-2 rounded px-2 py-[3px] text-slate-600 transition hover:bg-slate-200/70 hover:text-slate-950 dark:text-zinc-400 dark:hover:bg-[#2d2d30] dark:hover:text-white">
               <ChevronRight size={12} />
 
               <Folder
                 size={14}
-                className="text-yellow-400"
+                className="text-amber-500 dark:text-yellow-400"
               />
 
               assets
@@ -228,13 +228,13 @@ export default function FileExplorer() {
 
         <div className="mt-3 px-1">
 
-          <div className="flex items-center gap-2 rounded px-2 py-[3px] text-zinc-300 transition hover:bg-[#2d2d30]">
+          <div className="flex items-center gap-2 rounded px-2 py-[3px] text-slate-700 transition hover:bg-slate-200/70 dark:text-zinc-300 dark:hover:bg-[#2d2d30]">
 
             <ChevronRight size={13} />
 
             <Folder
               size={14}
-              className="text-yellow-400"
+              className="text-amber-500 dark:text-yellow-400"
             />
 
             public
@@ -243,49 +243,49 @@ export default function FileExplorer() {
 
         </div>        {/* ================= Root Files ================= */}
 
-        <div className="mt-4 border-t border-[#313131] pt-3">
+        <div className="mt-4 border-t border-slate-200 pt-3 dark:border-[#313131]">
 
-          <div className="mb-2 px-3 text-[11px] font-semibold tracking-[2px] text-zinc-500">
+          <div className="mb-2 px-3 text-[11px] font-semibold tracking-[2px] text-slate-500 dark:text-zinc-500">
             ROOT
           </div>
 
-          <div className="mx-1 flex items-center gap-2 rounded px-2 py-[3px] transition hover:bg-[#2d2d30] hover:text-white">
-            <VscJson className="text-cyan-400" />
+          <div className="mx-1 flex items-center gap-2 rounded px-2 py-[3px] text-slate-600 transition hover:bg-slate-200/70 hover:text-slate-950 dark:text-zinc-300 dark:hover:bg-[#2d2d30] dark:hover:text-white">
+            <VscJson className="text-cyan-600 dark:text-cyan-400" />
             globals.css
           </div>
 
-          <div className="mx-1 flex items-center gap-2 rounded px-2 py-[3px] transition hover:bg-[#2d2d30] hover:text-white">
-            <VscJson className="text-yellow-400" />
+          <div className="mx-1 flex items-center gap-2 rounded px-2 py-[3px] text-slate-600 transition hover:bg-slate-200/70 hover:text-slate-950 dark:text-zinc-300 dark:hover:bg-[#2d2d30] dark:hover:text-white">
+            <VscJson className="text-amber-600 dark:text-yellow-400" />
             package.json
           </div>
 
-          <div className="mx-1 flex items-center gap-2 rounded px-2 py-[3px] transition hover:bg-[#2d2d30] hover:text-white">
-            <VscJson className="text-emerald-400" />
+          <div className="mx-1 flex items-center gap-2 rounded px-2 py-[3px] text-slate-600 transition hover:bg-slate-200/70 hover:text-slate-950 dark:text-zinc-300 dark:hover:bg-[#2d2d30] dark:hover:text-white">
+            <VscJson className="text-emerald-600 dark:text-emerald-400" />
             next.config.ts
           </div>
 
-          <div className="mx-1 flex items-center gap-2 rounded px-2 py-[3px] transition hover:bg-[#2d2d30] hover:text-white">
-            <VscJson className="text-orange-400" />
+          <div className="mx-1 flex items-center gap-2 rounded px-2 py-[3px] text-slate-600 transition hover:bg-slate-200/70 hover:text-slate-950 dark:text-zinc-300 dark:hover:bg-[#2d2d30] dark:hover:text-white">
+            <VscJson className="text-orange-600 dark:text-orange-400" />
             tailwind.config.ts
           </div>
 
-          <div className="mx-1 flex items-center gap-2 rounded px-2 py-[3px] transition hover:bg-[#2d2d30] hover:text-white">
-            <VscJson className="text-violet-400" />
+          <div className="mx-1 flex items-center gap-2 rounded px-2 py-[3px] text-slate-600 transition hover:bg-slate-200/70 hover:text-slate-950 dark:text-zinc-300 dark:hover:bg-[#2d2d30] dark:hover:text-white">
+            <VscJson className="text-violet-600 dark:text-violet-400" />
             tsconfig.json
           </div>
 
-          <div className="mx-1 flex items-center gap-2 rounded px-2 py-[3px] transition hover:bg-[#2d2d30] hover:text-white">
-            <VscJson className="text-green-400" />
+          <div className="mx-1 flex items-center gap-2 rounded px-2 py-[3px] text-slate-600 transition hover:bg-slate-200/70 hover:text-slate-950 dark:text-zinc-300 dark:hover:bg-[#2d2d30] dark:hover:text-white">
+            <VscJson className="text-green-600 dark:text-green-400" />
             .env.local
           </div>
 
-          <div className="mx-1 flex items-center gap-2 rounded px-2 py-[3px] transition hover:bg-[#2d2d30] hover:text-white">
-            <VscJson className="text-red-400" />
+          <div className="mx-1 flex items-center gap-2 rounded px-2 py-[3px] text-slate-600 transition hover:bg-slate-200/70 hover:text-slate-950 dark:text-zinc-300 dark:hover:bg-[#2d2d30] dark:hover:text-white">
+            <VscJson className="text-red-600 dark:text-red-400" />
             README.md
           </div>
 
-          <div className="mx-1 flex items-center gap-2 rounded px-2 py-[3px] transition hover:bg-[#2d2d30] hover:text-white">
-            <VscJson className="text-sky-400" />
+          <div className="mx-1 flex items-center gap-2 rounded px-2 py-[3px] text-slate-600 transition hover:bg-slate-200/70 hover:text-slate-950 dark:text-zinc-300 dark:hover:bg-[#2d2d30] dark:hover:text-white">
+            <VscJson className="text-sky-600 dark:text-sky-400" />
             vercel.json
           </div>
 

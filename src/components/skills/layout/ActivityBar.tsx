@@ -71,13 +71,16 @@ export default function ActivityBar() {
 <aside
   className="
     flex
+    h-full
     w-12
     flex-col
     items-center
     justify-between
     border-r
-    border-[#2B2B2B]
-    bg-[#181818]
+    border-slate-200
+    bg-[#f3f3f3]
+    dark:border-[#2B2B2B]
+    dark:bg-[#181818]
   "
 >      {/* =====================================================
           TOP ICONS
@@ -95,8 +98,8 @@ export default function ActivityBar() {
                 "group relative flex h-12 w-full items-center justify-center transition-colors",
 
                 item.active
-                  ? "text-white"
-                  : "text-[#858585] hover:bg-[#2A2D2E] hover:text-white"
+                  ? "text-slate-900 dark:text-white"
+                  : "text-slate-500 hover:bg-slate-200/70 hover:text-slate-900 dark:text-[#858585] dark:hover:bg-[#2A2D2E] dark:hover:text-white"
               )}
             >
               {/* Active Indicator */}
@@ -149,16 +152,21 @@ z-50
 hidden
 whitespace-nowrap
 rounded
-bg-[#252526]
+border
+border-slate-200
+bg-white
 px-2
 py-1
 text-xs
-text-white
+text-slate-900
 opacity-0
 shadow-lg
 transition-opacity
 group-hover:opacity-100
 xl:block
+dark:border-transparent
+dark:bg-[#252526]
+dark:text-white
 "
 >
                 {item.label}
@@ -175,11 +183,11 @@ xl:block
       <div className="mb-2 flex w-full flex-col items-center">
         <button
           title="Settings"
-          className="group relative flex h-12 w-full items-center justify-center text-[#858585] transition hover:bg-[#2A2D2E] hover:text-white"
+          className="group relative flex h-12 w-full items-center justify-center text-slate-500 transition hover:bg-slate-200/70 hover:text-slate-900 dark:text-[#858585] dark:hover:bg-[#2A2D2E] dark:hover:text-white"
         >
           <Settings size={21} />
 
-          <div className="pointer-events-none absolute left-14 whitespace-nowrap rounded bg-[#252526] px-2 py-1 text-xs text-white opacity-0 shadow-lg transition-opacity group-hover:opacity-100">
+          <div className="pointer-events-none absolute left-14 whitespace-nowrap rounded border border-slate-200 bg-white px-2 py-1 text-xs text-slate-900 opacity-0 shadow-lg transition-opacity group-hover:opacity-100 dark:border-transparent dark:bg-[#252526] dark:text-white">
             Settings
           </div>
         </button>

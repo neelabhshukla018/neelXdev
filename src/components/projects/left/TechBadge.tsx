@@ -121,6 +121,7 @@ export function TechBadge({ tech }: TechBadgeProps) {
     };
 
   const Icon = item.icon;
+  const isMonochromeWhite = item.color.toUpperCase() === "#FFFFFF";
 
   return (
     <motion.div
@@ -145,38 +146,44 @@ export function TechBadge({ tech }: TechBadgeProps) {
         overflow-hidden
         rounded-xl
         border
-        border-white/10
-        bg-white/[0.03]
+        border-slate-200/90
+        bg-slate-50/90
         px-4
         py-3
+        shadow-xs
         backdrop-blur-md
         transition-all
         duration-300
-        hover:border-white/20
+        hover:border-slate-300
+        dark:border-white/10
+        dark:bg-white/[0.03]
+        dark:shadow-none
+        dark:hover:border-white/20
       "
     >
       {/* Glow */}
       <div
         className="absolute inset-0 opacity-0 transition-opacity duration-300 group-hover:opacity-100"
         style={{
-          background: `linear-gradient(90deg, transparent, ${item.color}22, transparent)`,
+          background: `linear-gradient(90deg, transparent, ${
+            isMonochromeWhite ? "rgba(59,130,246,0.16)" : `${item.color}22`
+          }, transparent)`,
         }}
       />
 
       {/* Icon */}
       <Icon
         size={22}
-        style={{
-          color: item.color,
-        }}
-        className="
+        style={isMonochromeWhite ? undefined : { color: item.color }}
+        className={`
           relative
           z-10
           transition-transform
           duration-300
           group-hover:rotate-6
           group-hover:scale-125
-        "
+          ${isMonochromeWhite ? "text-slate-900 dark:text-white" : ""}
+        `}
       />
 
       {/* Name */}
@@ -187,10 +194,12 @@ export function TechBadge({ tech }: TechBadgeProps) {
           whitespace-nowrap
           text-sm
           font-medium
-          text-zinc-200
+          text-slate-800
           transition-colors
           duration-300
-          group-hover:text-white
+          group-hover:text-slate-950
+          dark:text-zinc-200
+          dark:group-hover:text-white
         "
       >
         {tech.name}

@@ -28,7 +28,8 @@ export default function TypingRoles() {
         className="
           text-base
           font-semibold
-          text-blue-500
+          text-blue-600
+          dark:text-blue-500
 
           sm:text-lg
         "

@@ -20,6 +20,7 @@ import {
 } from "lucide-react";
 
 import { useEditor } from "../hooks/useEditor";
+import { getAdaptiveIconProps } from "../utils/iconColor";
 
 
 export default function RightSidebar() {
@@ -31,18 +32,28 @@ export default function RightSidebar() {
 
   if (!selectedSkill) return null;
 
+  const iconProps = getAdaptiveIconProps(selectedSkill.color);
+  const iconBorderColor =
+    selectedSkill.color.trim().toUpperCase() === "#FFFFFF" ||
+    selectedSkill.color.trim().toUpperCase() === "#010101"
+      ? "#3B82F6"
+      : selectedSkill.color;
+
 
   return (
 
     <aside
       className="
         flex
+        h-full
         w-[280px]
         xl:w-[330px]
         flex-col
         border-l
-        border-[#2B2B2B]
-        bg-[#181818]
+        border-slate-200
+        bg-[#f8f8f8]
+        dark:border-[#2B2B2B]
+        dark:bg-[#181818]
       "
     >
 
@@ -55,9 +66,10 @@ export default function RightSidebar() {
       <div
         className="
           border-b
-          border-[#2B2B2B]
+          border-slate-200
           px-5
           py-4
+          dark:border-[#2B2B2B]
         "
       >
 
@@ -67,7 +79,8 @@ export default function RightSidebar() {
             font-semibold
             uppercase
             tracking-widest
-            text-[#858585]
+            text-slate-500
+            dark:text-[#858585]
           "
         >
           Skill Details
@@ -98,10 +111,10 @@ export default function RightSidebar() {
             "
             style={{
               backgroundColor:
-                `${selectedSkill.color}20`,
+                `${iconBorderColor}18`,
 
               border:
-                `1px solid ${selectedSkill.color}`,
+                `1px solid ${iconBorderColor}`,
             }}
           >
 
@@ -115,9 +128,8 @@ export default function RightSidebar() {
 
                 <Icon
                   size={32}
-                  color={
-                    selectedSkill.color
-                  }
+                  color={iconProps.color}
+                  className={iconProps.className}
                 />
 
               );
@@ -140,7 +152,8 @@ export default function RightSidebar() {
                 truncate
                 text-lg
                 font-semibold
-                text-white
+                text-slate-900
+                dark:text-white
               "
             >
               {selectedSkill.name}
@@ -152,7 +165,8 @@ export default function RightSidebar() {
                 truncate
                 text-sm
                 capitalize
-                text-[#9A9A9A]
+                text-slate-500
+                dark:text-[#9A9A9A]
               "
             >
               {selectedSkill.category}
@@ -179,9 +193,10 @@ export default function RightSidebar() {
       <section
         className="
           border-b
-          border-[#2B2B2B]
+          border-slate-200
           p-4
           xl:p-5
+          dark:border-[#2B2B2B]
         "
       >
 
@@ -190,7 +205,8 @@ export default function RightSidebar() {
             mb-3
             text-sm
             font-semibold
-            text-white
+            text-slate-900
+            dark:text-white
           "
         >
           Description
@@ -201,7 +217,8 @@ export default function RightSidebar() {
           className="
             text-sm
             leading-6
-            text-[#B9B9B9]
+            text-slate-600
+            dark:text-[#B9B9B9]
             break-words
           "
         >
@@ -222,9 +239,10 @@ export default function RightSidebar() {
       <section
         className="
           border-b
-          border-[#2B2B2B]
+          border-slate-200
           p-4
           xl:p-5
+          dark:border-[#2B2B2B]
         "
       >
 
@@ -233,7 +251,8 @@ export default function RightSidebar() {
             mb-4
             text-sm
             font-semibold
-            text-white
+            text-slate-900
+            dark:text-white
           "
         >
           Performance
@@ -303,9 +322,10 @@ export default function RightSidebar() {
       <section
         className="
           border-b
-          border-[#2B2B2B]
+          border-slate-200
           p-4
           xl:p-5
+          dark:border-[#2B2B2B]
         "
       >
 
@@ -314,7 +334,8 @@ export default function RightSidebar() {
             mb-4
             text-sm
             font-semibold
-            text-white
+            text-slate-900
+            dark:text-white
           "
         >
           Quick Stats
@@ -402,7 +423,8 @@ export default function RightSidebar() {
             mb-4
             text-sm
             font-semibold
-            text-white
+            text-slate-900
+            dark:text-white
           "
         >
           Technologies
@@ -427,12 +449,15 @@ export default function RightSidebar() {
                 truncate
                 rounded-md
                 border
-                border-[#3B3B3B]
-                bg-[#252526]
+                border-slate-200
+                bg-white
                 px-3
                 py-1.5
                 text-xs
-                text-[#D4D4D4]
+                text-slate-700
+                dark:border-[#3B3B3B]
+                dark:bg-[#252526]
+                dark:text-[#D4D4D4]
               "
             >
               {tech}
@@ -457,7 +482,8 @@ export default function RightSidebar() {
             mt-8
             text-sm
             font-semibold
-            text-white
+            text-slate-900
+            dark:text-white
           "
         >
           Connected Skills
@@ -480,9 +506,13 @@ export default function RightSidebar() {
                   items-center
                   justify-between
                   rounded-lg
-                  bg-[#252526]
+                  border
+                  border-slate-200/80
+                  bg-white
                   px-3
                   py-2
+                  dark:border-transparent
+                  dark:bg-[#252526]
                 "
               >
 
@@ -496,7 +526,7 @@ export default function RightSidebar() {
 
                   <Database
                     size={14}
-                    className="text-[#6EA8FE]"
+                    className="text-blue-600 dark:text-[#6EA8FE]"
                   />
 
 
@@ -505,7 +535,8 @@ export default function RightSidebar() {
                       max-w-[120px]
                       truncate
                       text-sm
-                      text-[#D4D4D4]
+                      text-slate-700
+                      dark:text-[#D4D4D4]
                     "
                   >
                     {connection.target}
@@ -519,7 +550,8 @@ export default function RightSidebar() {
                   className="
                     text-xs
                     font-medium
-                    text-[#7CB342]
+                    text-emerald-600
+                    dark:text-[#7CB342]
                   "
                 >
                   {connection.strength}%
@@ -579,12 +611,12 @@ function MetricBar({
         "
       >
 
-        <span className="text-[#BDBDBD]">
+        <span className="text-slate-600 dark:text-[#BDBDBD]">
           {title}
         </span>
 
 
-        <span className="font-medium text-white">
+        <span className="font-medium text-slate-900 dark:text-white">
           {value}%
         </span>
 
@@ -598,7 +630,8 @@ function MetricBar({
           h-2
           overflow-hidden
           rounded-full
-          bg-[#2A2A2A]
+          bg-slate-200
+          dark:bg-[#2A2A2A]
         "
       >
 
@@ -655,9 +688,11 @@ function StatCard({
       className="
         rounded-lg
         border
-        border-[#2E2E2E]
-        bg-[#252526]
+        border-slate-200
+        bg-white
         p-3
+        dark:border-[#2E2E2E]
+        dark:bg-[#252526]
       "
     >
 
@@ -667,7 +702,8 @@ function StatCard({
           flex
           items-center
           gap-2
-          text-[#6EA8FE]
+          text-blue-600
+          dark:text-[#6EA8FE]
         "
       >
 
@@ -679,7 +715,8 @@ function StatCard({
       <p
         className="
           text-xs
-          text-[#8F8F8F]
+          text-slate-500
+          dark:text-[#8F8F8F]
         "
       >
         {label}
@@ -692,7 +729,8 @@ function StatCard({
           truncate
           text-sm
           font-semibold
-          text-white
+          text-slate-900
+          dark:text-white
         "
       >
         {value}

@@ -30,10 +30,13 @@ export function ProjectWindow() {
         overflow-hidden
         rounded-3xl
         border
-        border-white/10
-        bg-zinc-900/90
-        shadow-[0_30px_80px_rgba(0,0,0,0.45)]
+        border-slate-200/90
+        bg-white/85
+        shadow-[0_25px_70px_rgba(15,23,42,0.1)]
         backdrop-blur-xl
+        dark:border-white/10
+        dark:bg-zinc-900/90
+        dark:shadow-[0_30px_80px_rgba(0,0,0,0.45)]
       "
     >
       <WindowHeader />

@@ -1,17 +1,19 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useSyncExternalStore } from "react";
 import { useTheme } from "next-themes";
 import { AnimatePresence, motion } from "framer-motion";
 import { Moon, Sun } from "lucide-react";
 
+const emptySubscribe = () => () => {};
+
 export default function ThemeToggle() {
   const { resolvedTheme, setTheme } = useTheme();
-  const [mounted, setMounted] = useState(false);
-
-  useEffect(() => {
-    setMounted(true);
-  }, []);
+  const mounted = useSyncExternalStore(
+    emptySubscribe,
+    () => true,
+    () => false
+  );
 
   if (!mounted) {
     return (
@@ -21,9 +23,13 @@ export default function ThemeToggle() {
           w-11
           rounded-2xl
           border
-          border-white/10
-          bg-white/5
+          border-slate-200/80
+          bg-white/75
+          shadow-sm
           backdrop-blur-xl
+          dark:border-white/10
+          dark:bg-white/5
+          dark:shadow-none
         "
       />
     );
@@ -34,7 +40,8 @@ export default function ThemeToggle() {
   return (
     <button
       onClick={() => setTheme(isDark ? "light" : "dark")}
-      aria-label="Toggle Theme"
+      aria-label={isDark ? "Switch to Light Theme" : "Switch to Dark Theme"}
+      title={isDark ? "Switch to Light Mode" : "Switch to Dark Mode"}
       className="
         group
         relative
@@ -46,16 +53,23 @@ export default function ThemeToggle() {
         overflow-hidden
         rounded-2xl
         border
-        border-white/10
-        bg-white/5
+        border-slate-200/80
+        bg-white/75
+        shadow-sm
         backdrop-blur-xl
         transition-all
         duration-300
         hover:-translate-y-1
-        hover:border-blue-500/50
-        hover:bg-blue-500/10
+        hover:border-amber-500/40
+        hover:bg-amber-50
         hover:shadow-lg
-        hover:shadow-blue-500/20
+        hover:shadow-amber-500/15
+        dark:border-white/10
+        dark:bg-white/5
+        dark:shadow-none
+        dark:hover:border-blue-500/50
+        dark:hover:bg-blue-500/10
+        dark:hover:shadow-blue-500/20
       "
     >
       <AnimatePresence mode="wait">
@@ -88,7 +102,7 @@ export default function ThemeToggle() {
           ) : (
             <Sun
               size={18}
-              className="text-orange-400"
+              className="text-amber-500"
             />
           )}
         </motion.div>

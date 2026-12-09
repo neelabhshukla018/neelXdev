@@ -4,7 +4,7 @@ import LiveTyping from "./LiveTyping";
 
 export default function CodeEditor() {
   return (
-    <div className="flex h-full flex-1 bg-[#1e1e1e]">
+    <div className="flex h-full flex-1 bg-white dark:bg-[#1e1e1e]">
       {/* ================= Line Numbers ================= */}
 
       <div
@@ -19,9 +19,12 @@ export default function CodeEditor() {
           items-end
 
           border-r
-          border-[#2d2d2d]
-
-          bg-[#1e1e1e]
+          border-slate-200
+          bg-[#fafafa]
+          text-slate-400
+          dark:border-[#2d2d2d]
+          dark:bg-[#1e1e1e]
+          dark:text-[#6b6b6b]
 
           px-2
           sm:px-2.5
@@ -38,8 +41,6 @@ export default function CodeEditor() {
 
           leading-6
           lg:leading-8
-
-          text-[#6b6b6b]
 
           select-none
         "

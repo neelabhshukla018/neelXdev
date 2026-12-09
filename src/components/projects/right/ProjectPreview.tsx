@@ -79,7 +79,8 @@ export function ProjectPreview() {
         w-full
         overflow-hidden
         rounded-2xl
-        bg-zinc-950
+        bg-slate-100
+        dark:bg-zinc-950
       "
     >
       <AnimatePresence mode="wait">

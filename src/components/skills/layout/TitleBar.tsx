@@ -31,11 +31,13 @@ export default function TitleBar() {
     items-center
     justify-between
     border-b
-    border-[#313131]
-    bg-[#181818]
+    border-slate-200
+    bg-[#f3f3f3]
     px-2
     sm:px-3
     select-none
+    dark:border-[#313131]
+    dark:bg-[#181818]
   "
 >
       {/* =====================================================
@@ -77,11 +79,11 @@ export default function TitleBar() {
     gap-1
   "
 >
-          <button className="rounded p-1.5 text-[#858585] transition hover:bg-[#2A2D2E] hover:text-white">
+          <button className="rounded p-1.5 text-slate-500 transition hover:bg-slate-200/80 hover:text-slate-900 dark:text-[#858585] dark:hover:bg-[#2A2D2E] dark:hover:text-white">
             <ChevronLeft size={16} />
           </button>
 
-          <button className="rounded p-1.5 text-[#858585] transition hover:bg-[#2A2D2E] hover:text-white">
+          <button className="rounded p-1.5 text-slate-500 transition hover:bg-slate-200/80 hover:text-slate-900 dark:text-[#858585] dark:hover:bg-[#2A2D2E] dark:hover:text-white">
             <ChevronRight size={16} />
           </button>
         </div>
@@ -111,15 +113,17 @@ items-center
 gap-2
 rounded-md
 border
-border-[#2F2F2F]
-bg-[#252526]
+border-slate-300/90
+bg-white
 px-2
 sm:px-3
+dark:border-[#2F2F2F]
+dark:bg-[#252526]
 "
 >
           <Search
             size={15}
-            className="text-[#8B8B8B]"
+            className="text-slate-500 dark:text-[#8B8B8B]"
           />
 
           <input
@@ -131,7 +135,9 @@ truncate
 bg-transparent
 text-xs
 sm:text-sm
-text-[#C8C8C8]
+text-slate-700
+outline-none
+dark:text-[#C8C8C8]
 "
           />
         </div>
@@ -149,11 +155,11 @@ items-center
 gap-1
 "
 >
-        <button className="rounded p-2 text-[#8A8A8A] transition hover:bg-[#2A2D2E] hover:text-white">
+        <button className="rounded p-2 text-slate-500 transition hover:bg-slate-200/80 hover:text-slate-900 dark:text-[#8A8A8A] dark:hover:bg-[#2A2D2E] dark:hover:text-white">
           <SplitSquareHorizontal size={17} />
         </button>
 
-        <button className="rounded p-2 text-[#8A8A8A] transition hover:bg-[#2A2D2E] hover:text-white">
+        <button className="rounded p-2 text-slate-500 transition hover:bg-slate-200/80 hover:text-slate-900 dark:text-[#8A8A8A] dark:hover:bg-[#2A2D2E] dark:hover:text-white">
           <MoreHorizontal size={17} />
         </button>
       </div>

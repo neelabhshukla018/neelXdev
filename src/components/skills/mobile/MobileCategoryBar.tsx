@@ -13,6 +13,7 @@ import {
 } from "lucide-react";
 
 import { useExplorer } from "../hooks/useExplorer";
+import { getAdaptiveIconProps } from "../utils/iconColor";
 
 
 const CATEGORIES = [
@@ -86,8 +87,10 @@ export default function MobileCategoryBar() {
     <div
       className="
         border-b
-        border-[#2B2B2B]
-        bg-[#181818]
+        border-slate-200
+        bg-[#f8f8f8]
+        dark:border-[#2B2B2B]
+        dark:bg-[#181818]
       "
     >
 
@@ -111,7 +114,8 @@ export default function MobileCategoryBar() {
             py-2
             pr-12
             scrollbar-thin
-            scrollbar-thumb-[#3A3A3A]
+            scrollbar-thumb-slate-300
+            dark:scrollbar-thumb-[#3A3A3A]
           "
         >
 
@@ -151,7 +155,7 @@ export default function MobileCategoryBar() {
 
                   :
 
-                  "bg-[#252526] text-[#BDBDBB] hover:bg-[#333333]"
+                  "bg-white text-slate-700 border border-slate-200 hover:bg-slate-100 dark:border-transparent dark:bg-[#252526] dark:text-[#BDBDBB] dark:hover:bg-[#333333]"
                 }
 
               `}
@@ -195,11 +199,15 @@ export default function MobileCategoryBar() {
             justify-center
             rounded-full
             border
-            border-[#333]
-            bg-[#252526]/90
-            text-[#888]
+            border-slate-200
+            bg-white/90
+            text-slate-600
             backdrop-blur
-            hover:text-white
+            hover:text-slate-950
+            dark:border-[#333]
+            dark:bg-[#252526]/90
+            dark:text-[#888]
+            dark:hover:text-white
           "
 
         >
@@ -226,7 +234,8 @@ export default function MobileCategoryBar() {
         className="
           relative
           border-t
-          border-[#2B2B2B]
+          border-slate-200
+          dark:border-[#2B2B2B]
         "
       >
 
@@ -243,7 +252,8 @@ export default function MobileCategoryBar() {
             py-2
             pr-12
             scrollbar-thin
-            scrollbar-thumb-[#3A3A3A]
+            scrollbar-thumb-slate-300
+            dark:scrollbar-thumb-[#3A3A3A]
           "
         >
 
@@ -290,11 +300,11 @@ export default function MobileCategoryBar() {
 
                   ?
 
-                  "border-[#007ACC] bg-[#37373D] text-white"
+                  "border-[#007ACC] bg-[#007ACC]/12 font-medium text-[#005A9E] dark:bg-[#37373D] dark:text-white"
 
                   :
 
-                  "border-[#333333] bg-[#252526] text-[#BDBDBD] hover:bg-[#333333]"
+                  "border-slate-200 bg-white text-slate-700 hover:bg-slate-100 dark:border-[#333333] dark:bg-[#252526] dark:text-[#BDBDBD] dark:hover:bg-[#333333]"
                 }
 
 
@@ -310,6 +320,8 @@ export default function MobileCategoryBar() {
 
                 const Icon =
                   skill.icon;
+                const iconProps =
+                  getAdaptiveIconProps(skill.color);
 
 
                 return (
@@ -318,7 +330,8 @@ export default function MobileCategoryBar() {
 
                     size={14}
 
-                    color={skill.color}
+                    color={iconProps.color}
+                    className={iconProps.className}
 
                   />
 
@@ -352,7 +365,8 @@ export default function MobileCategoryBar() {
                 items-center
                 gap-2
                 text-xs
-                text-[#777]
+                text-slate-500
+                dark:text-[#777]
               "
 
             >
@@ -400,11 +414,15 @@ export default function MobileCategoryBar() {
             justify-center
             rounded-full
             border
-            border-[#333]
-            bg-[#252526]/90
-            text-[#888]
+            border-slate-200
+            bg-white/90
+            text-slate-600
             backdrop-blur
-            hover:text-white
+            hover:text-slate-950
+            dark:border-[#333]
+            dark:bg-[#252526]/90
+            dark:text-[#888]
+            dark:hover:text-white
           "
 
         >

@@ -16,6 +16,7 @@ import {
 } from "lucide-react";
 
 import { useEditor } from "../hooks/useEditor";
+import { getAdaptiveIconProps } from "../utils/iconColor";
 
 import Tabs from "./Tabs";
 
@@ -34,14 +35,16 @@ export default function Editor() {
 
   if (!selectedSkill) {
     return (
-      <div className="flex h-full items-center justify-center bg-[#1E1E1E] text-[#7D7D7D]">
+      <div className="flex h-full items-center justify-center bg-white text-slate-400 dark:bg-[#1E1E1E] dark:text-[#7D7D7D]">
         Select a skill from Explorer.
       </div>
     );
   }
 
+  const iconProps = getAdaptiveIconProps(selectedSkill.color);
+
   return (
-    <div className="flex h-full flex-col bg-[#1E1E1E]">
+    <div className="flex h-full flex-col bg-white dark:bg-[#1E1E1E]">
       {/* =====================================================
           TABS
       ====================================================== */}
@@ -61,11 +64,13 @@ export default function Editor() {
     overflow-x-auto
     whitespace-nowrap
     border-b
-    border-[#2B2B2B]
+    border-slate-200
     px-3
     md:px-4
     text-xs
-    text-[#9D9D9D]
+    text-slate-500
+    dark:border-[#2B2B2B]
+    dark:text-[#9D9D9D]
   "
 >
         {breadcrumbs.map((crumb, index) => (
@@ -76,7 +81,7 @@ export default function Editor() {
             <span>{crumb.label}</span>
 
             {index !== breadcrumbs.length - 1 && (
-              <span className="text-[#5F5F5F]">
+              <span className="text-slate-400 dark:text-[#5F5F5F]">
                 /
               </span>
             )}
@@ -96,9 +101,10 @@ items-center
 justify-between
 gap-3
 border-b
-border-[#2B2B2B]
+border-slate-200
 px-3
 md:px-5
+dark:border-[#2B2B2B]
 "
 >
         <div
@@ -111,7 +117,8 @@ gap-3
 >
           <FileCode2
             size={18}
-            color={selectedSkill.color}
+            color={iconProps.color}
+            className={iconProps.className}
           />
 
           <div>
@@ -120,8 +127,9 @@ className="
 truncate
 text-sm
 font-semibold
-text-white
+text-slate-900
 md:text-base
+dark:text-white
 "
 >
               {selectedSkill.name}
@@ -132,8 +140,9 @@ className="
 max-w-[180px]
 truncate
 text-xs
-text-[#8A8A8A]
+text-slate-500
 md:max-w-none
+dark:text-[#8A8A8A]
 "
 >
               {filePath}
@@ -146,13 +155,16 @@ className="
 hidden
 rounded
 border
-border-[#313131]
-bg-[#252526]
+border-slate-200
+bg-slate-100
 px-3
 py-1
 text-xs
-text-[#BFBFBF]
+text-slate-700
 sm:block
+dark:border-[#313131]
+dark:bg-[#252526]
+dark:text-[#BFBFBF]
 "
 >
           {language}
@@ -177,15 +189,18 @@ overflow-auto
           <div className="
 select-none
 border-r
-border-[#2B2B2B]
-bg-[#1B1B1B]
+border-slate-200
+bg-[#fafafa]
 px-2
 py-5
 text-right
 text-xs
-text-[#6F6F6F]
+text-slate-400
 md:px-4
 md:text-sm
+dark:border-[#2B2B2B]
+dark:bg-[#1B1B1B]
+dark:text-[#6F6F6F]
 ">
             {Array.from({
                 //if you want to add line numbers
@@ -207,138 +222,140 @@ md:text-sm
           <div className="flex-1 px-6 py-5 font-mono
 text-[12px]
 leading-6
+text-slate-700
 sm:text-[13px]
 md:text-[15px]
-md:leading-7">
+md:leading-7
+dark:text-[#CCCCCC]">
             <div>
-              <span className="text-[#569CD6]">
+              <span className="text-[#0000FF] dark:text-[#569CD6]">
                 export
               </span>{" "}
-              <span className="text-[#569CD6]">
+              <span className="text-[#0000FF] dark:text-[#569CD6]">
                 const
               </span>{" "}
-              <span className="text-[#9CDCFE]">
+              <span className="text-[#001080] dark:text-[#9CDCFE]">
                 {selectedSkill.id}
               </span>{" "}
-              <span className="text-white">=</span>{" "}
-              <span className="text-[#DCDCAA]">
+              <span className="text-slate-900 dark:text-white">=</span>{" "}
+              <span className="text-[#795E26] dark:text-[#DCDCAA]">
                 {"{"}
               </span>
             </div>
 
             <div className="ml-8">
-              <span className="text-[#9CDCFE]">
+              <span className="text-[#001080] dark:text-[#9CDCFE]">
                 name
               </span>
-              <span className="text-white">:</span>{" "}
-              <span className="text-[#CE9178]">
+              <span className="text-slate-900 dark:text-white">:</span>{" "}
+              <span className="text-[#A31515] dark:text-[#CE9178]">
                 "{selectedSkill.name}"
               </span>
               ,
             </div>
 
             <div className="ml-8">
-              <span className="text-[#9CDCFE]">
+              <span className="text-[#001080] dark:text-[#9CDCFE]">
                 category
               </span>
-              <span className="text-white">:</span>{" "}
-              <span className="text-[#CE9178]">
+              <span className="text-slate-900 dark:text-white">:</span>{" "}
+              <span className="text-[#A31515] dark:text-[#CE9178]">
                 "{selectedSkill.category}"
               </span>
               ,
             </div>
 
             <div className="ml-8">
-              <span className="text-[#9CDCFE]">
+              <span className="text-[#001080] dark:text-[#9CDCFE]">
                 level
               </span>
-              <span className="text-white">:</span>{" "}
-              <span className="text-[#4EC9B0]">
+              <span className="text-slate-900 dark:text-white">:</span>{" "}
+              <span className="text-[#267F99] dark:text-[#4EC9B0]">
                 "{selectedSkill.level}"
               </span>
               ,
             </div>
 
             <div className="ml-8">
-              <span className="text-[#9CDCFE]">
+              <span className="text-[#001080] dark:text-[#9CDCFE]">
                 status
               </span>
-              <span className="text-white">:</span>{" "}
-              <span className="text-[#4EC9B0]">
+              <span className="text-slate-900 dark:text-white">:</span>{" "}
+              <span className="text-[#267F99] dark:text-[#4EC9B0]">
                 "{selectedSkill.status}"
               </span>
               ,
             </div>
 
             <div className="ml-8">
-              <span className="text-[#9CDCFE]">
+              <span className="text-[#001080] dark:text-[#9CDCFE]">
                 description
               </span>
-              <span className="text-white">:</span>{" "}
-              <span className="text-[#CE9178]">
+              <span className="text-slate-900 dark:text-white">:</span>{" "}
+              <span className="text-[#A31515] dark:text-[#CE9178]">
                 "{selectedSkill.description}"
               </span>
               ,
             </div>
 
             <div className="ml-8">
-              <span className="text-[#9CDCFE]">
+              <span className="text-[#001080] dark:text-[#9CDCFE]">
                 experience
               </span>
-              <span className="text-white">:</span>{" "}
-              <span className="text-[#DCDCAA]">
+              <span className="text-slate-900 dark:text-white">:</span>{" "}
+              <span className="text-[#795E26] dark:text-[#DCDCAA]">
                 {"{"}
               </span>
             </div>
 
             <div className="ml-16">
-              <span className="text-[#9CDCFE]">
+              <span className="text-[#001080] dark:text-[#9CDCFE]">
                 years
               </span>
-              <span className="text-white">:</span>{" "}
-              <span className="text-[#B5CEA8]">
+              <span className="text-slate-900 dark:text-white">:</span>{" "}
+              <span className="text-[#098658] dark:text-[#B5CEA8]">
                 {selectedSkill.experience.years}
               </span>
               ,
             </div>
 
             <div className="ml-16">
-              <span className="text-[#9CDCFE]">
+              <span className="text-[#001080] dark:text-[#9CDCFE]">
                 months
               </span>
-              <span className="text-white">:</span>{" "}
-              <span className="text-[#B5CEA8]">
+              <span className="text-slate-900 dark:text-white">:</span>{" "}
+              <span className="text-[#098658] dark:text-[#B5CEA8]">
                 {selectedSkill.experience.months}
               </span>
             </div>
 
-            <div className="ml-8 text-[#DCDCAA]">
+            <div className="ml-8 text-[#795E26] dark:text-[#DCDCAA]">
               {"}"},
             </div>
 
             <div className="ml-8">
-              <span className="text-[#9CDCFE]">
+              <span className="text-[#001080] dark:text-[#9CDCFE]">
                 proficiency
               </span>
-              <span className="text-white">:</span>{" "}
-              <span className="text-[#B5CEA8]">
+              <span className="text-slate-900 dark:text-white">:</span>{" "}
+              <span className="text-[#098658] dark:text-[#B5CEA8]">
                 {selectedSkill.metrics.proficiency}
               </span>
               ,
             </div>
 
             <div className="ml-8">
-              <span className="text-[#9CDCFE]">
+              <span className="text-[#001080] dark:text-[#9CDCFE]">
                 projects
               </span>
-              <span className="text-white">:</span>{" "}
-              <span className="text-[#B5CEA8]">
+              <span className="text-slate-900 dark:text-white">:</span>{" "}
+              <span className="text-[#098658] dark:text-[#B5CEA8]">
                 {selectedSkill.projects.length}
               </span>
               ,
             </div>
 
-            <div className="text-[#DCDCAA]">
+            <div className="text-[#795E26] dark:text-[#DCDCAA]">
               {"};"}
             </div>
           </div>
@@ -357,12 +374,15 @@ items-center
 justify-between
 overflow-hidden
 border-t
-border-[#2B2B2B]
-bg-[#181818]
+border-slate-200
+bg-[#f3f3f3]
 px-3
 text-xs
-text-[#9B9B9B]
+text-slate-500
 md:px-4
+dark:border-[#2B2B2B]
+dark:bg-[#181818]
+dark:text-[#9B9B9B]
 "
 >
         <div

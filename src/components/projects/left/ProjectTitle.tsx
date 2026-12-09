@@ -19,7 +19,7 @@ export function ProjectTitle() {
           items-center
           rounded-full
           border
-          border-blue-500/20
+          border-blue-600/20
           bg-blue-500/10
           px-3
           py-1
@@ -27,7 +27,9 @@ export function ProjectTitle() {
           font-medium
           uppercase
           tracking-[0.25em]
-          text-blue-400
+          text-blue-700
+          dark:border-blue-500/20
+          dark:text-blue-400
         "
       >
         Featured Project
@@ -43,7 +45,8 @@ export function ProjectTitle() {
           text-3xl
           font-bold
           leading-tight
-          text-white
+          text-slate-900
+          dark:text-white
           sm:text-4xl
           lg:text-5xl
         "
@@ -61,7 +64,8 @@ export function ProjectTitle() {
           max-w-xl
           text-base
           font-medium
-          text-zinc-400
+          text-slate-600
+          dark:text-zinc-400
           sm:text-lg
         "
       >

@@ -12,7 +12,7 @@ const JsonSyntax = ({ content }: JsonSyntaxProps) => {
           // JSON Keys
           if (/^".*":$/.test(part.trim())) {
             return (
-              <span key={i} className="text-[#79C0FF]">
+              <span key={i} className="text-[#0550AE] dark:text-[#79C0FF]">
                 {part}
               </span>
             );
@@ -21,7 +21,7 @@ const JsonSyntax = ({ content }: JsonSyntaxProps) => {
           // JSON Strings
           if (/^".*"$/.test(part.trim())) {
             return (
-              <span key={i} className="text-[#A5D6FF]">
+              <span key={i} className="text-[#0A3069] dark:text-[#A5D6FF]">
                 {part}
               </span>
             );
@@ -30,7 +30,7 @@ const JsonSyntax = ({ content }: JsonSyntaxProps) => {
           // Numbers
           if (/^\d+$/.test(part.trim())) {
             return (
-              <span key={i} className="text-[#E3B341]">
+              <span key={i} className="text-[#953800] dark:text-[#E3B341]">
                 {part}
               </span>
             );
@@ -39,7 +39,7 @@ const JsonSyntax = ({ content }: JsonSyntaxProps) => {
           // Boolean
           if (/^(true|false)$/.test(part.trim())) {
             return (
-              <span key={i} className="text-[#FF7B72]">
+              <span key={i} className="text-[#CF222E] dark:text-[#FF7B72]">
                 {part}
               </span>
             );
@@ -48,14 +48,14 @@ const JsonSyntax = ({ content }: JsonSyntaxProps) => {
           // Null
           if (/^null$/.test(part.trim())) {
             return (
-              <span key={i} className="text-[#FF7B72]">
+              <span key={i} className="text-[#CF222E] dark:text-[#FF7B72]">
                 {part}
               </span>
             );
           }
 
           return (
-            <span key={i} className="text-[#C9D1D9]">
+            <span key={i} className="text-slate-800 dark:text-[#C9D1D9]">
               {part}
             </span>
           );
