@@ -1,44 +1,7 @@
 import { Project } from "../types/project";
 
 export const projects: Project[] = [
-  {
-    id: "despire",
-
-    title: "Despire",
-
-    subtitle: "AI Blogging Platform",
-
-    description:
-      "A full-stack AI blogging platform featuring AI content generation, AI image generation, authentication, blog management, comments, likes, bookmarks, subscriptions, and PWA support.",
-
-    techStack: [
-      { id: "react", name: "React" },
-      { id: "vite", name: "Vite" },
-      { id: "tailwind", name: "Tailwind CSS" },
-      { id: "node", name: "Node.js" },
-      { id: "express", name: "Express.js" },
-      { id: "mongodb", name: "MongoDB" },
-      { id: "clerk", name: "Clerk" },
-      { id: "cloudinary", name: "Cloudinary" },
-      { id: "groq", name: "Groq AI" },
-    ],
-
-    preview: {
-      images: [
-        "/projects/images/despire/home.webp",
-        "/projects/images/despire/Dashboard.png",
-        "/projects/images/despire/contact.png",
-        "/projects/images/despire/About.png",
-      ],
-    },
-
-    links: {
-      github: "https://github.com/neelabhshukla018/Despiree-_Blogs",
-      demo: "https://despire-blogsmt.netlify.app/",
-    },
-
-    featured: true,
-  },
+ 
 
 //   {
 //     id: "naxity",
@@ -339,6 +302,45 @@ description:
 
   featured: true,
 },
+
+ {
+    id: "despire",
+
+    title: "Despire",
+
+    subtitle: "AI Blogging Platform",
+
+    description:
+      "A full-stack AI blogging platform featuring AI content generation, AI image generation, authentication, blog management, comments, likes, bookmarks, subscriptions, and PWA support.",
+
+    techStack: [
+      { id: "react", name: "React" },
+      { id: "vite", name: "Vite" },
+      { id: "tailwind", name: "Tailwind CSS" },
+      { id: "node", name: "Node.js" },
+      { id: "express", name: "Express.js" },
+      { id: "mongodb", name: "MongoDB" },
+      { id: "clerk", name: "Clerk" },
+      { id: "cloudinary", name: "Cloudinary" },
+      { id: "groq", name: "Groq AI" },
+    ],
+
+    preview: {
+      images: [
+        "/projects/images/despire/home.webp",
+        "/projects/images/despire/Dashboard.png",
+        "/projects/images/despire/contact.png",
+        "/projects/images/despire/About.png",
+      ],
+    },
+
+    links: {
+      github: "https://github.com/neelabhshukla018/Despiree-_Blogs",
+      demo: "https://despire-blogsmt.netlify.app/",
+    },
+
+    featured: true,
+  },
 
 
 ];
