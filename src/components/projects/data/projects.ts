@@ -292,6 +292,54 @@ export const projects: Project[] = [
 },
 
 
+{
+  id: "projx",
+
+  title: "ProjX",
+
+  subtitle: "Full-Stack Project Collaboration Platform",
+
+
+description:
+  "A full-stack collaboration platform featuring role-based authentication, project management, student applications, task tracking, and notifications. Deployed using 5 AWS services: EC2, EBS, VPC, IAM, and S3.",
+
+
+  techStack: [
+    { id: "react", name: "React" },
+    { id: "vite", name: "Vite" },
+    { id: "javascript", name: "JavaScript" },
+    { id: "tailwind", name: "Tailwind CSS" },
+    { id: "node", name: "Node.js" },
+    { id: "express", name: "Express.js" },
+    { id: "mongodb", name: "MongoDB Atlas" },
+    { id: "jwt", name: "JWT Authentication" },
+    { id: "aws-ec2", name: "AWS EC2" },
+    { id: "aws-ebs", name: "AWS EBS" },
+    { id: "aws-vpc", name: "AWS VPC" },
+    { id: "aws-iam", name: "AWS IAM" },
+    { id: "aws-s3", name: "AWS S3" },
+    { id: "pm2", name: "PM2" },
+  ],
+
+  preview: {
+    images: [
+      "/projects/images/Projx/Home.png",
+      "/projects/images/Projx/mac.png",
+      "/projects/images/Projx/Imagetrail.png",
+      "/projects/images/Projx/Projecvtdetail.png",
+            "/projects/images/Projx/AdminProjecvt.png",
+
+    ],
+  },
+
+  links: {
+    github: "https://github.com/neelabhshukla018/ProjX",
+    demo: "http://13.54.148.154/",
+  },
+
+  featured: true,
+},
+
 
 ];
 
