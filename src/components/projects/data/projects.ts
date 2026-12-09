@@ -251,6 +251,48 @@ export const projects: Project[] = [
 
 
 
+{
+  id: "sstechnology",
+
+  title: "SS Technology",
+
+  subtitle: "Freelance Client Project | Industrial Equipment Website & Admin CMS",
+
+  description:
+    "A professional industrial equipment website developed for a freelance client. Built with a secure Supabase-powered admin CMS, enabling dynamic product catalogue management, category filtering, product specifications, certification management, image uploads, company profile updates, and customer quotation enquiries.",
+
+  techStack: [
+    { id: "react", name: "React" },
+    { id: "vite", name: "Vite" },
+    { id: "javascript", name: "JavaScript" },
+    { id: "tailwind", name: "Tailwind CSS" },
+    { id: "supabase", name: "Supabase" },
+    { id: "postgres", name: "PostgreSQL" },
+    { id: "supabase-auth", name: "Supabase Auth" },
+    { id: "storage", name: "Supabase Storage" },
+    { id: "framer", name: "Framer Motion" },
+    { id: "vercel", name: "Vercel" },
+  ],
+
+  preview: {
+    images: [
+      "/projects/images/sstechnology/Home.png",
+      "/projects/images/sstechnology/Contact.png",
+      "/projects/images/sstechnology/admin.png",
+      "/projects/images/sstechnology/contact.png",
+    ],
+  },
+
+  links: {
+    github: "https://github.com/neelabhshukla018/vinaytechno",
+    demo: "https://www.sstechlab.in/",
+  },
+
+  featured: true,
+},
+
+
+
 ];
 
 export default projects;
