@@ -206,6 +206,51 @@ export const projects: Project[] = [
 //       demo: "https://soulscribbles.vercel.app",
 //     },
 //   },
+
+
+  {
+    id: "socialint",
+
+    title: "SocialInt",
+
+    subtitle: "AI-Powered Social Intelligence Platform",
+
+    description:
+      "An AI-powered social intelligence platform that analyzes conversations and brand reputation across Instagram, Facebook, YouTube, X, Telegram, and Reddit. Features AI-driven insights, sentiment analysis, social monitoring, and actionable intelligence.",
+
+    techStack: [
+      { id: "next", name: "Next.js" },
+      { id: "typescript", name: "TypeScript" },
+      { id: "tailwind", name: "Tailwind CSS" },
+      { id: "node", name: "Node.js" },
+      { id: "express", name: "Express.js" },
+      { id: "fastapi", name: "FastAPI" },
+      { id: "postgres", name: "PostgreSQL" },
+      { id: "clerk", name: "Clerk" },
+      { id: "gemini", name: "Gemini AI" },
+      { id: "apify", name: "Apify" },
+    ],
+
+    preview: {
+      images: [
+        "/projects/images/socialint/Homepage.png",
+        "/projects/images/socialint/Dashboard.png",
+        "/projects/images/socialint/Settings.png",
+        "/projects/images/socialint/Trends.png",
+
+      ],
+    },
+
+    links: {
+      github: "https://github.com/neelabhshukla018/Socialint",
+      demo: "https://sociallint.netlify.app/",
+    },
+
+    featured: true,
+  },
+
+
+
 ];
 
 export default projects;
