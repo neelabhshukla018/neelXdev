@@ -4,13 +4,13 @@ import { motion } from "framer-motion";
 
 export default function TypingName() {
   return (
-    <div className="space-y-3">
+    <div className="space-y-2.5">
       {/* Intro */}
 
       <motion.h2
-        initial={{ opacity: 0, x: -25 }}
+        initial={{ opacity: 0, x: -20 }}
         animate={{ opacity: 1, x: 0 }}
-        transition={{ delay: 0.2, duration: 0.6 }}
+        transition={{ delay: 0.2, duration: 0.55 }}
         className="
           font-serif
           text-xl
@@ -20,47 +20,43 @@ export default function TypingName() {
           dark:text-[#A39D94]
 
           sm:text-2xl
-          md:text-3xl
+          md:text-[28px]
         "
       >
-        I'm
+        I&apos;m
       </motion.h2>
 
       {/* Name */}
 
       <motion.h1
-        initial={{ opacity: 0, y: 30 }}
+        initial={{ opacity: 0, y: 24 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ delay: 0.35, duration: 0.6 }}
         className="
           font-serif
-          font-semibold
-          leading-none
-          tracking-tight
+          font-medium
+          leading-[0.98]
+          tracking-[-0.03em]
 
           text-[52px]
-
           xs:text-[58px]
-
           sm:text-6xl
-
-          lg:text-7xl
-
-          xl:text-7xl
+          lg:text-[68px]
+          xl:text-[76px]
         "
       >
         <span className="text-[#262624] dark:text-[#FAF9F6]">
-          ℕ𝕖𝕖𝕝𝕒𝕓𝕙
+          Neelabh
         </span>
 
         <br />
 
-        <span className="text-[#262624] dark:text-[#FAF9F6]">
-          𝕊𝕙𝕦𝕜𝕝𝕒
-        </span>
-
-        <span className="ml-2 inline-block animate-blink text-[#D97757]">
-          |
+        <span className="inline-flex items-baseline text-[#262624] dark:text-[#FAF9F6]">
+          <span>Shukla</span>
+          <span
+            aria-hidden="true"
+            className="ml-2.5 inline-block h-[0.72em] w-[3px] translate-y-[0.04em] rounded-full bg-[#D97757] animate-blink"
+          />
         </span>
       </motion.h1>
     </div>

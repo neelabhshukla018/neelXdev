@@ -60,12 +60,12 @@ export default function Hero() {
           lg:flex-row
           lg:items-center
           lg:justify-between
-          lg:gap-12
+          lg:gap-8
           lg:px-8
           lg:pt-24
           lg:pb-0
-          xl:px-20
-          2xl:px-28
+          xl:px-16
+          2xl:px-24
         "
       >
         {/* Left */}
@@ -74,7 +74,9 @@ export default function Hero() {
             flex
             w-full
             justify-start
-            lg:w-[40%]
+            lg:w-[44%]
+            lg:-mt-10
+            xl:-mt-12
           "
         >
           <HeroLeft />
@@ -86,7 +88,7 @@ export default function Hero() {
             flex
             w-full
             justify-center
-            lg:w-[60%]
+            lg:w-[56%]
           "
         >
           <HeroRight />

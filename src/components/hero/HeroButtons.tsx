@@ -7,24 +7,24 @@ import { ArrowRight, Download } from "lucide-react";
 export default function HeroButtons() {
   return (
     <motion.div
-      initial={{ opacity: 0, y: 25 }}
+      initial={{ opacity: 0, y: 20 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{
-        delay: 0.9,
-        duration: 0.6,
+        delay: 0.75,
+        duration: 0.55,
       }}
       className="
-        mt-10
+        mt-8
         flex
         w-full
         flex-col
-        gap-4
+        gap-3.5
 
         sm:w-auto
         sm:flex-row
-        sm:flex-wrap
+        sm:flex-nowrap
         sm:items-center
-        sm:gap-5
+        sm:gap-4
       "
     >
       {/* ================= Projects Button ================= */}
@@ -47,16 +47,19 @@ export default function HeroButtons() {
             w-full
             items-center
             justify-center
-            gap-3
-            rounded-2xl
+            gap-2.5
+            whitespace-nowrap
+            rounded-xl
 
             bg-[#262624]
             text-[#FAF9F6]
 
-            px-7
-            py-4
+            px-6
+            py-3.5
 
+            text-sm
             font-semibold
+            sm:text-[15px]
 
             shadow-[0_10px_24px_rgba(38,38,36,0.14)]
 
@@ -79,7 +82,7 @@ export default function HeroButtons() {
           View Projects
 
           <ArrowRight
-            size={18}
+            size={17}
             className="transition-transform duration-300 group-hover:translate-x-1"
           />
         </motion.button>
@@ -106,9 +109,10 @@ export default function HeroButtons() {
             w-full
             items-center
             justify-center
-            gap-3
+            gap-2.5
+            whitespace-nowrap
 
-            rounded-2xl
+            rounded-xl
 
             border
             border-[#E5E0D8]
@@ -116,10 +120,12 @@ export default function HeroButtons() {
             text-[#262624]
             shadow-[0_4px_14px_rgba(38,38,36,0.04)]
 
-            px-7
-            py-4
+            px-6
+            py-3.5
 
+            text-sm
             font-semibold
+            sm:text-[15px]
 
             transition-all
             duration-300
@@ -141,7 +147,7 @@ export default function HeroButtons() {
           Download Resume
 
           <Download
-            size={18}
+            size={17}
             className="transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:text-[#D97757]"
           />
         </motion.button>

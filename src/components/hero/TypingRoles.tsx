@@ -6,30 +6,29 @@ import { motion } from "framer-motion";
 export default function TypingRoles() {
   return (
     <motion.div
-      initial={{ opacity: 0, y: 25 }}
+      initial={{ opacity: 0, y: 20 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{
-        delay: 0.6,
-        duration: 0.6,
+        delay: 0.55,
+        duration: 0.55,
       }}
       className="
-        mt-6
+        mt-5
         flex
-        items-start
-        gap-3
+        items-center
+        gap-2.5
 
-        sm:mt-8
-        sm:items-center
+        sm:mt-6
       "
     >
       {/* Prompt */}
 
       <span
         className="
+          font-mono
           text-base
           font-semibold
           text-[#D97757]
-
           sm:text-lg
         "
       >
@@ -40,16 +39,17 @@ export default function TypingRoles() {
 
       <h3
         className="
-          min-h-[52px]
+          min-h-[32px]
 
           text-lg
           font-medium
-          leading-relaxed
+          leading-snug
+          tracking-tight
           text-[#68635C]
           dark:text-[#A39D94]
 
-          sm:min-h-[32px]
-          sm:text-2xl
+          sm:text-xl
+          xl:text-2xl
         "
       >
         <Typewriter

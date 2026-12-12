@@ -17,7 +17,7 @@ export default function HeroLeft() {
       className="
         flex
         w-full
-        max-w-[620px]
+        max-w-[580px]
         flex-col
         justify-center
 
@@ -28,7 +28,6 @@ export default function HeroLeft() {
         pt-2
         pb-10
 
-        lg:max-w-none
         lg:px-0
         lg:py-0
       "
@@ -41,42 +40,44 @@ export default function HeroLeft() {
 
       <TypingRoles />
 
-      {/* ================= Info ================= */}
+      {/* ================= Editorial Metadata Grid ================= */}
 
       <div
         className="
-          mt-6
-          lg:mt-8
+          mt-7
+          border-t
+          border-[#E5E0D8]
+          pt-6
+          dark:border-[#FAF9F6]/12
 
-          flex
-          flex-col
-          gap-4
+          grid
+          grid-cols-1
+          gap-x-6
+          gap-y-3.5
 
-          sm:flex-row
-          sm:flex-wrap
-          sm:gap-6
+          sm:grid-cols-2
         "
       >
         {/* Location */}
 
-        <div className="flex items-center gap-2 text-sm text-[#68635C] dark:text-[#A39D94] sm:text-base">
-          <MapPin size={18} className="text-[#827D75] dark:text-[#A39D94]" />
+        <div className="flex items-center gap-2.5 text-sm text-[#68635C] dark:text-[#A39D94]">
+          <MapPin size={16} className="shrink-0 text-[#827D75] dark:text-[#A39D94]" />
           <span>Lucknow, India</span>
         </div>
 
         {/* Education */}
 
-        <div className="flex items-center gap-2 text-sm text-[#68635C] dark:text-[#A39D94] sm:text-base">
-          <GraduationCap size={18} className="text-[#827D75] dark:text-[#A39D94]" />
+        <div className="flex items-center gap-2.5 text-sm text-[#68635C] dark:text-[#A39D94]">
+          <GraduationCap size={16} className="shrink-0 text-[#827D75] dark:text-[#A39D94]" />
           <span>B.Tech CSE • SRMU</span>
         </div>
 
         {/* Internship */}
 
-        <div className="flex items-center gap-2 text-sm text-[#68635C] dark:text-[#A39D94] sm:text-base">
-          <Briefcase size={18} className="text-[#827D75] dark:text-[#A39D94]" />
+        <div className="flex items-center gap-2.5 text-sm text-[#68635C] dark:text-[#A39D94]">
+          <Briefcase size={16} className="shrink-0 text-[#827D75] dark:text-[#A39D94]" />
 
-          <span>
+          <span className="truncate">
             Full Stack Intern @{" "}
             <Link
               href="https://iitiancraft.com/"
@@ -102,10 +103,10 @@ export default function HeroLeft() {
 
         {/* Current Work */}
 
-        <div className="flex items-center gap-2 text-sm text-[#262624] dark:text-[#FAF9F6] sm:text-base">
-          <Sparkles size={18} className="text-[#D97757]" />
+        <div className="flex items-center gap-2.5 text-sm text-[#262624] dark:text-[#FAF9F6]">
+          <Sparkles size={16} className="shrink-0 text-[#D97757]" />
 
-          <span>
+          <span className="truncate">
             Building{" "}
             <span className="font-semibold">
               naXity
@@ -120,9 +121,7 @@ export default function HeroLeft() {
 
       {/* ================= Buttons ================= */}
 
-      <div className="mt-5 lg:mt-3">
-        <HeroButtons />
-      </div>
+      <HeroButtons />
     </div>
   );
 }
