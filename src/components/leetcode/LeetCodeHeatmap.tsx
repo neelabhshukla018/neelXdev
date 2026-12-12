@@ -40,13 +40,13 @@ const LEVEL_ORDER: LeetCodeCalendarLevel[] = [
 const LEVEL_STYLES: Record<LeetCodeCalendarLevel, string> = {
   NONE: "bg-[#F0EAE0] border-[#E5E0D8] dark:bg-[#2A2825] dark:border-[#FAF9F6]/10",
   FIRST_QUARTILE:
-    "bg-[#F5D5C8] border-[#EBC0AE] dark:bg-[#4A2E24] dark:border-[#633C2E]",
+    "bg-[#9be9a8] border-[#84d892] dark:bg-[#0e4429] dark:border-[#185d39]",
   SECOND_QUARTILE:
-    "bg-[#E8A98E] border-[#DE9576] dark:bg-[#7A4431] dark:border-[#94533C]",
+    "bg-[#40c463] border-[#30b052] dark:bg-[#006d32] dark:border-[#098440]",
   THIRD_QUARTILE:
-    "bg-[#D97757] border-[#C66444] dark:bg-[#B45B3E] dark:border-[#CA6B4B]",
+    "bg-[#30a14e] border-[#268b40] dark:bg-[#26a641] dark:border-[#34bd51]",
   FOURTH_QUARTILE:
-    "bg-[#A84E32] border-[#8F3F26] dark:bg-[#D97757] dark:border-[#EA8E70]",
+    "bg-[#216e39] border-[#19582c] dark:bg-[#39d353] dark:border-[#52e26b]",
 };
 
 const MONTH_NAMES = [
