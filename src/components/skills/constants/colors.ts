@@ -2,10 +2,9 @@
 
 /**
  * ==========================================================
- * VS CODE + MACOS COLOR SYSTEM
+ * EDITORIAL WORKSPACE COLOR SYSTEM
  * ==========================================================
- * Centralized color palette used across the Skills section.
- * Avoid hardcoding colors inside components.
+ * Centralized Claude-inspired color palette used across Skills.
  */
 
 export const COLORS = {
@@ -13,159 +12,159 @@ export const COLORS = {
    * BRAND
    * ====================================================== */
   brand: {
-    primary: "#007ACC",
-    secondary: "#3794FF",
-    accent: "#4FC1FF",
+    primary: "#262624",
+    secondary: "#827D75",
+    accent: "#D97757",
   },
 
   /* ========================================================
-   * MACOS TRAFFIC LIGHTS
+   * WINDOW CONTROLS
    * ====================================================== */
   mac: {
-    red: "#FF5F57",
-    yellow: "#FEBC2E",
-    green: "#28C840",
+    red: "#D97757",
+    yellow: "#827D75",
+    green: "#262624",
   },
 
   /* ========================================================
    * DARK THEME
    * ====================================================== */
   dark: {
-    background: "#1E1E1E",
-    secondaryBackground: "#252526",
-    tertiaryBackground: "#2D2D30",
+    background: "#262624",
+    secondaryBackground: "#2A2825",
+    tertiaryBackground: "#33312E",
 
-    activityBar: "#181818",
-    sidebar: "#252526",
-    explorer: "#1E1E1E",
-    editor: "#1E1E1E",
-    terminal: "#181818",
-    statusBar: "#007ACC",
-    panel: "#252526",
-    minimap: "#2A2D2E",
+    activityBar: "#262624",
+    sidebar: "#2A2825",
+    explorer: "#2A2825",
+    editor: "#1F1E1C",
+    terminal: "#1F1E1C",
+    statusBar: "#1C1B19",
+    panel: "#262624",
+    minimap: "#2A2825",
 
-    border: "#313131",
-    divider: "#3C3C3C",
+    border: "rgba(250, 249, 246, 0.12)",
+    divider: "rgba(250, 249, 246, 0.12)",
 
-    hover: "#2A2D2E",
-    selected: "#37373D",
-    active: "#094771",
-    overlay: "rgba(255,255,255,0.04)",
+    hover: "#33312E",
+    selected: "#3D3A36",
+    active: "#D97757",
+    overlay: "rgba(250, 249, 246, 0.04)",
   },
 
   /* ========================================================
    * LIGHT THEME
    * ====================================================== */
   light: {
-    background: "#FFFFFF",
-    secondaryBackground: "#F3F3F3",
-    tertiaryBackground: "#ECECEC",
+    background: "#FAF9F6",
+    secondaryBackground: "#F0EAE0",
+    tertiaryBackground: "#E5E0D8",
 
-    activityBar: "#F3F3F3",
-    sidebar: "#FAFAFA",
-    explorer: "#FFFFFF",
+    activityBar: "#F0EAE0",
+    sidebar: "#FAF9F6",
+    explorer: "#FAF9F6",
     editor: "#FFFFFF",
-    terminal: "#F7F7F7",
-    statusBar: "#007ACC",
-    panel: "#F3F3F3",
-    minimap: "#ECECEC",
+    terminal: "#FFFFFF",
+    statusBar: "#262624",
+    panel: "#F0EAE0",
+    minimap: "#F0EAE0",
 
-    border: "#DDDDDD",
-    divider: "#E5E5E5",
+    border: "#E5E0D8",
+    divider: "#E5E0D8",
 
-    hover: "#F5F5F5",
-    selected: "#E8E8E8",
-    active: "#CCE8FF",
-    overlay: "rgba(0,0,0,0.03)",
+    hover: "#F0EAE0",
+    selected: "#F0EAE0",
+    active: "#D97757",
+    overlay: "rgba(38, 38, 36, 0.03)",
   },
 
   /* ========================================================
    * TEXT
    * ====================================================== */
   text: {
-    white: "#FFFFFF",
-    black: "#000000",
+    white: "#FAF9F6",
+    black: "#262624",
 
-    primaryDark: "#CCCCCC",
-    secondaryDark: "#9D9D9D",
-    mutedDark: "#6A6A6A",
+    primaryDark: "#FAF9F6",
+    secondaryDark: "#A39D94",
+    mutedDark: "#827D75",
 
-    primaryLight: "#24292E",
-    secondaryLight: "#586069",
-    mutedLight: "#8A8A8A",
+    primaryLight: "#262624",
+    secondaryLight: "#68635C",
+    mutedLight: "#827D75",
 
-    success: "#4EC9B0",
-    warning: "#CCA700",
-    error: "#F44747",
-    info: "#3794FF",
+    success: "#5E6B52",
+    warning: "#B87A4B",
+    error: "#B44B3E",
+    info: "#D97757",
   },
 
   /* ========================================================
    * FILE ICON COLORS
    * ====================================================== */
   file: {
-    folder: "#D7BA7D",
-    file: "#CCCCCC",
+    folder: "#827D75",
+    file: "#827D75",
 
-    ts: "#3178C6",
-    js: "#F7DF1E",
-    jsx: "#61DAFB",
-    tsx: "#3178C6",
+    ts: "#D97757",
+    js: "#827D75",
+    jsx: "#D97757",
+    tsx: "#D97757",
 
-    json: "#CBCB41",
-    md: "#519ABA",
-    css: "#563D7C",
-    html: "#E34F26",
+    json: "#827D75",
+    md: "#827D75",
+    css: "#827D75",
+    html: "#D97757",
   },
 
   /* ========================================================
    * SKILL CATEGORY COLORS
    * ====================================================== */
   skill: {
-    frontend: "#61DAFB",
-    backend: "#68A063",
-    database: "#13AA52",
-    deployment: "#8B5CF6",
-    api: "#F59E0B",
-    ui: "#EC4899",
-    ai: "#8B5CF6",
-    tools: "#94A3B8",
+    frontend: "#D97757",
+    backend: "#262624",
+    database: "#827D75",
+    deployment: "#68635C",
+    api: "#D97757",
+    ui: "#827D75",
+    ai: "#D97757",
+    tools: "#827D75",
   },
 
   /* ========================================================
    * GRAPH COLORS
    * ====================================================== */
   graph: {
-    node: "#3C3C3C",
-    nodeHover: "#007ACC",
-    nodeSelected: "#3794FF",
+    node: "#33312E",
+    nodeHover: "#D97757",
+    nodeSelected: "#D97757",
 
-    edge: "#4B5563",
-    edgeActive: "#4FC1FF",
+    edge: "#827D75",
+    edgeActive: "#D97757",
 
-    glow: "rgba(0,122,204,0.35)",
+    glow: "rgba(217, 119, 87, 0.22)",
   },
 
   /* ========================================================
    * TERMINAL
    * ====================================================== */
   terminal: {
-    background: "#181818",
+    background: "#1F1E1C",
 
-    prompt: "#4EC9B0",
-    command: "#DCDCAA",
-    output: "#CCCCCC",
-    error: "#F44747",
-    success: "#89D185",
-    path: "#569CD6",
+    prompt: "#D97757",
+    command: "#FAF9F6",
+    output: "#A39D94",
+    error: "#D97757",
+    success: "#A39D94",
+    path: "#D97757",
   },
 
   /* ========================================================
    * SCROLLBAR
    * ====================================================== */
   scrollbar: {
-    thumb: "#424242",
-    thumbHover: "#4F4F4F",
+    thumb: "#827D75",
+    thumbHover: "#D97757",
     track: "transparent",
   },
 
@@ -173,13 +172,13 @@ export const COLORS = {
    * SHADOWS
    * ====================================================== */
   shadow: {
-    sm: "0 2px 6px rgba(0,0,0,0.15)",
-    md: "0 6px 18px rgba(0,0,0,0.22)",
-    lg: "0 12px 32px rgba(0,0,0,0.35)",
+    sm: "0 2px 6px rgba(38, 38, 36, 0.08)",
+    md: "0 6px 18px rgba(38, 38, 36, 0.10)",
+    lg: "0 12px 32px rgba(38, 38, 36, 0.14)",
 
-    glowBlue: "0 0 20px rgba(0,122,204,0.35)",
-    glowGreen: "0 0 18px rgba(40,200,64,0.25)",
-    glowRed: "0 0 18px rgba(255,95,87,0.25)",
+    glowBlue: "0 6px 20px rgba(217, 119, 87, 0.18)",
+    glowGreen: "0 6px 18px rgba(38, 38, 36, 0.12)",
+    glowRed: "0 6px 18px rgba(217, 119, 87, 0.18)",
   },
 } as const;
 
@@ -189,19 +188,19 @@ export const COLORS = {
 
 export const GRADIENTS = {
   editor:
-    "linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0))",
+    "linear-gradient(180deg, rgba(250,249,246,0.02), rgba(250,249,246,0))",
 
   sidebar:
-    "linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01))",
+    "linear-gradient(180deg, rgba(250,249,246,0.03), rgba(250,249,246,0.01))",
 
   accent:
-    "linear-gradient(135deg, #007ACC 0%, #3794FF 100%)",
+    "linear-gradient(135deg, #D97757 0%, #B86043 100%)",
 
   success:
-    "linear-gradient(135deg, #28C840 0%, #4EC9B0 100%)",
+    "linear-gradient(135deg, #262624 0%, #827D75 100%)",
 
   danger:
-    "linear-gradient(135deg, #FF5F57 0%, #F44747 100%)",
+    "linear-gradient(135deg, #D97757 0%, #B44B3E 100%)",
 } as const;
 
 /* ==========================================================

@@ -36,11 +36,12 @@ export function SuccessState({
             flex
             items-center
             justify-center
-            rounded-2xl
+            rounded-3xl
             border
-            border-green-500/20
-            bg-background/80
-            backdrop-blur-xl
+            border-[#D97757]/30
+            bg-[#FAF9F6]/92
+            backdrop-blur-md
+            dark:bg-[#262624]/92
           "
         >
           <div className="flex w-full max-w-sm flex-col items-center px-8 text-center">
@@ -68,19 +69,19 @@ export function SuccessState({
                 items-center
                 justify-center
                 rounded-full
-                bg-green-500/10
+                bg-[#D97757]/12
               "
             >
-              <CheckCircle2 className="h-12 w-12 text-green-500" />
+              <CheckCircle2 className="h-12 w-12 text-[#D97757]" />
             </motion.div>
 
             {/* Heading */}
 
-            <h2 className="text-2xl font-bold">
+            <h2 className="font-serif text-2xl font-semibold text-[#262624] dark:text-[#FAF9F6]">
               Message Delivered
             </h2>
 
-            <p className="mt-3 text-sm leading-6 text-muted-foreground">
+            <p className="mt-3 text-sm leading-6 text-[#68635C] dark:text-[#A39D94]">
               Thank you for reaching out.
               <br />
               I'll get back to you as soon as possible.
@@ -107,13 +108,13 @@ export function SuccessState({
                 gap-2
                 rounded-full
                 border
-                border-green-500/20
-                bg-green-500/10
+                border-[#D97757]/30
+                bg-[#D97757]/10
                 px-4
                 py-2
                 text-sm
                 font-medium
-                text-green-500
+                text-[#D97757]
               "
             >
               <Sparkles className="h-4 w-4" />
@@ -134,7 +135,7 @@ export function SuccessState({
                 delay: 0.35,
                 duration: 0.5,
               }}
-              className="mt-8 h-px bg-gradient-to-r from-transparent via-green-500 to-transparent"
+              className="mt-8 h-px bg-gradient-to-r from-transparent via-[#D97757] to-transparent"
             />
           </div>
         </motion.div>

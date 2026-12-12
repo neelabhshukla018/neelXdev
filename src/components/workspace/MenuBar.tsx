@@ -58,15 +58,15 @@ export default function MenuBar() {
         items-center
         justify-between
         border-b
-        border-black/10
-        bg-white/60
+        border-[#E5E0D8]
+        bg-[#FAF9F6]/85
         px-4
         text-[12px]
-        text-slate-900
-        backdrop-blur-2xl
-        dark:border-white/5
-        dark:bg-black/25
-        dark:text-white
+        text-[#262624]
+        backdrop-blur-md
+        dark:border-[#FAF9F6]/10
+        dark:bg-[#262624]/80
+        dark:text-[#FAF9F6]
       "
     >
       {/* ================= Left ================= */}
@@ -76,7 +76,7 @@ export default function MenuBar() {
 
         <Apple
           size={14}
-          className="opacity-90"
+          className="opacity-85"
         />
 
         <div className="hidden items-center gap-4 md:flex">
@@ -103,27 +103,27 @@ export default function MenuBar() {
       <div className="flex items-center gap-3">
         <Command
           size={14}
-          className="opacity-80"
+          className="opacity-75"
         />
 
         <Wifi
           size={15}
-          className="opacity-80"
+          className="opacity-75"
         />
 
         <BatteryFull
           size={16}
-          className="opacity-80"
+          className="opacity-75"
         />
 
         <Search
           size={15}
-          className="opacity-80"
+          className="opacity-75"
         />
 
         <ChevronDown
           size={14}
-          className="opacity-80"
+          className="opacity-75"
         />
 
         <span className="hidden md:block font-medium">

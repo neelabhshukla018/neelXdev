@@ -20,21 +20,21 @@ const statusStyles: Record<
   }
 > = {
   available: {
-    dot: "bg-emerald-500",
-    badge: "border-emerald-600/20 bg-emerald-500/10 dark:border-emerald-500/20",
-    text: "text-emerald-700 dark:text-emerald-400",
+    dot: "bg-[#D97757]",
+    badge: "border-[#D97757]/30 bg-[#D97757]/10 dark:border-[#D97757]/35 dark:bg-[#D97757]/15",
+    text: "text-[#262624] dark:text-[#FAF9F6]",
   },
 
   busy: {
-    dot: "bg-amber-500",
-    badge: "border-amber-600/20 bg-amber-500/10 dark:border-yellow-500/20",
-    text: "text-amber-700 dark:text-yellow-400",
+    dot: "bg-[#827D75]",
+    badge: "border-[#E5E0D8] bg-[#F0EAE0] dark:border-[#FAF9F6]/15 dark:bg-[#262624]",
+    text: "text-[#262624] dark:text-[#FAF9F6]",
   },
 
   offline: {
-    dot: "bg-slate-500",
-    badge: "border-slate-500/20 bg-slate-500/10",
-    text: "text-slate-600 dark:text-slate-400",
+    dot: "bg-[#827D75]/60",
+    badge: "border-[#E5E0D8] bg-[#FAF9F6] dark:border-[#FAF9F6]/12 dark:bg-[#262624]",
+    text: "text-[#827D75] dark:text-[#A39D94]",
   },
 };
 
@@ -96,7 +96,7 @@ export function AvailabilityBadge({
       </motion.div>
 
       {description && (
-        <p className="text-sm leading-6 text-muted-foreground">
+        <p className="text-sm leading-6 text-[#68635C] dark:text-[#A39D94]">
           {description}
         </p>
       )}

@@ -34,7 +34,7 @@ export default function TrafficLights() {
           sm:w-3
 
           rounded-full
-          bg-[#ff5f57]
+          bg-[#D97757]
 
           shadow-[inset_0_1px_1px_rgba(255,255,255,.25)]
 
@@ -43,7 +43,7 @@ export default function TrafficLights() {
           ease-out
 
           hover:scale-110
-          hover:brightness-110
+          hover:brightness-105
         "
       >
         <X
@@ -51,7 +51,7 @@ export default function TrafficLights() {
           strokeWidth={3}
           className="
             absolute
-            text-[#5b1d1d]
+            text-[#262624]
 
             opacity-0
             scale-75
@@ -84,16 +84,16 @@ export default function TrafficLights() {
           sm:w-3
 
           rounded-full
-          bg-[#febc2e]
+          bg-[#827D75]/60
 
-          shadow-[inset_0_1px_1px_rgba(255,255,255,.25)]
+          shadow-[inset_0_1px_1px_rgba(255,255,255,.2)]
 
           transition-all
           duration-300
           ease-out
 
           hover:scale-110
-          hover:brightness-110
+          hover:bg-[#827D75]
         "
       >
         <Minus
@@ -101,7 +101,7 @@ export default function TrafficLights() {
           strokeWidth={3}
           className="
             absolute
-            text-[#6b4a00]
+            text-[#FAF9F6]
 
             opacity-0
             scale-75
@@ -134,16 +134,18 @@ export default function TrafficLights() {
           sm:w-3
 
           rounded-full
-          bg-[#28c840]
+          bg-[#262624]/30
+          dark:bg-[#FAF9F6]/30
 
-          shadow-[inset_0_1px_1px_rgba(255,255,255,.25)]
+          shadow-[inset_0_1px_1px_rgba(255,255,255,.2)]
 
           transition-all
           duration-300
           ease-out
 
           hover:scale-110
-          hover:brightness-110
+          hover:bg-[#262624]/55
+          dark:hover:bg-[#FAF9F6]/55
         "
       >
         <Square
@@ -151,7 +153,8 @@ export default function TrafficLights() {
           strokeWidth={3}
           className="
             absolute
-            text-[#164f23]
+            text-[#FAF9F6]
+            dark:text-[#262624]
 
             opacity-0
             scale-75

@@ -5,18 +5,18 @@ import { motion } from "framer-motion";
 export function ContactBackground() {
   return (
     <div className="pointer-events-none absolute inset-0 overflow-hidden">
-      {/* Aurora Gradient */}
+      {/* Subtle Warm Editorial Vignette */}
 
       <div
         className="
           absolute
           inset-0
-          bg-[radial-gradient(circle_at_top_left,rgba(37,99,235,0.08),transparent_38%),radial-gradient(circle_at_bottom_right,rgba(124,58,237,0.08),transparent_38%)]
-          dark:bg-[radial-gradient(circle_at_top_left,rgba(59,130,246,0.18),transparent_35%),radial-gradient(circle_at_bottom_right,rgba(168,85,247,0.18),transparent_35%)]
+          bg-[radial-gradient(circle_at_top_left,rgba(240,234,224,0.6),transparent_40%),radial-gradient(circle_at_bottom_right,rgba(217,119,87,0.06),transparent_40%)]
+          dark:bg-[radial-gradient(circle_at_top_left,rgba(250,249,246,0.03),transparent_38%),radial-gradient(circle_at_bottom_right,rgba(217,119,87,0.07),transparent_38%)]
         "
       />
 
-      {/* Top Left Orb */}
+      {/* Top Left Warm Beige Orb */}
 
       <motion.div
         animate={{
@@ -35,12 +35,13 @@ export function ContactBackground() {
           h-72
           w-72
           rounded-full
-          bg-blue-500/15
+          bg-[#F0EAE0]/80
           blur-[120px]
+          dark:bg-[#33312E]/50
         "
       />
 
-      {/* Bottom Right Orb */}
+      {/* Bottom Right Subtle Terracotta Orb */}
 
       <motion.div
         animate={{
@@ -59,32 +60,8 @@ export function ContactBackground() {
           h-96
           w-96
           rounded-full
-          bg-violet-500/15
+          bg-[#D97757]/[0.07]
           blur-[140px]
-        "
-      />
-
-      {/* Small Floating Orb */}
-
-      <motion.div
-        animate={{
-          y: [0, -30, 0],
-        }}
-        transition={{
-          duration: 8,
-          repeat: Infinity,
-          ease: "easeInOut",
-        }}
-        className="
-          absolute
-          left-1/2
-          top-1/3
-          h-40
-          w-40
-          -translate-x-1/2
-          rounded-full
-          bg-cyan-400/10
-          blur-3xl
         "
       />
 
@@ -94,20 +71,20 @@ export function ContactBackground() {
         className="
           absolute
           inset-0
-          opacity-[0.04]
-          dark:opacity-[0.07]
+          opacity-[0.035]
+          dark:opacity-[0.05]
           [background-image:linear-gradient(to_right,currentColor_1px,transparent_1px),linear-gradient(to_bottom,currentColor_1px,transparent_1px)]
           [background-size:42px_42px]
         "
       />
 
-      {/* Noise Overlay */}
+      {/* Paper Grain Overlay */}
 
       <div
         className="
           absolute
           inset-0
-          opacity-[0.03]
+          opacity-[0.025]
           mix-blend-overlay
         "
         style={{

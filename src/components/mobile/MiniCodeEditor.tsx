@@ -77,8 +77,8 @@ export default function MiniCodeEditor() {
         flex
         h-full
         overflow-auto
-        bg-white
-        dark:bg-[#1e1e1e]
+        bg-[#FFFFFF]
+        dark:bg-[#1F1E1C]
       "
     >
       {/* Line Numbers */}
@@ -92,10 +92,12 @@ export default function MiniCodeEditor() {
           items-end
 
           border-r
-          border-slate-200
-          text-slate-400
-          dark:border-[#2d2d2d]
-          dark:text-[#6b6b6b]
+          border-[#E5E0D8]
+          bg-[#FAF9F6]
+          text-[#827D75]
+          dark:border-[#FAF9F6]/10
+          dark:bg-[#1F1E1C]
+          dark:text-[#827D75]
 
           px-2
           py-4
@@ -158,7 +160,7 @@ function MiniCodeLine({
       ))}
 
       {cursor && (
-        <span className="animate-pulse text-slate-900 dark:text-white">
+        <span className="animate-pulse text-[#D97757]">
           |
         </span>
       )}
@@ -173,7 +175,7 @@ function MiniToken({
 }) {
   if (KEYWORDS.includes(token))
     return (
-      <span className="text-[#AF00DB] dark:text-[#C586C0]">
+      <span className="font-semibold text-[#D97757]">
         {token}{" "}
       </span>
     );
@@ -184,21 +186,21 @@ function MiniToken({
     token.startsWith("`")
   )
     return (
-      <span className="text-[#A31515] dark:text-[#CE9178]">
+      <span className="text-[#8B5A42] dark:text-[#DEC3B0]">
         {token}{" "}
       </span>
     );
 
   if (/^\d+$/.test(token))
     return (
-      <span className="text-[#098658] dark:text-[#B5CEA8]">
+      <span className="text-[#A85B40] dark:text-[#E28C6F]">
         {token}{" "}
       </span>
     );
 
   if (/^[A-Z]/.test(token))
     return (
-      <span className="text-[#267F99] dark:text-[#4EC9B0]">
+      <span className="font-medium text-[#262624] dark:text-[#FAF9F6]">
         {token}{" "}
       </span>
     );
@@ -214,13 +216,13 @@ function MiniToken({
     ].includes(token)
   )
     return (
-      <span className="text-[#B45309] dark:text-[#FFD700]">
+      <span className="text-[#827D75] dark:text-[#A39D94]">
         {token}
       </span>
     );
 
   return (
-    <span className="text-slate-800 dark:text-[#D4D4D4]">
+    <span className="text-[#262624] dark:text-[#FAF9F6]">
       {token}{" "}
     </span>
   );

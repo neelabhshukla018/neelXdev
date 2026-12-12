@@ -3,31 +3,27 @@
 const GlobalBackground = () => {
   return (
     <div className="pointer-events-none fixed inset-0 z-0 overflow-hidden">
-      {/* Base Background */}
-      <div className="absolute inset-0 bg-[#f8fafc] transition-colors duration-500 dark:bg-[#05070d]" />
+      {/* Base Warm Cream / Deep Charcoal Background */}
+      <div className="absolute inset-0 bg-[#FAF9F6] transition-colors duration-500 dark:bg-[#262624]" />
 
-      {/* Subtle Radial Vignette */}
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(59,130,246,0.06),transparent_60%)] dark:bg-[radial-gradient(ellipse_at_top,rgba(59,130,246,0.08),transparent_60%)]" />
+      {/* Subtle Warm Top Editorial Vignette */}
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,rgba(240,234,224,0.65),transparent_65%)] dark:bg-[radial-gradient(ellipse_at_top,rgba(250,249,246,0.035),transparent_60%)]" />
 
-      {/* Grid */}
+      {/* Quiet Architectural Grid */}
       <div
         className="
-          absolute inset-0 opacity-70 transition-opacity duration-500 dark:opacity-55
-          bg-[linear-gradient(rgba(15,23,42,0.045)_1px,transparent_1px),linear-gradient(90deg,rgba(15,23,42,0.045)_1px,transparent_1px)]
-          dark:bg-[linear-gradient(rgba(255,255,255,0.03)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.03)_1px,transparent_1px)]
+          absolute inset-0 opacity-60 transition-opacity duration-500 dark:opacity-45
+          bg-[linear-gradient(rgba(38,38,36,0.035)_1px,transparent_1px),linear-gradient(90deg,rgba(38,38,36,0.035)_1px,transparent_1px)]
+          dark:bg-[linear-gradient(rgba(250,249,246,0.03)_1px,transparent_1px),linear-gradient(90deg,rgba(250,249,246,0.03)_1px,transparent_1px)]
           bg-[size:56px_56px]
           [mask-image:radial-gradient(circle_at_center,black,transparent_90%)]
         "
       />
 
-      {/* Left Glow */}
-      <div className="absolute -left-48 top-10 h-[650px] w-[650px] rounded-full bg-sky-400/20 blur-[180px] transition-all duration-500 dark:bg-cyan-500/10" />
+      {/* Subtle Warm Ambient Surfaces */}
+      <div className="absolute -left-48 top-10 h-[600px] w-[600px] rounded-full bg-[#F0EAE0]/80 blur-[180px] transition-all duration-500 dark:bg-[#33312E]/50" />
 
-      {/* Right Glow */}
-      <div className="absolute -right-48 bottom-0 h-[650px] w-[650px] rounded-full bg-violet-400/18 blur-[180px] transition-all duration-500 dark:bg-violet-500/10" />
-
-      {/* Center Glow */}
-      <div className="absolute left-1/2 top-1/2 h-[500px] w-[500px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-blue-400/12 blur-[180px] transition-all duration-500 dark:bg-blue-500/5" />
+      <div className="absolute -right-48 bottom-0 h-[560px] w-[560px] rounded-full bg-[#D97757]/[0.045] blur-[180px] transition-all duration-500 dark:bg-[#D97757]/[0.05]" />
     </div>
   );
 };

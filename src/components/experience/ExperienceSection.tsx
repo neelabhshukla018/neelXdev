@@ -17,7 +17,7 @@ export function ExperienceSection() {
         lg:py-28
       "
     >
-      {/* Subtle Background Glow */}
+      {/* Subtle Warm Background Depth */}
       <div
         aria-hidden="true"
         className="
@@ -30,8 +30,9 @@ export function ExperienceSection() {
           -translate-x-1/2
           -translate-y-1/2
           rounded-full
-          bg-indigo-500/10
-          blur-[150px]
+          bg-[#F0EAE0]/70
+          blur-[160px]
+          dark:bg-[#33312E]/45
         "
       />
 

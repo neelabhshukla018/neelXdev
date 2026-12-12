@@ -19,17 +19,18 @@ export function ProjectTitle() {
           items-center
           rounded-full
           border
-          border-blue-600/20
-          bg-blue-500/10
-          px-3
+          border-[#E5E0D8]
+          bg-[#F0EAE0]
+          px-3.5
           py-1
           text-xs
           font-medium
           uppercase
           tracking-[0.25em]
-          text-blue-700
-          dark:border-blue-500/20
-          dark:text-blue-400
+          text-[#D97757]
+          dark:border-[#FAF9F6]/12
+          dark:bg-[#262624]
+          dark:text-[#D97757]
         "
       >
         Featured Project
@@ -42,11 +43,12 @@ export function ProjectTitle() {
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.35 }}
         className="
+          font-serif
           text-3xl
-          font-bold
+          font-semibold
           leading-tight
-          text-slate-900
-          dark:text-white
+          text-[#262624]
+          dark:text-[#FAF9F6]
           sm:text-4xl
           lg:text-5xl
         "
@@ -64,8 +66,8 @@ export function ProjectTitle() {
           max-w-xl
           text-base
           font-medium
-          text-slate-600
-          dark:text-zinc-400
+          text-[#68635C]
+          dark:text-[#A39D94]
           sm:text-lg
         "
       >

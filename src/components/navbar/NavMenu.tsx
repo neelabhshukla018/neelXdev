@@ -43,17 +43,14 @@ export default function NavMenu() {
         className="
           flex
           items-center
-          gap-2
+          gap-1.5
           rounded-2xl
           border
-          border-slate-200/80
-          bg-slate-100/80
+          border-[#E5E0D8]
+          bg-[#F0EAE0]/80
           p-1.5
-          shadow-sm
-          backdrop-blur-xl
-          dark:border-white/10
-          dark:bg-white/5
-          dark:shadow-none
+          dark:border-[#FAF9F6]/12
+          dark:bg-[#33312E]
         "
       >
         {navItems.map((item) => (
@@ -69,30 +66,27 @@ export default function NavMenu() {
                   px-5
                   py-2.5
                   text-sm
-                  font-semibold
+                  font-medium
+                  tracking-tight
                   transition-all
                   duration-300
                 `,
                 active === item.href
                   ? `
-                      bg-slate-900
-                      text-white
-                      shadow-md
-                      shadow-slate-900/15
-                      dark:bg-white
-                      dark:text-zinc-950
-                      dark:shadow-white/15
+                      bg-[#262624]
+                      text-[#FAF9F6]
+                      shadow-sm
+                      dark:bg-[#FAF9F6]
+                      dark:text-[#262624]
                     `
                   : `
-                      text-slate-600
+                      text-[#68635C]
                       hover:-translate-y-0.5
-                      hover:bg-white/90
-                      hover:text-slate-950
-                      hover:shadow-sm
-                      dark:text-zinc-300
-                      dark:hover:bg-white/10
-                      dark:hover:text-white
-                      dark:hover:shadow-white/5
+                      hover:bg-[#FFFFFF]
+                      hover:text-[#262624]
+                      dark:text-[#A39D94]
+                      dark:hover:bg-[#3D3A36]
+                      dark:hover:text-[#FAF9F6]
                     `
               )}
             >

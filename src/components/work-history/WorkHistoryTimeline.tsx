@@ -33,8 +33,8 @@ export function WorkHistoryTimeline() {
           w-[2px]
           -translate-x-1/2
           rounded-full
-          bg-slate-200/90
-          dark:bg-white/10
+          bg-[#E5E0D8]
+          dark:bg-[#FAF9F6]/12
           sm:left-4
         "
       />
@@ -53,10 +53,9 @@ export function WorkHistoryTimeline() {
           origin-top
           rounded-full
           bg-gradient-to-b
-          from-blue-500
-          via-indigo-500
-          to-violet-500
-          shadow-[0_0_12px_rgba(59,130,246,0.45)]
+          from-[#D97757]
+          via-[#D97757]/75
+          to-[#827D75]/40
           sm:left-4
         "
       />

@@ -94,31 +94,31 @@ export default function SkillPreview() {
           <ProgressRow
             title="Proficiency"
             value={selectedSkill.metrics.proficiency}
-            color="#3B82F6"
+            color="#D97757"
           />
 
           <ProgressRow
             title="Confidence"
             value={selectedSkill.metrics.confidence}
-            color="#10B981"
+            color="#FAF9F6"
           />
 
           <ProgressRow
             title="Experience"
             value={selectedSkill.metrics.experience}
-            color="#F59E0B"
+            color="#A39D94"
           />
 
           <ProgressRow
             title="Problem Solving"
             value={selectedSkill.metrics.problemSolving}
-            color="#8B5CF6"
+            color="#D97757"
           />
 
           <ProgressRow
             title="Real World Usage"
             value={selectedSkill.metrics.realWorldUsage}
-            color="#EF4444"
+            color="#827D75"
           />
         </div>
       </div>
@@ -287,7 +287,7 @@ function StatCard({
     <div className="rounded-lg border border-[#303030] bg-[#252526] p-3">
       <Icon
         size={16}
-        className="mb-2 text-[#6EA8FE]"
+        className="mb-2 text-[#D97757]"
       />
 
       <p className="text-[11px] uppercase tracking-wide text-[#808080]">

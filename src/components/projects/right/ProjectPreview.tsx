@@ -79,8 +79,8 @@ export function ProjectPreview() {
         w-full
         overflow-hidden
         rounded-2xl
-        bg-slate-100
-        dark:bg-zinc-950
+        bg-[#F0EAE0]
+        dark:bg-[#262624]
       "
     >
       <AnimatePresence mode="wait">
@@ -126,15 +126,15 @@ export function ProjectPreview() {
             z-30
             -translate-y-1/2
             rounded-full
-            bg-black/60
+            bg-[#262624]/75
             p-2
-            text-white
+            text-[#FAF9F6]
             opacity-0
             backdrop-blur-md
             transition-all
             duration-300
             group-hover:opacity-100
-            hover:bg-black/80
+            hover:bg-[#D97757]
           "
         >
           <ChevronLeft size={22} />
@@ -154,15 +154,15 @@ export function ProjectPreview() {
             z-30
             -translate-y-1/2
             rounded-full
-            bg-black/60
+            bg-[#262624]/75
             p-2
-            text-white
+            text-[#FAF9F6]
             opacity-0
             backdrop-blur-md
             transition-all
             duration-300
             group-hover:opacity-100
-            hover:bg-black/80
+            hover:bg-[#D97757]
           "
         >
           <ChevronRight size={22} />
@@ -192,7 +192,7 @@ export function ProjectPreview() {
                 w-10
                 overflow-hidden
                 rounded-full
-                bg-white/20
+                bg-[#FAF9F6]/30
               "
             >
               {current === index && (
@@ -204,7 +204,7 @@ export function ProjectPreview() {
                     duration: AUTO_PLAY_DELAY / 1000,
                     ease: "linear",
                   }}
-                  className="h-full rounded-full bg-white"
+                  className="h-full rounded-full bg-[#D97757]"
                 />
               )}
             </button>
@@ -212,7 +212,7 @@ export function ProjectPreview() {
         </div>
       )}
 
-      <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent" />
+      <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#262624]/30 via-transparent to-transparent" />
 
       <div className="pointer-events-none absolute inset-0 bg-gradient-to-br from-white/10 via-transparent to-transparent" />
     </motion.div>

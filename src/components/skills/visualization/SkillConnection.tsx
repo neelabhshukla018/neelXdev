@@ -44,7 +44,7 @@ export default function SkillConnection({
 
   animated = true,
 
-  color = "#3794FF",
+  color = "#D97757",
 }: SkillConnectionProps) {
   /* ======================================================
    * CURVE

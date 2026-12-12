@@ -30,8 +30,8 @@ export function ProjectDescription() {
           font-semibold
           uppercase
           tracking-[0.25em]
-          text-slate-500
-          dark:text-zinc-500
+          text-[#827D75]
+          dark:text-[#A39D94]
         "
       >
         Overview
@@ -42,8 +42,8 @@ export function ProjectDescription() {
           max-w-2xl
           text-base
           leading-8
-          text-slate-700
-          dark:text-zinc-300
+          text-[#262624]/85
+          dark:text-[#FAF9F6]/85
           sm:text-lg
         "
       >

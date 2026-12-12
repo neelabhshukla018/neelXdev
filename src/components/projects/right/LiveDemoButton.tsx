@@ -12,7 +12,7 @@ export function LiveDemoButton() {
   return (
     <motion.div
       whileHover={{
-        y: -3,
+        y: -2,
       }}
       whileTap={{
         scale: 0.98,
@@ -34,41 +34,19 @@ export function LiveDemoButton() {
           gap-3
           overflow-hidden
           rounded-xl
-          bg-gradient-to-r
-          from-blue-600
-          via-indigo-600
-          to-violet-600
+          bg-[#D97757]
           font-medium
-          text-white
-          shadow-lg
-          shadow-blue-600/25
+          text-[#FFFFFF]
+          shadow-[0_10px_24px_rgba(217,119,87,0.22)]
           transition-all
           duration-300
-          hover:shadow-blue-600/40
-          dark:from-cyan-300
-          dark:via-cyan-300
-          dark:to-cyan-400
-          dark:text-black
-          dark:shadow-cyan-500/20
-          dark:hover:shadow-cyan-500/40
+          hover:bg-[#C66647]
+          hover:shadow-[0_14px_30px_rgba(217,119,87,0.3)]
+          dark:bg-[#D97757]
+          dark:text-[#FFFFFF]
+          dark:hover:bg-[#E18364]
         "
       >
-        {/* Hover Glow */}
-        <div
-          className="
-            absolute
-            inset-0
-            opacity-0
-            transition-opacity
-            duration-300
-            group-hover:opacity-100
-            bg-gradient-to-r
-            from-white/10
-            via-white/20
-            to-white/10
-          "
-        />
-
         <Rocket
           size={20}
           className="

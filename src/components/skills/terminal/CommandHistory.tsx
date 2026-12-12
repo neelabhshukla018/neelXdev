@@ -52,7 +52,7 @@ export default function CommandHistory() {
           ========================================== */}
 
           <div className="flex items-center gap-2">
-            <span className="text-[#4EC9B0]">
+            <span className="text-[#D97757]">
               {prompt}
             </span>
 

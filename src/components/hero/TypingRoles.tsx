@@ -28,8 +28,7 @@ export default function TypingRoles() {
         className="
           text-base
           font-semibold
-          text-blue-600
-          dark:text-blue-500
+          text-[#D97757]
 
           sm:text-lg
         "
@@ -44,9 +43,10 @@ export default function TypingRoles() {
           min-h-[52px]
 
           text-lg
-          font-semibold
+          font-medium
           leading-relaxed
-          text-muted-foreground
+          text-[#68635C]
+          dark:text-[#A39D94]
 
           sm:min-h-[32px]
           sm:text-2xl

@@ -87,9 +87,9 @@ const SearchBox = forwardRef<
             transition-all
             duration-200
             placeholder:text-[#6A6A6A]
-            focus:border-[#007ACC]
+            focus:border-[#D97757]
             focus:ring-1
-            focus:ring-[#007ACC]
+            focus:ring-[#D97757]
           "
         />
 

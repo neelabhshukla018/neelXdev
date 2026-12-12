@@ -47,23 +47,21 @@ export default function HeroLeft() {
 
           rounded-full
           border
-          border-blue-600/20
-          bg-blue-500/10
+          border-[#E5E0D8]
+          bg-[#F0EAE0]
 
           px-4
           py-2
 
-          backdrop-blur-xl
-
-          dark:border-blue-500/25
-          dark:bg-blue-500/10
+          dark:border-[#FAF9F6]/15
+          dark:bg-[#33312E]
 
           sm:px-5
         "
       >
-        <span className="h-2.5 w-2.5 animate-pulse rounded-full bg-emerald-500 dark:bg-green-400" />
+        <span className="h-2 w-2 animate-pulse rounded-full bg-[#D97757]" />
 
-        <span className="text-xs font-medium text-blue-700 dark:text-blue-400 sm:text-sm">
+        <span className="text-xs font-medium tracking-wide text-[#262624] dark:text-[#FAF9F6] sm:text-sm">
           Open to Internships • Freelance • Full-Time
         </span>
       </div>
@@ -94,22 +92,22 @@ export default function HeroLeft() {
       >
         {/* Location */}
 
-        <div className="flex items-center gap-2 text-sm text-slate-600 dark:text-zinc-400 sm:text-base">
-          <MapPin size={18} className="text-slate-500 dark:text-zinc-400" />
+        <div className="flex items-center gap-2 text-sm text-[#68635C] dark:text-[#A39D94] sm:text-base">
+          <MapPin size={18} className="text-[#827D75] dark:text-[#A39D94]" />
           <span>Lucknow, India</span>
         </div>
 
         {/* Education */}
 
-        <div className="flex items-center gap-2 text-sm text-slate-600 dark:text-zinc-400 sm:text-base">
-          <GraduationCap size={18} className="text-slate-500 dark:text-zinc-400" />
+        <div className="flex items-center gap-2 text-sm text-[#68635C] dark:text-[#A39D94] sm:text-base">
+          <GraduationCap size={18} className="text-[#827D75] dark:text-[#A39D94]" />
           <span>B.Tech CSE • SRMU</span>
         </div>
 
         {/* Internship */}
 
-        <div className="flex items-center gap-2 text-sm text-slate-600 dark:text-zinc-400 sm:text-base">
-          <Briefcase size={18} className="text-slate-500 dark:text-zinc-400" />
+        <div className="flex items-center gap-2 text-sm text-[#68635C] dark:text-[#A39D94] sm:text-base">
+          <Briefcase size={18} className="text-[#827D75] dark:text-[#A39D94]" />
 
           <span>
             Full Stack Intern @{" "}
@@ -119,13 +117,15 @@ export default function HeroLeft() {
               rel="noopener noreferrer"
               className="
                 font-medium
-                text-blue-600
-                transition-all
+                text-[#262624]
+                underline
+                decoration-[#D97757]
+                underline-offset-4
+                transition-colors
                 duration-300
-                hover:text-indigo-600
-                hover:underline
-                dark:text-blue-400
-                dark:hover:text-cyan-400
+                hover:text-[#D97757]
+                dark:text-[#FAF9F6]
+                dark:hover:text-[#D97757]
               "
             >
               IITianCraft
@@ -135,8 +135,8 @@ export default function HeroLeft() {
 
         {/* Current Work */}
 
-        <div className="flex items-center gap-2 text-sm text-emerald-700 dark:text-green-400 sm:text-base">
-          <Sparkles size={18} />
+        <div className="flex items-center gap-2 text-sm text-[#262624] dark:text-[#FAF9F6] sm:text-base">
+          <Sparkles size={18} className="text-[#D97757]" />
 
           <span>
             Building{" "}

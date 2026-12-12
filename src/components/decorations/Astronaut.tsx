@@ -32,13 +32,13 @@ export default function Astronaut() {
       }}
       className="relative h-44 w-44 select-none"
     >
-      {/* Glow */}
+      {/* Subtle Warm Backdrop */}
       <div
         className="
           absolute
           inset-0
           rounded-full
-          bg-blue-500/20
+          bg-[#D97757]/10
           blur-3xl
         "
       />
@@ -49,7 +49,7 @@ export default function Astronaut() {
         alt="Astronaut"
         fill
         priority
-        className="object-contain drop-shadow-[0_25px_45px_rgba(0,0,0,.45)]"
+        className="object-contain drop-shadow-[0_20px_38px_rgba(38,38,36,0.28)]"
       />
     </motion.div>
   );

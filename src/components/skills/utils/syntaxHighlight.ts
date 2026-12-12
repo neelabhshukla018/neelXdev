@@ -4,7 +4,7 @@
  * ==========================================================
  * SYNTAX HIGHLIGHT
  * ==========================================================
- * Utility helpers for VS Code-like syntax highlighting.
+ * Utility helpers for warm editorial syntax highlighting.
  */
 
 export type TokenType =
@@ -33,25 +33,25 @@ export const TOKEN_COLORS: Record<
   TokenType,
   string
 > = {
-  keyword: "#569CD6",
+  keyword: "#D97757",
 
-  string: "#CE9178",
+  string: "#8B5A42",
 
-  number: "#B5CEA8",
+  number: "#A85B40",
 
-  comment: "#6A9955",
+  comment: "#827D75",
 
-  function: "#DCDCAA",
+  function: "#262624",
 
-  property: "#9CDCFE",
+  property: "#68635C",
 
-  type: "#4EC9B0",
+  type: "#D97757",
 
-  operator: "#D4D4D4",
+  operator: "#827D75",
 
-  punctuation: "#D4D4D4",
+  punctuation: "#827D75",
 
-  text: "#D4D4D4",
+  text: "#262624",
 };
 
 /* ==========================================================

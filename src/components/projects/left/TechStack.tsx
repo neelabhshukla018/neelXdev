@@ -17,8 +17,8 @@ export function TechStack() {
           font-semibold
           uppercase
           tracking-[0.25em]
-          text-slate-500
-          dark:text-zinc-500
+          text-[#827D75]
+          dark:text-[#A39D94]
         "
       >
         Tech Stack

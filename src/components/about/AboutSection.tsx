@@ -20,15 +20,15 @@ const AboutSection = () => {
         {/* Heading */}
         <FadeIn>
           <div className="mb-16 text-center">
-            <p className="font-mono text-sm uppercase tracking-[0.35em] text-cyan-600 dark:text-cyan-400">
+            <p className="font-mono text-xs uppercase tracking-[0.35em] text-[#D97757]">
               DEVELOPER WORKSPACE
             </p>
 
-            <h2 className="mt-4 text-5xl font-bold text-slate-900 dark:text-white md:text-5xl">
+            <h2 className="mt-4 font-serif text-4xl font-semibold tracking-tight text-[#262624] dark:text-[#FAF9F6] md:text-5xl">
               About Me
             </h2>
 
-            <p className="mx-auto mt-6 max-w-3xl text-lg leading-8 text-slate-600 dark:text-[#8B949E]">
+            <p className="mx-auto mt-6 max-w-3xl text-lg leading-8 text-[#68635C] dark:text-[#A39D94]">
               Navigate through my developer profile using terminal commands.
             </p>
           </div>
@@ -41,13 +41,12 @@ const AboutSection = () => {
               overflow-hidden
               rounded-[28px]
               border
-              border-slate-200/90
-              bg-white/85
-              backdrop-blur-xl
-              shadow-[0_25px_70px_rgba(15,23,42,0.1)]
-              dark:border-white/10
-              dark:bg-[#0D1117]/80
-              dark:shadow-[0_30px_100px_rgba(0,0,0,0.45)]
+              border-[#E5E0D8]
+              bg-[#FFFFFF]
+              shadow-[0_22px_60px_rgba(38,38,36,0.06)]
+              dark:border-[#FAF9F6]/12
+              dark:bg-[#2E2C29]
+              dark:shadow-[0_30px_90px_rgba(0,0,0,0.45)]
             "
           >
             <div className="flex flex-col lg:flex-row">

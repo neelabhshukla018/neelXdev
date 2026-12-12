@@ -19,7 +19,7 @@ export function ProjectSection() {
           lg:py-32
         "
       >
-        {/* Background Glow */}
+        {/* Subtle Warm Background Depth */}
         <div
           className="
             pointer-events-none
@@ -31,8 +31,9 @@ export function ProjectSection() {
             -translate-x-1/2
             -translate-y-1/2
             rounded-full
-            bg-blue-500/10
+            bg-[#F0EAE0]/70
             blur-[160px]
+            dark:bg-[#33312E]/45
           "
         />
 
@@ -71,17 +72,18 @@ export function ProjectSection() {
                 inline-flex
                 rounded-full
                 border
-                border-blue-600/20
-                bg-blue-500/10
+                border-[#E5E0D8]
+                bg-[#F0EAE0]
                 px-4
                 py-1.5
                 text-xs
                 font-semibold
                 uppercase
                 tracking-[0.25em]
-                text-blue-700
-                dark:border-blue-500/20
-                dark:text-blue-400
+                text-[#D97757]
+                dark:border-[#FAF9F6]/12
+                dark:bg-[#33312E]
+                dark:text-[#D97757]
               "
             >
               Portfolio
@@ -90,11 +92,12 @@ export function ProjectSection() {
             <h2
               className="
                 mt-6
+                font-serif
                 text-4xl
-                font-bold
+                font-semibold
                 tracking-tight
-                text-slate-900
-                dark:text-white
+                text-[#262624]
+                dark:text-[#FAF9F6]
                 sm:text-5xl
                 lg:text-6xl
               "
@@ -109,8 +112,8 @@ export function ProjectSection() {
                 max-w-3xl
                 text-base
                 leading-8
-                text-slate-600
-                dark:text-zinc-400
+                text-[#68635C]
+                dark:text-[#A39D94]
                 sm:text-lg
               "
             >
@@ -120,7 +123,7 @@ export function ProjectSection() {
             </p>
           </motion.div>
 
-          {/* macOS Project Window */}
+          {/* Project Showcase Window */}
           <ProjectWindow />
         </div>
       </section>

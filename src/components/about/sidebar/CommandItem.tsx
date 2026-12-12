@@ -32,7 +32,7 @@ const CommandItem = ({
         w-full
         items-center
         gap-3
-        rounded-lg
+        rounded-xl
         px-4
         py-2.5
         text-left
@@ -41,8 +41,8 @@ const CommandItem = ({
 
         ${
           active
-            ? "bg-blue-500/10 font-medium text-emerald-700 dark:bg-[#1f6feb]/10 dark:text-[#3FB950]"
-            : "text-slate-600 hover:bg-slate-200/60 hover:text-slate-950 dark:text-gray-400 dark:hover:bg-[#161b22] dark:hover:text-white"
+            ? "bg-[#FFFFFF] font-medium text-[#262624] shadow-[0_2px_10px_rgba(38,38,36,0.04)] dark:bg-[#33312E] dark:text-[#FAF9F6]"
+            : "text-[#68635C] hover:bg-[#FAF9F6] hover:text-[#262624] dark:text-[#A39D94] dark:hover:bg-[#33312E]/60 dark:hover:text-[#FAF9F6]"
         }
       `}
     >
@@ -60,8 +60,8 @@ const CommandItem = ({
 
           ${
             active
-              ? "bg-emerald-600 opacity-100 dark:bg-[#3FB950]"
-              : "opacity-0 group-hover:opacity-40 bg-slate-400 dark:bg-gray-500"
+              ? "bg-[#D97757] opacity-100"
+              : "opacity-0 group-hover:opacity-40 bg-[#827D75] dark:bg-[#A39D94]"
           }
         `}
       />
@@ -69,7 +69,7 @@ const CommandItem = ({
       {/* Chevron */}
       <span
         className={`transition-transform duration-200 ${
-          active ? "translate-x-1 text-emerald-600 dark:text-[#3FB950]" : ""
+          active ? "translate-x-1 text-[#D97757]" : "text-[#827D75]"
         }`}
       >
         ❯

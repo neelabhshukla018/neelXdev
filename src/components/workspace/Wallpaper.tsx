@@ -16,7 +16,7 @@ export default function Wallpaper() {
     const generated = Array.from({ length: 70 }, () => ({
       left: Math.random() * 100,
       top: Math.random() * 55,
-      opacity: 0.2 + Math.random() * 0.8,
+      opacity: 0.2 + Math.random() * 0.65,
       size: Math.random() > 0.8 ? 3 : 2,
     }));
 
@@ -24,17 +24,17 @@ export default function Wallpaper() {
   }, []);
 
   return (
-    <div className="absolute inset-0 overflow-hidden bg-gradient-to-br from-sky-200 via-indigo-100 to-purple-200 transition-colors duration-500 dark:from-[#0f0b1d] dark:via-[#120e29] dark:to-[#090d1a]">
-      {/* Daylight / Aurora Glows */}
-      <div className="absolute -left-20 -top-20 h-72 w-72 rounded-full bg-sky-300/60 blur-3xl dark:bg-cyan-500/15" />
-      <div className="absolute -right-20 bottom-0 h-80 w-80 rounded-full bg-violet-300/50 blur-3xl dark:bg-violet-500/15" />
+    <div className="absolute inset-0 overflow-hidden bg-gradient-to-br from-[#FAF9F6] via-[#F0EAE0] to-[#E5E0D8] transition-colors duration-500 dark:from-[#2C2A27] dark:via-[#262624] dark:to-[#1D1C1A]">
+      {/* Warm Editorial Accents */}
+      <div className="absolute -left-20 -top-20 h-72 w-72 rounded-full bg-[#FFFFFF]/65 blur-3xl dark:bg-[#3A3733]/35" />
+      <div className="absolute -right-20 bottom-0 h-80 w-80 rounded-full bg-[#D97757]/12 blur-3xl dark:bg-[#D97757]/10" />
 
       {/* Stars (Dark Mode) */}
       <div className="hidden dark:block absolute inset-0">
         {stars.map((star, i) => (
           <span
             key={i}
-            className="absolute rounded-full bg-white"
+            className="absolute rounded-full bg-[#FAF9F6]"
             style={{
               left: `${star.left}%`,
               top: `${star.top}%`,
@@ -46,12 +46,12 @@ export default function Wallpaper() {
         ))}
       </div>
 
-      {/* Noise */}
+      {/* Subtle Paper Grain */}
       <div
         className="absolute inset-0 opacity-[0.04] mix-blend-soft-light"
         style={{
           backgroundImage:
-            "radial-gradient(circle,#fff 1px,transparent 1px)",
+            "radial-gradient(circle,#262624 1px,transparent 1px)",
           backgroundSize: "4px 4px",
         }}
       />

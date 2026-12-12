@@ -33,11 +33,13 @@ export function SendingState({
         flex
         items-center
         justify-center
-        rounded-2xl
+        rounded-3xl
         border
-        border-border/50
-        bg-background/80
-        backdrop-blur-xl
+        border-[#E5E0D8]
+        bg-[#FAF9F6]/90
+        backdrop-blur-md
+        dark:border-[#FAF9F6]/12
+        dark:bg-[#262624]/90
       "
     >
       <div className="flex w-full max-w-sm flex-col items-center gap-6 px-8 text-center">
@@ -60,21 +62,21 @@ export function SendingState({
             justify-center
             rounded-full
             border
-            border-primary/20
-            bg-primary/10
+            border-[#D97757]/30
+            bg-[#D97757]/10
           "
         >
-          <Loader2 className="h-8 w-8 text-primary" />
+          <Loader2 className="h-8 w-8 text-[#D97757]" />
         </motion.div>
 
         {/* Heading */}
 
         <div className="space-y-2">
-          <h3 className="text-xl font-semibold">
+          <h3 className="font-serif text-xl font-semibold text-[#262624] dark:text-[#FAF9F6]">
             Deploying Message
           </h3>
 
-          <p className="text-sm text-muted-foreground">
+          <p className="text-sm text-[#68635C] dark:text-[#A39D94]">
             Please wait while your message is securely
             delivered using EmailJS.
           </p>
@@ -83,7 +85,7 @@ export function SendingState({
         {/* Progress */}
 
         <div className="w-full space-y-2">
-          <div className="h-2 overflow-hidden rounded-full bg-muted">
+          <div className="h-2 overflow-hidden rounded-full bg-[#F0EAE0] dark:bg-[#33312E]">
             <motion.div
               initial={{
                 x: "-100%",
@@ -100,13 +102,13 @@ export function SendingState({
                 h-full
                 w-1/3
                 rounded-full
-                bg-primary
+                bg-[#D97757]
               "
             />
           </div>
 
-          <div className="flex items-center justify-center gap-2 text-xs text-muted-foreground">
-            <Terminal className="h-4 w-4" />
+          <div className="flex items-center justify-center gap-2 text-xs text-[#827D75] dark:text-[#A39D94]">
+            <Terminal className="h-4 w-4 text-[#D97757]" />
 
             <span>
               Executing deployment sequence...

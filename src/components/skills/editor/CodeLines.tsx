@@ -275,14 +275,14 @@ function CodeLine({
 
     case "keyword":
       return (
-        <span className="mr-2 text-[#569CD6]">
+        <span className="mr-2 text-[#D97757]">
           {line.value}
         </span>
       );
 
     case "identifier":
       return (
-        <span className="mr-2 text-[#4FC1FF]">
+        <span className="mr-2 text-[#FAF9F6]">
           {line.value}
         </span>
       );
@@ -304,7 +304,7 @@ function CodeLine({
     case "property":
       return (
         <div className="ml-6">
-          <span className="text-[#9CDCFE]">
+          <span className="text-[#D5CEC2]">
             {line.key}
           </span>
 
@@ -329,7 +329,7 @@ function CodeLine({
     case "section":
       return (
         <div className="ml-6">
-          <span className="text-[#9CDCFE]">
+          <span className="text-[#D5CEC2]">
             {line.value}
           </span>
 
@@ -346,7 +346,7 @@ function CodeLine({
     case "property2":
       return (
         <div className="ml-12">
-          <span className="text-[#9CDCFE]">
+          <span className="text-[#D5CEC2]">
             {line.key}
           </span>
 
@@ -378,7 +378,7 @@ function CodeLine({
     case "array":
       return (
         <div className="ml-6">
-          <span className="text-[#9CDCFE]">
+          <span className="text-[#D5CEC2]">
             {line.value}
           </span>
 

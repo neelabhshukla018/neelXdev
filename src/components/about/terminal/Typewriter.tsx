@@ -27,8 +27,8 @@ const Typewriter = ({
         font-mono
         leading-7
         text-[15px]
-        text-slate-800
-        dark:text-[#C9D1D9]
+        text-[#262624]
+        dark:text-[#FAF9F6]
         ${className}
       `}
     >

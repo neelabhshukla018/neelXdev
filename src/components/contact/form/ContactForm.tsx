@@ -62,11 +62,10 @@ export function ContactForm({
   return (
     <div
       className={[
-        "relative overflow-hidden rounded-2xl",
-        "border border-slate-200/90 dark:border-white/10",
-        "bg-white/85 dark:bg-zinc-900/70",
-        "shadow-[0_20px_60px_rgba(15,23,42,0.08)] dark:shadow-[0_25px_70px_rgba(0,0,0,0.45)]",
-        "backdrop-blur-xl",
+        "relative overflow-hidden rounded-3xl",
+        "border border-[#E5E0D8] dark:border-[#FAF9F6]/12",
+        "bg-[#FFFFFF] dark:bg-[#33312E]",
+        "shadow-[0_18px_48px_rgba(38,38,36,0.06)] dark:shadow-[0_24px_60px_rgba(0,0,0,0.4)]",
         "p-5 sm:p-6 lg:p-8",
         className,
       ]
@@ -81,11 +80,11 @@ export function ContactForm({
 
       {/* Header */}
       <div className="mb-8">
-        <h2 className="text-2xl font-bold sm:text-3xl">
+        <h2 className="font-serif text-2xl font-semibold text-[#262624] dark:text-[#FAF9F6] sm:text-3xl">
           Send Me a Message
         </h2>
 
-        <p className="mt-2 text-sm leading-6 text-muted-foreground">
+        <p className="mt-2 text-sm leading-6 text-[#68635C] dark:text-[#A39D94]">
           Have an idea, project, internship, or freelance opportunity?
           Fill out the form below and I'll get back to you soon.
         </p>

@@ -8,9 +8,9 @@ export default function MonitorStand() {
           w-8
           rounded-b-[18px]
           bg-gradient-to-b
-          from-[#d8d8d8]
-          via-[#bdbdbd]
-          to-[#8e8e8e]
+          from-[#E5E0D8]
+          via-[#CFC8BC]
+          to-[#ADA69A]
           shadow-inner
         "
       />
@@ -23,8 +23,8 @@ export default function MonitorStand() {
           w-12
           rounded-full
           bg-gradient-to-b
-          from-[#dadada]
-          to-[#999]
+          from-[#E5E0D8]
+          to-[#B2ABA0]
         "
       />
 
@@ -36,10 +36,10 @@ export default function MonitorStand() {
           w-40
           rounded-full
           bg-gradient-to-b
-          from-[#ececec]
-          via-[#cfcfcf]
-          to-[#8d8d8d]
-          shadow-[0_8px_25px_rgba(0,0,0,.25)]
+          from-[#F0EAE0]
+          via-[#DBD4C9]
+          to-[#AEA79B]
+          shadow-[0_8px_22px_rgba(38,38,36,0.18)]
         "
       />
 
@@ -50,8 +50,9 @@ export default function MonitorStand() {
           h-5
           w-52
           rounded-full
-          bg-black/25
+          bg-[#262624]/20
           blur-lg
+          dark:bg-black/40
         "
       />
     </div>

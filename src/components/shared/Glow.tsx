@@ -24,10 +24,7 @@ export default function Glow({
 
         rounded-[inherit]
 
-        bg-gradient-to-r
-        from-blue-500/0
-        via-blue-500/25
-        to-purple-500/0
+        bg-[#D97757]/12
 
         opacity-0
 

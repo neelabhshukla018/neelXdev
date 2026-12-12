@@ -22,8 +22,8 @@ export function WindowDivider() {
           rounded-full
           bg-gradient-to-b
           from-transparent
-          via-slate-200
-          dark:via-white/10
+          via-[#E5E0D8]
+          dark:via-[#FAF9F6]/12
           to-transparent
         "
       />

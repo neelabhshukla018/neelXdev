@@ -80,20 +80,17 @@ export default function LiveTyping() {
   }, [displayedLines]);
 
   return (
-  <div
-  ref={editorRef}
-  className="
-    h-full
-    overflow-auto
+    <div
+      ref={editorRef}
+      className="
+        h-full
+        overflow-auto
 
-    pr-2
-    sm:pr-4
-    lg:pr-6
-
-    scrollbar-thin
-    scrollbar-thumb-zinc-700
-  "
->
+        pr-2
+        sm:pr-4
+        lg:pr-6
+      "
+    >
       {displayedLines.map((line, index) => (
         <CodeLine
           key={index}
@@ -119,24 +116,24 @@ function CodeLine({
 
   return (
     <div
-  className="
-    whitespace-pre
+      className="
+        whitespace-pre
 
-    text-[12px]
-    leading-6
+        text-[12px]
+        leading-6
 
-    sm:text-[13px]
+        sm:text-[13px]
 
-    lg:text-[15px]
-    lg:leading-8
-  "
->
+        lg:text-[15px]
+        lg:leading-8
+      "
+    >
       {tokens.map((token, index) => (
         <Token key={index} token={token} />
       ))}
 
       {cursor && (
-        <span className="ml-[2px] animate-pulse text-slate-900 dark:text-white">
+        <span className="ml-[2px] animate-pulse text-[#D97757]">
           |
         </span>
       )}
@@ -148,7 +145,7 @@ function Token({ token }: { token: string }) {
   // keywords
   if (KEYWORDS.includes(token))
     return (
-      <span className="text-[#AF00DB] dark:text-[#C586C0]">
+      <span className="font-semibold text-[#D97757]">
         {token}{" "}
       </span>
     );
@@ -160,7 +157,7 @@ function Token({ token }: { token: string }) {
     token.startsWith("`")
   )
     return (
-      <span className="text-[#A31515] dark:text-[#CE9178]">
+      <span className="text-[#8B5A42] dark:text-[#DEC3B0]">
         {token}{" "}
       </span>
     );
@@ -168,7 +165,7 @@ function Token({ token }: { token: string }) {
   // numbers
   if (/^\d+$/.test(token))
     return (
-      <span className="text-[#098658] dark:text-[#B5CEA8]">
+      <span className="text-[#A85B40] dark:text-[#E28C6F]">
         {token}{" "}
       </span>
     );
@@ -176,7 +173,7 @@ function Token({ token }: { token: string }) {
   // comments
   if (token.startsWith("//"))
     return (
-      <span className="text-[#008000] dark:text-[#6A9955]">
+      <span className="italic text-[#827D75] dark:text-[#8E887E]">
         {token}{" "}
       </span>
     );
@@ -187,7 +184,7 @@ function Token({ token }: { token: string }) {
     token.length > 3
   )
     return (
-      <span className="text-[#795E26] dark:text-[#DCDCAA]">
+      <span className="text-[#5C564F] dark:text-[#D5CEC2]">
         {token}{" "}
       </span>
     );
@@ -195,7 +192,7 @@ function Token({ token }: { token: string }) {
   // React / Components
   if (/^[A-Z]/.test(token))
     return (
-      <span className="text-[#267F99] dark:text-[#4EC9B0]">
+      <span className="font-medium text-[#262624] dark:text-[#FAF9F6]">
         {token}{" "}
       </span>
     );
@@ -220,7 +217,7 @@ function Token({ token }: { token: string }) {
     ].includes(token)
   )
     return (
-      <span className="text-[#001080] dark:text-[#9CDCFE]">
+      <span className="text-[#4A4640] dark:text-[#DDD7CC]">
         {token}{" "}
       </span>
     );
@@ -231,7 +228,7 @@ function Token({ token }: { token: string }) {
     token === "false"
   )
     return (
-      <span className="text-[#0000FF] dark:text-[#569CD6]">
+      <span className="font-medium text-[#D97757]">
         {token}{" "}
       </span>
     );
@@ -248,7 +245,7 @@ function Token({ token }: { token: string }) {
     ].includes(token)
   )
     return (
-      <span className="text-[#B45309] dark:text-[#FFD700]">
+      <span className="text-[#827D75] dark:text-[#A39D94]">
         {token}
       </span>
     );
@@ -267,13 +264,13 @@ function Token({ token }: { token: string }) {
     ].includes(token)
   )
     return (
-      <span className="text-slate-700 dark:text-[#D4D4D4]">
+      <span className="text-[#827D75] dark:text-[#A39D94]">
         {token}
       </span>
     );
 
   return (
-    <span className="text-slate-800 dark:text-[#D4D4D4]">
+    <span className="text-[#262624] dark:text-[#FAF9F6]">
       {token}{" "}
     </span>
   );

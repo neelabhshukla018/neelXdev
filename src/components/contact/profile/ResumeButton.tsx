@@ -29,20 +29,20 @@ export function ResumeButton() {
 
           rounded-2xl
           border
-          border-slate-200/90
-          bg-slate-50/90
+          border-[#E5E0D8]
+          bg-[#FAF9F6]
 
           px-6
           py-5
 
           transition-all
           duration-200
-          hover:border-blue-500/40
-          hover:bg-white
-          dark:border-white/10
-          dark:bg-white/[0.04]
-          dark:hover:border-blue-500/40
-          dark:hover:bg-white/[0.07]
+          hover:border-[#D97757]/55
+          hover:bg-[#F0EAE0]
+          dark:border-[#FAF9F6]/12
+          dark:bg-[#262624]
+          dark:hover:border-[#D97757]/55
+          dark:hover:bg-[#3D3A36]
         "
       >
         {/* Left */}
@@ -58,18 +58,20 @@ export function ResumeButton() {
 
               rounded-xl
 
-              bg-muted
+              bg-[#F0EAE0]
+              text-[#D97757]
+              dark:bg-[#33312E]
             "
           >
             <Icon className="h-5 w-5" />
           </div>
 
           <div>
-            <h3 className="text-base font-semibold">
+            <h3 className="text-base font-semibold text-[#262624] dark:text-[#FAF9F6]">
               {RESUME.title}
             </h3>
 
-            <p className="text-sm text-muted-foreground">
+            <p className="text-sm text-[#68635C] dark:text-[#A39D94]">
               {RESUME.description}
             </p>
           </div>
@@ -81,12 +83,15 @@ export function ResumeButton() {
           className="
             h-5
             w-5
+            text-[#827D75]
 
-            transition-transform
+            transition-all
             duration-200
 
             group-hover:translate-x-1
             group-hover:-translate-y-1
+            group-hover:text-[#D97757]
+            dark:text-[#A39D94]
           "
         />
       </motion.div>

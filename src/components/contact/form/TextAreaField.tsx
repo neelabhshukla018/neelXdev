@@ -58,9 +58,9 @@ export function TextAreaField({
       {/* Label */}
 
       <div className="mb-2 flex items-center gap-2">
-        <Icon className="h-4 w-4 text-muted-foreground" />
+        <Icon className="h-4 w-4 text-[#D97757]" />
 
-        <label className="text-sm font-medium text-muted-foreground">
+        <label className="text-sm font-medium text-[#68635C] dark:text-[#A39D94]">
           {label}
         </label>
       </div>
@@ -85,11 +85,10 @@ export function TextAreaField({
 
             "rounded-xl",
             "border",
-            "border-slate-200/90 dark:border-white/10",
+            "border-[#E5E0D8] dark:border-[#FAF9F6]/12",
 
-            "bg-slate-50/80 dark:bg-white/[0.04]",
-            "text-slate-900 dark:text-white",
-            "backdrop-blur-md",
+            "bg-[#FAF9F6] dark:bg-[#262624]",
+            "text-[#262624] dark:text-[#FAF9F6]",
 
             "p-4",
 
@@ -98,12 +97,12 @@ export function TextAreaField({
             "transition-all",
             "duration-300",
 
-            "placeholder:text-slate-400 dark:placeholder:text-zinc-500",
+            "placeholder:text-[#827D75]/75 dark:placeholder:text-[#A39D94]/65",
 
-            "focus:border-blue-600 dark:focus:border-blue-500",
-            "focus:bg-white dark:focus:bg-white/[0.06]",
+            "focus:border-[#D97757] dark:focus:border-[#D97757]",
+            "focus:bg-[#FFFFFF] dark:focus:bg-[#2D2B28]",
             "focus:ring-2",
-            "focus:ring-blue-500/20",
+            "focus:ring-[#D97757]/20",
             "focus:outline-none",
 
             error &&
@@ -119,13 +118,13 @@ export function TextAreaField({
       <div className="mt-3 space-y-2">
         {/* Progress */}
 
-        <div className="h-1.5 overflow-hidden rounded-full bg-muted">
+        <div className="h-1.5 overflow-hidden rounded-full bg-[#F0EAE0] dark:bg-[#262624]">
           <div
             className={cn(
               "h-full rounded-full transition-all duration-300",
               progress >= 100
                 ? "bg-destructive"
-                : "bg-primary"
+                : "bg-[#D97757]"
             )}
             style={{
               width: `${Math.min(progress, 100)}%`,
@@ -149,8 +148,8 @@ export function TextAreaField({
               "text-xs font-medium",
 
               remainingCharacters < 100
-                ? "text-yellow-500"
-                : "text-muted-foreground"
+                ? "text-[#D97757]"
+                : "text-[#827D75] dark:text-[#A39D94]"
             )}
           >
             {characterCount}/{maxLength}

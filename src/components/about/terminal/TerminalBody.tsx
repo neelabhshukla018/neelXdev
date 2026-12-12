@@ -11,9 +11,9 @@ interface TerminalBodyProps {
 
 const TerminalBody = ({ data }: TerminalBodyProps) => {
   return (
-    <div className="flex h-full flex-col overflow-y-auto bg-white p-6 dark:bg-[#0d1117]">
+    <div className="flex h-full flex-col overflow-y-auto bg-[#FAF9F6] p-6 dark:bg-[#1E1D1B]">
       {/* Last Login */}
-      <p className="mb-6 font-mono text-sm text-slate-500 dark:text-[#8B949E]">
+      <p className="mb-6 font-mono text-sm text-[#827D75] dark:text-[#A39D94]">
         Last login: Today on ttys000
       </p>
 
@@ -22,9 +22,9 @@ const TerminalBody = ({ data }: TerminalBodyProps) => {
 
       {/* File Information */}
       <div className="mb-6 font-mono text-sm">
-        <span className="text-slate-500 dark:text-[#8B949E]">Opening </span>
+        <span className="text-[#827D75] dark:text-[#A39D94]">Opening </span>
 
-        <span className="text-blue-600 dark:text-[#58A6FF]">
+        <span className="font-medium text-[#D97757]">
           {data.filename}
         </span>
       </div>

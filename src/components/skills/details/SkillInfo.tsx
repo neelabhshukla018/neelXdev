@@ -125,13 +125,13 @@ export default function SkillInfo() {
               </span>
 
               {selectedSkill.featured && (
-                <span className="rounded-md bg-yellow-500/20 px-3 py-1 text-xs font-medium text-yellow-400">
+                <span className="rounded-md bg-[#D97757]/15 px-3 py-1 text-xs font-medium text-[#D97757]">
                   Featured
                 </span>
               )}
 
               {selectedSkill.favorite && (
-                <span className="rounded-md bg-pink-500/20 px-3 py-1 text-xs font-medium text-pink-400">
+                <span className="rounded-md bg-[#F0EAE0] px-3 py-1 text-xs font-medium text-[#262624] dark:bg-[#33312E] dark:text-[#FAF9F6]">
                   Favorite
                 </span>
               )}

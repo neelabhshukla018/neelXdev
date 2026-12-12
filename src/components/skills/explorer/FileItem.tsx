@@ -71,7 +71,7 @@ ${
       {active && (
         <motion.div
           layoutId="explorer-file-active"
-          className="absolute left-0 top-0 h-full w-[2px] bg-[#007ACC]"
+          className="absolute left-0 top-0 h-full w-[2px] bg-[#D97757]"
         />
       )}
 
@@ -126,7 +126,7 @@ ${
             animate={{
               scale: 1,
             }}
-            className="h-2 w-2 rounded-full bg-[#3794FF] opacity-0 transition-opacity duration-200 group-hover:opacity-100"
+            className="h-2 w-2 rounded-full bg-[#D97757] opacity-0 transition-opacity duration-200 group-hover:opacity-100"
           />
         )}
       </div>

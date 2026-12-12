@@ -23,12 +23,12 @@ const Terminal = ({ data }: TerminalProps) => {
         overflow-hidden
         rounded-2xl
         border
-        border-slate-200
-        bg-white
-        shadow-[0_15px_40px_rgba(15,23,42,0.08)]
-        dark:border-[#30363d]
-        dark:bg-[#0d1117]
-        dark:shadow-[0_25px_60px_rgba(0,0,0,0.45)]
+        border-[#E5E0D8]
+        bg-[#FAF9F6]
+        shadow-[0_12px_36px_rgba(38,38,36,0.05)]
+        dark:border-[#FAF9F6]/10
+        dark:bg-[#1E1D1B]
+        dark:shadow-[0_20px_50px_rgba(0,0,0,0.4)]
       "
     >
       <TerminalHeader />

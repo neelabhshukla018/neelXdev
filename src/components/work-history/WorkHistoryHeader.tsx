@@ -24,18 +24,18 @@ export function WorkHistoryHeader() {
           gap-2
           rounded-full
           border
-          border-blue-600/20
-          bg-blue-500/10
+          border-[#E5E0D8]
+          bg-[#F0EAE0]
           px-4
           py-1.5
           text-xs
           font-semibold
           uppercase
           tracking-[0.22em]
-          text-blue-700
-          backdrop-blur-md
-          dark:border-blue-500/25
-          dark:text-blue-400
+          text-[#D97757]
+          dark:border-[#FAF9F6]/12
+          dark:bg-[#33312E]
+          dark:text-[#D97757]
         "
       >
         <Briefcase className="h-3.5 w-3.5" />
@@ -46,17 +46,18 @@ export function WorkHistoryHeader() {
       <h2
         className="
           mt-6
+          font-serif
           text-4xl
-          font-bold
+          font-semibold
           tracking-tight
-          text-slate-900
-          dark:text-white
+          text-[#262624]
+          dark:text-[#FAF9F6]
           sm:text-5xl
           lg:text-6xl
         "
       >
         Professional{" "}
-        <span className="gradient-text">Experience</span>
+        <span className="italic text-[#D97757]">Experience</span>
       </h2>
 
       {/* Subtitle */}
@@ -67,8 +68,8 @@ export function WorkHistoryHeader() {
           max-w-2xl
           text-base
           leading-8
-          text-slate-600
-          dark:text-zinc-400
+          text-[#68635C]
+          dark:text-[#A39D94]
           sm:text-lg
         "
       >

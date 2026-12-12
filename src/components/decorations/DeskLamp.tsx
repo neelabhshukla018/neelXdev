@@ -20,7 +20,7 @@ export default function DeskLamp() {
       }}
       className="relative h-[240px] w-[170px]"
     >
-      {/* Light Glow */}
+      {/* Warm Glow */}
       <div
         className="
           absolute
@@ -29,7 +29,7 @@ export default function DeskLamp() {
           h-40
           w-40
           rounded-full
-          bg-yellow-300/25
+          bg-[#D97757]/15
           blur-[70px]
         "
       />
@@ -45,8 +45,8 @@ export default function DeskLamp() {
           -translate-x-1/2
           rounded-full
           bg-gradient-to-b
-          from-zinc-500
-          to-zinc-800
+          from-[#827D75]
+          to-[#262624]
           shadow-lg
         "
       />
@@ -62,8 +62,8 @@ export default function DeskLamp() {
           -translate-x-1/2
           rounded-full
           bg-gradient-to-b
-          from-zinc-300
-          to-zinc-700
+          from-[#E5E0D8]
+          to-[#827D75]
         "
       />
 
@@ -79,8 +79,8 @@ export default function DeskLamp() {
           -rotate-35
           rounded-full
           bg-gradient-to-r
-          from-zinc-300
-          to-zinc-700
+          from-[#E5E0D8]
+          to-[#827D75]
         "
       />
 
@@ -96,9 +96,9 @@ export default function DeskLamp() {
           rounded-t-full
           rounded-b-xl
           bg-gradient-to-b
-          from-zinc-300
-          via-zinc-500
-          to-zinc-800
+          from-[#E5E0D8]
+          via-[#827D75]
+          to-[#262624]
           shadow-xl
         "
       />
@@ -112,8 +112,8 @@ export default function DeskLamp() {
           h-5
           w-5
           rounded-full
-          bg-yellow-200
-          shadow-[0_0_30px_rgba(253,224,71,0.8)]
+          bg-[#F0EAE0]
+          shadow-[0_0_24px_rgba(217,119,87,0.5)]
         "
       />
 
@@ -128,8 +128,8 @@ export default function DeskLamp() {
           origin-top-right
           rotate-[18deg]
           bg-gradient-to-b
-          from-yellow-200/35
-          via-yellow-100/10
+          from-[#F0EAE0]/35
+          via-[#D97757]/10
           to-transparent
           [clip-path:polygon(0_0,100%_0,70%_100%,30%_100%)]
         "

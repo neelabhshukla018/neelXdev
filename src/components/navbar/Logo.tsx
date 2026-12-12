@@ -7,27 +7,8 @@ export default function Logo() {
       href="/"
       className="group flex items-center gap-3 sm:gap-4"
     >
-      {/* Logo */}
-
+      {/* Logo Mark */}
       <div className="relative">
-        {/* Glow */}
-
-        <div
-          className="
-            absolute
-            -inset-1
-            rounded-2xl
-            opacity-30
-            blur-xl
-            transition-all
-            duration-500
-            group-hover:opacity-60
-            group-hover:blur-2xl
-          "
-        />
-
-        {/* Glass */}
-
         <div
           className="
             relative
@@ -41,76 +22,51 @@ export default function Logo() {
             overflow-hidden
             rounded-2xl
             border
-            border-slate-200/90
-            bg-white/80
-            shadow-sm
-            backdrop-blur-xl
+            border-[#E5E0D8]
+            bg-[#FFFFFF]
+            shadow-[0_2px_10px_rgba(38,38,36,0.04)]
             transition-all
             duration-300
-            group-hover:scale-105
-            group-hover:-rotate-3
-            group-hover:border-blue-500/40
-            dark:border-white/20
-            dark:bg-white/5
+            group-hover:scale-[1.03]
+            group-hover:-rotate-2
+            group-hover:border-[#D97757]/55
+            group-hover:bg-[#F0EAE0]
+            dark:border-[#FAF9F6]/12
+            dark:bg-[#33312E]
             dark:shadow-none
+            dark:group-hover:border-[#D97757]/60
+            dark:group-hover:bg-[#3D3A36]
           "
         >
-          <div
-            className="
-              absolute
-              inset-0
-              rounded-2xl
-              bg-gradient-to-br
-              from-blue-500/10
-              to-violet-500/10
-              opacity-0
-              transition-opacity
-              duration-300
-              group-hover:opacity-100
-            "
-          />
-
           <CodeXml
             size={22}
-            strokeWidth={2.5}
-            className="relative z-10 text-blue-600 sm:h-[26px] sm:w-[26px] dark:text-blue-400"
+            strokeWidth={2.25}
+            className="relative z-10 text-[#262624] transition-colors duration-300 group-hover:text-[#D97757] sm:h-[26px] sm:w-[26px] dark:text-[#FAF9F6] dark:group-hover:text-[#D97757]"
           />
         </div>
       </div>
 
       {/* Text */}
-
       <div className="block">
         <h1
           className="
+            font-serif
             text-xl
             sm:text-2xl
-            font-black
+            font-semibold
             tracking-tight
             leading-none
           "
         >
-          <span className="text-slate-900 dark:text-white">
+          <span className="text-[#262624] dark:text-[#FAF9F6]">
             neel
           </span>
 
-          <span
-            className="
-              bg-gradient-to-r
-              from-blue-600
-              via-indigo-500
-              to-violet-600
-              dark:from-blue-400
-              dark:via-cyan-400
-              dark:to-violet-500
-              bg-clip-text
-              text-transparent
-            "
-          >
+          <span className="text-[#D97757]">
             𝕏
           </span>
 
-          <span className="text-slate-900 dark:text-white">
+          <span className="text-[#262624] dark:text-[#FAF9F6]">
             dev
           </span>
         </h1>

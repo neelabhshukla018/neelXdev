@@ -21,7 +21,6 @@ import {
   fadeUp,
 } from "./animations/fade";
 
-
 export default function SkillSection() {
   return (
     <section
@@ -32,11 +31,10 @@ export default function SkillSection() {
         w-full
         overflow-hidden
         py-12
-sm:py-16
-lg:py-20
+        sm:py-16
+        lg:py-20
       "
     >
-
       {/* ==================================================
           BACKGROUND GRID
       =================================================== */}
@@ -47,14 +45,13 @@ lg:py-20
           absolute
           inset-0
           opacity-45
-          dark:opacity-20
-          [background-image:linear-gradient(rgba(15,23,42,0.04)_1px,transparent_1px),linear-gradient(90deg,rgba(15,23,42,0.04)_1px,transparent_1px)]
-          dark:[background-image:linear-gradient(#ffffff08_1px,transparent_1px),linear-gradient(90deg,#ffffff08_1px,transparent_1px)]
+          dark:opacity-25
+          [background-image:linear-gradient(rgba(38,38,36,0.035)_1px,transparent_1px),linear-gradient(90deg,rgba(38,38,36,0.035)_1px,transparent_1px)]
+          dark:[background-image:linear-gradient(rgba(250,249,246,0.03)_1px,transparent_1px),linear-gradient(90deg,rgba(250,249,246,0.03)_1px,transparent_1px)]
           [background-size:40px_40px]
           [mask-image:radial-gradient(ellipse_at_center,black_40%,transparent_90%)]
         "
       />
-
 
       {/* ==================================================
           CONTENT
@@ -65,8 +62,8 @@ lg:py-20
         initial="hidden"
         whileInView="visible"
         viewport={{
-          once:true,
-          amount:0.2,
+          once: true,
+          amount: 0.2,
         }}
         className="
           relative
@@ -76,91 +73,82 @@ lg:py-20
           max-w-[1600px]
           flex-col
           gap-5
-sm:gap-6
-lg:gap-8
+          sm:gap-6
+          lg:gap-8
           px-3
-sm:px-5
-lg:px-8
+          sm:px-5
+          lg:px-8
         "
       >
+        {/* ================================================
+            SECTION HEADER
+        ================================================= */}
 
+        <div
+          className="
+            flex
+            flex-col
+            items-center
+            justify-center
+            gap-3
+            text-center
+          "
+        >
+          <p
+            className="
+              font-mono
+              text-xs
+              uppercase
+              tracking-[0.28em]
+              text-[#D97757]
+            "
+          >
+            ~/portfolio/skills
+          </p>
 
-{/* ================================================
-    SECTION HEADER
-================================================= */}
+          <h2
+            className="
+              font-serif
+              text-3xl
+              font-semibold
+              tracking-tight
+              text-[#262624]
+              dark:text-[#FAF9F6]
+              sm:text-4xl
+              md:text-5xl
+            "
+          >
+            Developer Skills
+          </h2>
 
-<div
-  className="
-    flex
-    flex-col
-    items-center
-    justify-center
-    gap-3
-    text-center
-  "
->
-
-  <p
-    className="
-      font-mono
-      text-sm
-      text-blue-600
-      dark:text-[#4FC1FF]
-    "
-  >
-    ~/portfolio/skills
-  </p>
-
-
-  <h2
-    className="
-      text-2xl
-      font-bold
-      text-slate-900
-      dark:text-white
-      sm:text-3xl
-      md:text-5xl
-    "
-  >
-    Developer Skills
-  </h2>
-
-
-  <p
-    className="
-      max-w-full
-      text-sm
-      leading-6
-      text-slate-600
-      dark:text-[#9CA3AF]
-      sm:max-w-2xl
-      md:text-base
-    "
-  >
-    Interactive VS Code inspired workspace
-    showing technologies, experience,
-    projects and technical expertise.
-  </p>
-
-</div>
-
+          <p
+            className="
+              max-w-full
+              text-sm
+              leading-6
+              text-[#68635C]
+              dark:text-[#A39D94]
+              sm:max-w-2xl
+              md:text-base
+            "
+          >
+            Interactive VS Code inspired workspace
+            showing technologies, experience,
+            projects and technical expertise.
+          </p>
+        </div>
 
         {/* =================================================
             MAIN IDE WINDOW
         ================================================== */}
 
         <SkillsProvider>
-
           <VSCodeWindow />
-
         </SkillsProvider>
-
-
       </motion.div>
 
-
       {/* ==================================================
-          GLOW EFFECTS
+          SUBTLE WARM DEPTH
       =================================================== */}
 
       <div
@@ -169,20 +157,19 @@ lg:px-8
           absolute
           left-1/2
           top-1/2
-         h-[300px]
-w-[300px]
-sm:h-[400px]
-sm:w-[400px]
-lg:h-[500px]
-lg:w-[500px]
+          h-[300px]
+          w-[300px]
+          sm:h-[400px]
+          sm:w-[400px]
+          lg:h-[500px]
+          lg:w-[500px]
           -translate-x-1/2
           -translate-y-1/2
           rounded-full
-          bg-blue-500/10
-          blur-[120px]
+          bg-[#D97757]/[0.045]
+          blur-[140px]
         "
       />
-
     </section>
   );
 }

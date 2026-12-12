@@ -99,7 +99,7 @@ export default function FolderItem({
         whileHover={{
           opacity: 1,
         }}
-        className="absolute left-0 h-6 w-[2px] rounded-r bg-[#007ACC]"
+        className="absolute left-0 h-6 w-[2px] rounded-r bg-[#D97757]"
       />
     </button>
   );

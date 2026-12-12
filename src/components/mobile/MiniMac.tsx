@@ -12,7 +12,7 @@ export default function MiniMac() {
         max-w-[360px]
       "
     >
-      {/* Ambient Glow */}
+      {/* Subtle Warm Ambient Depth */}
 
       <div
         className="
@@ -22,12 +22,8 @@ export default function MiniMac() {
 
           rounded-full
 
-          bg-gradient-to-r
-          from-cyan-500/20
-          via-violet-500/20
-          to-blue-500/20
-
-          blur-[90px]
+          bg-[#D97757]/[0.08]
+          blur-[80px]
         "
       />
 
@@ -45,7 +41,8 @@ export default function MiniMac() {
           -translate-x-1/2
 
           rounded-full
-          bg-black/40
+          bg-[#262624]/25
+          dark:bg-black/45
 
           blur-2xl
         "
@@ -62,16 +59,16 @@ export default function MiniMac() {
           rounded-[26px]
 
           border
-          border-slate-200/90
-          bg-white
-          shadow-[0_25px_70px_rgba(15,23,42,0.14)]
+          border-[#E5E0D8]
+          bg-[#FFFFFF]
+          shadow-[0_24px_60px_rgba(38,38,36,0.1)]
 
-          dark:border-white/10
-          dark:bg-[#111111]
-          dark:shadow-[0_25px_80px_rgba(0,0,0,.45)]
+          dark:border-[#FAF9F6]/12
+          dark:bg-[#1F1E1C]
+          dark:shadow-[0_25px_70px_rgba(0,0,0,0.45)]
         "
       >
-        {/* Glass Reflection */}
+        {/* Subtle Surface Reflection */}
 
         <div
           className="
@@ -81,10 +78,10 @@ export default function MiniMac() {
             inset-0
 
             bg-gradient-to-br
-            from-white/30
+            from-white/25
             via-transparent
             to-transparent
-            dark:from-white/10
+            dark:from-white/5
           "
         />
 
@@ -97,24 +94,24 @@ export default function MiniMac() {
             justify-between
 
             border-b
-            border-slate-200
-            bg-slate-100/90
+            border-[#E5E0D8]
+            bg-[#F0EAE0]
 
             px-4
             py-3
 
-            dark:border-white/10
-            dark:bg-[#1a1a1a]
+            dark:border-[#FAF9F6]/10
+            dark:bg-[#2A2825]
           "
         >
           {/* Traffic Lights */}
 
           <div className="flex items-center gap-2">
-            <span className="h-3 w-3 rounded-full bg-[#FF5F57]" />
+            <span className="h-3 w-3 rounded-full bg-[#D97757]" />
 
-            <span className="h-3 w-3 rounded-full bg-[#FEBC2E]" />
+            <span className="h-3 w-3 rounded-full bg-[#827D75]/60" />
 
-            <span className="h-3 w-3 rounded-full bg-[#28C840]" />
+            <span className="h-3 w-3 rounded-full bg-[#262624]/30 dark:bg-[#FAF9F6]/30" />
           </div>
 
           {/* File */}
@@ -123,10 +120,10 @@ export default function MiniMac() {
             className="
               rounded-full
 
-              bg-white
+              bg-[#FFFFFF]
               border
-              border-slate-200/80
-              text-slate-700
+              border-[#E5E0D8]
+              text-[#262624]
 
               px-4
               py-1
@@ -134,9 +131,9 @@ export default function MiniMac() {
               text-[11px]
               font-medium
 
-              dark:border-transparent
-              dark:bg-white/5
-              dark:text-zinc-300
+              dark:border-[#FAF9F6]/10
+              dark:bg-[#33312E]
+              dark:text-[#FAF9F6]
             "
           >
             neelabh's_portfolio.tsx

@@ -19,30 +19,17 @@ import {
 import { useExplorer } from "../hooks/useExplorer";
 import { getAdaptiveIconProps } from "../utils/iconColor";
 
-
-const CATEGORY_TITLES: Record<string,string> = {
-
+const CATEGORY_TITLES: Record<string, string> = {
   frontend: "Frontend",
-
   backend: "Backend",
-
   database: "Database",
-
   deployment: "Deployment",
-
   api: "API",
-
   ui: "UI / UX",
-
   ai: "Artificial Intelligence",
-
 };
 
-
-
 export default function Explorer() {
-
-
   const {
     groupedSkills,
     expandedFolders,
@@ -52,15 +39,9 @@ export default function Explorer() {
     isSelected,
   } = useExplorer();
 
-
-
-  const folders =
-    Object.entries(groupedSkills);
-
-
+  const folders = Object.entries(groupedSkills);
 
   return (
-
     <aside
       className="
         flex
@@ -70,18 +51,13 @@ export default function Explorer() {
         xl:w-[270px]
         flex-col
         border-r
-        border-slate-200
-        bg-[#f8f8f8]
-        dark:border-[#2b2b2b]
-        dark:bg-[#1E1E1E]
+        border-[#E5E0D8]
+        bg-[#FAF9F6]
+        dark:border-[#FAF9F6]/10
+        dark:bg-[#2A2825]
       "
     >
-
-
-      {/* =====================================================
-          HEADER
-      ====================================================== */}
-
+      {/* HEADER */}
 
       <div
         className="
@@ -89,35 +65,27 @@ export default function Explorer() {
           h-10
           items-center
           border-b
-          border-slate-200
+          border-[#E5E0D8]
           px-3
           lg:px-4
-          dark:border-[#2B2B2B]
+          dark:border-[#FAF9F6]/10
         "
       >
-
         <h2
           className="
             text-xs
             font-semibold
             uppercase
             tracking-widest
-            text-slate-500
-            dark:text-[#B8B8B8]
+            text-[#827D75]
+            dark:text-[#A39D94]
           "
         >
           Explorer
         </h2>
-
       </div>
 
-
-
-
-      {/* =====================================================
-          FILE TREE
-      ====================================================== */}
-
+      {/* FILE TREE */}
 
       <div
         className="
@@ -126,18 +94,11 @@ export default function Explorer() {
           py-2
         "
       >
-
-
         <div className="mb-2">
-
-
           {/* ROOT FOLDER */}
 
-
           <button
-            onClick={() =>
-              toggleFolder("skills")
-            }
+            onClick={() => toggleFolder("skills")}
             className="
               flex
               w-full
@@ -148,309 +109,162 @@ export default function Explorer() {
               py-1
               text-left
               text-sm
-              text-slate-800
-              hover:bg-slate-200/70
-              dark:text-[#D4D4D4]
-              dark:hover:bg-[#2A2D2E]
+              text-[#262624]
+              hover:bg-[#F0EAE0]
+              dark:text-[#FAF9F6]
+              dark:hover:bg-[#33312E]
             "
           >
+            {isExpanded("skills") ? (
+              <ChevronDown size={16} />
+            ) : (
+              <ChevronRight size={16} />
+            )}
 
-
-            {
-              isExpanded("skills")
-              ?
-              <ChevronDown size={16}/>
-              :
-              <ChevronRight size={16}/>
-            }
-
-
-
-            {
-              isExpanded("skills")
-              ?
-
+            {isExpanded("skills") ? (
               <FolderOpen
                 size={17}
-                className="text-amber-500 dark:text-[#E8C170]"
+                className="text-[#D97757]"
               />
-
-              :
-
+            ) : (
               <Folder
                 size={17}
-                className="text-amber-500 dark:text-[#E8C170]"
+                className="text-[#D97757]"
               />
+            )}
 
-            }
-
-
-
-            <span
-              className="
-                truncate
-                font-medium
-              "
-            >
+            <span className="truncate font-medium">
               skills
             </span>
-
-
           </button>
-
-
-
-
 
           {/* CATEGORIES */}
 
+          {isExpanded("skills") && (
+            <div className="ml-4">
+              {folders.map(([folder, skills]) => (
+                <div key={folder}>
+                  {/* CATEGORY FOLDER */}
 
+                  <button
+                    onClick={() => toggleFolder(folder)}
+                    className="
+                      flex
+                      w-full
+                      items-center
+                      gap-1
+                      px-2
+                      py-1
+                      text-left
+                      text-sm
+                      text-[#262624]
+                      hover:bg-[#F0EAE0]
+                      dark:text-[#FAF9F6]
+                      dark:hover:bg-[#33312E]
+                    "
+                  >
+                    {expandedFolders.includes(folder) ? (
+                      <ChevronDown size={15} />
+                    ) : (
+                      <ChevronRight size={15} />
+                    )}
 
-          {
-            isExpanded("skills") && (
+                    {expandedFolders.includes(folder) ? (
+                      <FolderOpen
+                        size={16}
+                        className="text-[#827D75] dark:text-[#A39D94]"
+                      />
+                    ) : (
+                      <Folder
+                        size={16}
+                        className="text-[#827D75] dark:text-[#A39D94]"
+                      />
+                    )}
 
-              <div className="ml-4">
+                    <span className="truncate">
+                      {CATEGORY_TITLES[folder] ?? folder}
+                    </span>
+                  </button>
 
+                  {/* FILES */}
 
-                {
-                  folders.map(
-                    ([folder,skills])=>(
-
-
-                      <div
-                        key={folder}
-                      >
-
-
-
-                        {/* CATEGORY FOLDER */}
-
-
+                  {expandedFolders.includes(folder) && (
+                    <div className="ml-5">
+                      {skills.map((skill) => (
                         <button
-
-                          onClick={() =>
-                            toggleFolder(folder)
-                          }
-
-                          className="
+                          key={skill.id}
+                          onClick={() => openTab(skill.id)}
+                          className={`
                             flex
                             w-full
+                            min-w-0
                             items-center
-                            gap-1
+                            gap-2
+                            rounded-md
                             px-2
                             py-1
                             text-left
                             text-sm
-                            text-slate-700
-                            hover:bg-slate-200/70
-                            dark:text-[#CCCCCC]
-                            dark:hover:bg-[#2A2D2E]
-                          "
-                        >
+                            transition
 
-
-                          {
-                            expandedFolders.includes(folder)
-                            ?
-
-                            <ChevronDown size={15}/>
-
-                            :
-
-                            <ChevronRight size={15}/>
-
-                          }
-
-
-
-                          {
-                            expandedFolders.includes(folder)
-
-                            ?
-
-                            <FolderOpen
-                              size={16}
-                              className="text-amber-500 dark:text-[#E8C170]"
-                            />
-
-                            :
-
-                            <Folder
-                              size={16}
-                              className="text-amber-500 dark:text-[#E8C170]"
-                            />
-
-                          }
-
-
-
-                          <span
-                            className="truncate"
-                          >
-                            {
-                              CATEGORY_TITLES[folder] ?? folder
+                            ${
+                              isSelected(skill.id)
+                                ? "bg-[#F0EAE0] font-medium text-[#262624] dark:bg-[#33312E] dark:text-[#FAF9F6]"
+                                : "text-[#68635C] hover:bg-[#F0EAE0]/65 hover:text-[#262624] dark:text-[#A39D94] dark:hover:bg-[#33312E]/70 dark:hover:text-[#FAF9F6]"
                             }
+                          `}
+                        >
+                          {/* MONOCHROMATIC TECH ICON */}
+
+                          {(() => {
+                            const Icon = skill.icon;
+                            const iconProps =
+                              getAdaptiveIconProps(skill.color);
+
+                            return (
+                              <Icon
+                                size={15}
+                                color={iconProps.color}
+                                className={
+                                  isSelected(skill.id)
+                                    ? "text-[#D97757]"
+                                    : iconProps.className
+                                }
+                              />
+                            );
+                          })()}
+
+                          <span className="truncate">
+                            {skill.name}.ts
                           </span>
-
-
-
-                        </button>                        {/* FILES */}
-
-                        {
-                          expandedFolders.includes(folder) && (
-
-                            <div
-                              className="
-                                ml-5
-                              "
-                            >
-
-                              {
-                                skills.map((skill)=>(
-
-                                  <button
-                                    key={skill.id}
-
-                                    onClick={() =>
-                                      openTab(skill.id)
-                                    }
-
-                                    className={`
-                                      flex
-                                      w-full
-                                      min-w-0
-                                      items-center
-                                      gap-2
-                                      rounded
-                                      px-2
-                                      py-1
-                                      text-left
-                                      text-sm
-                                      transition
-
-                                      ${
-                                        isSelected(skill.id)
-
-                                        ?
-
-                                        "bg-[#007ACC]/15 font-medium text-[#005A9E] dark:bg-[#37373D] dark:text-white"
-
-                                        :
-
-                                        "text-slate-600 hover:bg-slate-200/70 dark:text-[#BDBDBD] dark:hover:bg-[#2A2D2E]"
-                                      }
-                                    `}
-                                  >
-
-
-                                    {/* REAL TECHNOLOGY ICON */}
-
-                                    {
-                                      (() => {
-
-                                        const Icon =
-                                          skill.icon;
-                                        const iconProps =
-                                          getAdaptiveIconProps(skill.color);
-
-
-                                        return (
-
-                                          <Icon
-                                            size={15}
-                                            color={iconProps.color}
-                                            className={iconProps.className}
-                                          />
-
-                                        );
-
-                                      })()
-                                    }
-
-
-
-                                    <span
-                                      className="
-                                        truncate
-                                      "
-                                    >
-                                      {skill.name}.ts
-                                    </span>
-
-
-                                  </button>
-
-                                ))
-                              }
-
-
-                            </div>
-
-                          )
-                        }
-
-
-                      </div>
-
-
-                    )
-
-                  )
-
-                }
-
-
-              </div>
-
-            )
-
-          }
-
-
+                        </button>
+                      ))}
+                    </div>
+                  )}
+                </div>
+              ))}
+            </div>
+          )}
         </div>
-
-
       </div>
 
-
-
-
-      {/* =====================================================
-          FOOTER
-      ====================================================== */}
-
+      {/* FOOTER */}
 
       <div
         className="
           border-t
-          border-slate-200
+          border-[#E5E0D8]
           p-2
           lg:p-3
           text-[11px]
-          text-slate-500
-          dark:border-[#2B2B2B]
-          dark:text-[#7D7D7D]
+          text-[#827D75]
+          dark:border-[#FAF9F6]/10
+          dark:text-[#A39D94]
         "
       >
-
-        {
-          folders.reduce(
-            (sum,[,skills]) =>
-              sum + skills.length,
-            0
-          )
-        }
-
-        {" "}
-        
+        {folders.reduce((sum, [, skills]) => sum + skills.length, 0)}{" "}
         Skills Loaded
-
-
       </div>
-
-
     </aside>
-
   );
-
 }

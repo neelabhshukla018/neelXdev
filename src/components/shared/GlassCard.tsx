@@ -20,20 +20,22 @@ export default function GlassCard({
         rounded-2xl
 
         border
-        border-border/60
+        border-[#E5E0D8]
 
-        bg-card/60
+        bg-[#FFFFFF]
 
-        backdrop-blur-xl
-
-        shadow-xl
+        shadow-[0_8px_28px_rgba(38,38,36,0.05)]
 
         transition-all
         duration-300
 
         hover:-translate-y-1
-        hover:border-blue-500/40
-        hover:shadow-blue-500/20
+        hover:border-[#D97757]/50
+        hover:shadow-[0_14px_36px_rgba(38,38,36,0.08)]
+
+        dark:border-[#FAF9F6]/12
+        dark:bg-[#33312E]
+        dark:shadow-[0_14px_36px_rgba(0,0,0,0.3)]
         `,
         className
       )}

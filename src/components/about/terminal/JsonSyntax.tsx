@@ -12,7 +12,7 @@ const JsonSyntax = ({ content }: JsonSyntaxProps) => {
           // JSON Keys
           if (/^".*":$/.test(part.trim())) {
             return (
-              <span key={i} className="text-[#0550AE] dark:text-[#79C0FF]">
+              <span key={i} className="font-medium text-[#D97757]">
                 {part}
               </span>
             );
@@ -21,7 +21,7 @@ const JsonSyntax = ({ content }: JsonSyntaxProps) => {
           // JSON Strings
           if (/^".*"$/.test(part.trim())) {
             return (
-              <span key={i} className="text-[#0A3069] dark:text-[#A5D6FF]">
+              <span key={i} className="text-[#6E4736] dark:text-[#DEC3B0]">
                 {part}
               </span>
             );
@@ -30,7 +30,7 @@ const JsonSyntax = ({ content }: JsonSyntaxProps) => {
           // Numbers
           if (/^\d+$/.test(part.trim())) {
             return (
-              <span key={i} className="text-[#953800] dark:text-[#E3B341]">
+              <span key={i} className="text-[#A85B40] dark:text-[#E28C6F]">
                 {part}
               </span>
             );
@@ -39,7 +39,7 @@ const JsonSyntax = ({ content }: JsonSyntaxProps) => {
           // Boolean
           if (/^(true|false)$/.test(part.trim())) {
             return (
-              <span key={i} className="text-[#CF222E] dark:text-[#FF7B72]">
+              <span key={i} className="font-semibold text-[#262624] dark:text-[#FAF9F6]">
                 {part}
               </span>
             );
@@ -48,14 +48,14 @@ const JsonSyntax = ({ content }: JsonSyntaxProps) => {
           // Null
           if (/^null$/.test(part.trim())) {
             return (
-              <span key={i} className="text-[#CF222E] dark:text-[#FF7B72]">
+              <span key={i} className="text-[#827D75] dark:text-[#A39D94]">
                 {part}
               </span>
             );
           }
 
           return (
-            <span key={i} className="text-slate-800 dark:text-[#C9D1D9]">
+            <span key={i} className="text-[#262624] dark:text-[#FAF9F6]">
               {part}
             </span>
           );

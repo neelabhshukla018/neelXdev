@@ -23,13 +23,10 @@ export default function ThemeToggle() {
           w-11
           rounded-2xl
           border
-          border-slate-200/80
-          bg-white/75
-          shadow-sm
-          backdrop-blur-xl
-          dark:border-white/10
-          dark:bg-white/5
-          dark:shadow-none
+          border-[#E5E0D8]
+          bg-[#FFFFFF]
+          dark:border-[#FAF9F6]/12
+          dark:bg-[#33312E]
         "
       />
     );
@@ -53,23 +50,17 @@ export default function ThemeToggle() {
         overflow-hidden
         rounded-2xl
         border
-        border-slate-200/80
-        bg-white/75
-        shadow-sm
-        backdrop-blur-xl
+        border-[#E5E0D8]
+        bg-[#FFFFFF]
         transition-all
         duration-300
-        hover:-translate-y-1
-        hover:border-amber-500/40
-        hover:bg-amber-50
-        hover:shadow-lg
-        hover:shadow-amber-500/15
-        dark:border-white/10
-        dark:bg-white/5
-        dark:shadow-none
-        dark:hover:border-blue-500/50
-        dark:hover:bg-blue-500/10
-        dark:hover:shadow-blue-500/20
+        hover:-translate-y-0.5
+        hover:border-[#D97757]/55
+        hover:bg-[#F0EAE0]
+        dark:border-[#FAF9F6]/12
+        dark:bg-[#33312E]
+        dark:hover:border-[#D97757]/60
+        dark:hover:bg-[#3D3A36]
       "
     >
       <AnimatePresence mode="wait">
@@ -97,12 +88,12 @@ export default function ThemeToggle() {
           {isDark ? (
             <Moon
               size={18}
-              className="text-yellow-300"
+              className="text-[#FAF9F6] transition-colors group-hover:text-[#D97757]"
             />
           ) : (
             <Sun
               size={18}
-              className="text-amber-500"
+              className="text-[#262624] transition-colors group-hover:text-[#D97757]"
             />
           )}
         </motion.div>

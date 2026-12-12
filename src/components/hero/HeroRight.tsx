@@ -12,11 +12,11 @@ export default function HeroRight() {
         justify-center
       "
     >
-      {/* Ambient Glow */}
+      {/* Subtle Warm Ambient Depth */}
 
-      <div className="absolute right-0 top-10 h-96 w-96 rounded-full bg-sky-400/20 blur-[160px] dark:bg-cyan-500/10" />
+      <div className="absolute right-0 top-10 h-96 w-96 rounded-full bg-[#F0EAE0]/70 blur-[160px] dark:bg-[#33312E]/45" />
 
-      <div className="absolute bottom-0 left-0 h-96 w-96 rounded-full bg-violet-400/15 blur-[160px] dark:bg-violet-500/10" />
+      <div className="absolute bottom-0 left-0 h-96 w-96 rounded-full bg-[#D97757]/[0.06] blur-[160px] dark:bg-[#D97757]/[0.06]" />
 
       {/* Desktop Only */}
 

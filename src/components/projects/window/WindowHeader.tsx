@@ -14,29 +14,29 @@ export function WindowHeader() {
         items-center
         justify-between
         border-b
-        border-slate-200/90
-        bg-slate-100/90
+        border-[#E5E0D8]
+        bg-[#F0EAE0]
         px-5
         py-3
-        dark:border-white/10
-        dark:bg-zinc-950/90
+        dark:border-[#FAF9F6]/10
+        dark:bg-[#2A2825]
       "
     >
-      {/* macOS Controls */}
+      {/* Window Controls */}
       <div className="flex items-center gap-2">
         <motion.span
           whileHover={{ scale: 1.15 }}
-          className="h-3 w-3 rounded-full bg-[#ff5f57]"
+          className="h-3 w-3 rounded-full bg-[#D97757]"
         />
 
         <motion.span
           whileHover={{ scale: 1.15 }}
-          className="h-3 w-3 rounded-full bg-[#febc2e]"
+          className="h-3 w-3 rounded-full bg-[#827D75]/60"
         />
 
         <motion.span
           whileHover={{ scale: 1.15 }}
-          className="h-3 w-3 rounded-full bg-[#28c840]"
+          className="h-3 w-3 rounded-full bg-[#262624]/30 dark:bg-[#FAF9F6]/30"
         />
       </div>
 
@@ -62,8 +62,8 @@ export function WindowHeader() {
           text-sm
           font-medium
           tracking-wide
-          text-slate-700
-          dark:text-zinc-300
+          text-[#262624]
+          dark:text-[#FAF9F6]
         "
       >
         {activeProject.title}.app

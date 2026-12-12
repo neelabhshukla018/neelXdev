@@ -12,9 +12,12 @@ export default function TypingName() {
         animate={{ opacity: 1, x: 0 }}
         transition={{ delay: 0.2, duration: 0.6 }}
         className="
+          font-serif
           text-xl
-          font-medium
-          text-muted-foreground
+          font-normal
+          italic
+          text-[#827D75]
+          dark:text-[#A39D94]
 
           sm:text-2xl
           md:text-3xl
@@ -30,7 +33,8 @@ export default function TypingName() {
         animate={{ opacity: 1, y: 0 }}
         transition={{ delay: 0.35, duration: 0.6 }}
         className="
-          font-black
+          font-serif
+          font-semibold
           leading-none
           tracking-tight
 
@@ -45,17 +49,17 @@ export default function TypingName() {
           xl:text-7xl
         "
       >
-        <span className="gradient-text">
+        <span className="text-[#262624] dark:text-[#FAF9F6]">
           ℕ𝕖𝕖𝕝𝕒𝕓𝕙
         </span>
 
         <br />
 
-        <span className="text-foreground">
+        <span className="text-[#262624] dark:text-[#FAF9F6]">
           𝕊𝕙𝕦𝕜𝕝𝕒
         </span>
 
-        <span className="ml-2 inline-block animate-blink text-blue-600 dark:text-blue-500">
+        <span className="ml-2 inline-block animate-blink text-[#D97757]">
           |
         </span>
       </motion.h1>

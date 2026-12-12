@@ -24,16 +24,13 @@ export default function Navbar() {
           z-[999]
           h-20
           border-b
-          border-slate-200/80
-          bg-white/80
-          backdrop-blur-2xl
-          shadow-sm
-          shadow-slate-900/[0.03]
+          border-[#E5E0D8]
+          bg-[#FAF9F6]/90
+          backdrop-blur-md
           transition-colors
           duration-300
-          dark:border-white/10
-          dark:bg-[#05070d]/80
-          dark:shadow-none
+          dark:border-[#FAF9F6]/12
+          dark:bg-[#262624]/90
         "
       >
         <div
@@ -73,17 +70,17 @@ export default function Navbar() {
                 justify-center
                 rounded-2xl
                 border
-                border-slate-200/80
-                bg-white/75
-                text-slate-700
-                shadow-sm
+                border-[#E5E0D8]
+                bg-[#FFFFFF]
+                text-[#262624]
                 transition-all
-                hover:bg-slate-100
-                dark:border-white/10
-                dark:bg-white/5
-                dark:text-zinc-200
-                dark:shadow-none
-                dark:hover:bg-white/10
+                hover:border-[#D97757]/50
+                hover:bg-[#F0EAE0]
+                dark:border-[#FAF9F6]/12
+                dark:bg-[#33312E]
+                dark:text-[#FAF9F6]
+                dark:hover:border-[#D97757]/60
+                dark:hover:bg-[#3D3A36]
               "
             >
               {mobileOpen ? <X size={20} /> : <Menu size={20} />}
@@ -120,15 +117,13 @@ export default function Navbar() {
             mx-4
             rounded-2xl
             border
-            border-slate-200/90
-            bg-white/95
-            backdrop-blur-3xl
-            shadow-2xl
-            shadow-slate-900/10
+            border-[#E5E0D8]
+            bg-[#FFFFFF]
+            shadow-[0_20px_50px_rgba(38,38,36,0.1)]
             overflow-hidden
-            dark:border-white/10
-            dark:bg-[#09090b]/95
-            dark:shadow-black/50
+            dark:border-[#FAF9F6]/12
+            dark:bg-[#33312E]
+            dark:shadow-[0_20px_50px_rgba(0,0,0,0.45)]
           "
         >
           <nav className="flex flex-col p-4">
@@ -143,12 +138,11 @@ export default function Navbar() {
                   py-3
                   text-base
                   font-medium
-                  text-slate-800
+                  text-[#262624]
                   transition-all
-                  hover:bg-slate-100
-                  hover:text-slate-950
-                  dark:text-white
-                  dark:hover:bg-white/10
+                  hover:bg-[#F0EAE0]
+                  dark:text-[#FAF9F6]
+                  dark:hover:bg-[#3D3A36]
                 "
               >
                 {item.label}
@@ -156,7 +150,7 @@ export default function Navbar() {
             ))}
           </nav>
 
-          <div className="border-t border-slate-200/80 p-4 dark:border-white/10">
+          <div className="border-t border-[#E5E0D8] p-4 dark:border-[#FAF9F6]/12">
             <SocialLinks />
           </div>
         </div>

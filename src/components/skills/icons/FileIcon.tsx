@@ -33,7 +33,7 @@ export default function FileIcon({
       return (
         <FileCode2
           size={size}
-          color={color ?? "#3178C6"}
+          color={color ?? "#D97757"}
         />
       );
 
@@ -59,7 +59,7 @@ export default function FileIcon({
       return (
         <FileType
           size={size}
-          color={color ?? "#2965F1"}
+          color={color ?? "#827D75"}
         />
       );
 
@@ -75,7 +75,7 @@ export default function FileIcon({
       return (
         <FileText
           size={size}
-          color={color ?? "#42A5F5"}
+          color={color ?? "#827D75"}
         />
       );
 
@@ -83,7 +83,7 @@ export default function FileIcon({
       return (
         <FileCode2
           size={size}
-          color={color ?? "#9CDCFE"}
+          color={color ?? "#A39D94"}
         />
       );
   }

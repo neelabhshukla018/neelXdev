@@ -31,15 +31,14 @@ export default function StatusBar() {
   } = useEditor();
 
   return (
-    <footer className="flex h-4 items-center justify-between bg-[#007ACC] px-2 text-[11px] text-white select-none">
-      {/* =====================================================
-          LEFT
-      ====================================================== */}
+    <footer className="flex h-4 items-center justify-between bg-[#262624] px-2 text-[11px] text-[#FAF9F6] select-none dark:bg-[#1C1B19]">
+      {/* LEFT */}
 
       <div className="flex items-center gap-4 overflow-hidden">
         <StatusItem
           icon={GitBranch}
           label="main"
+          accent
         />
 
         <StatusItem
@@ -58,12 +57,10 @@ export default function StatusBar() {
         />
       </div>
 
-      {/* =====================================================
-          CENTER
-      ====================================================== */}
+      {/* CENTER */}
 
-      <div className="hidden items-center gap-2 md:flex">
-        <Code2 size={13} />
+      <div className="hidden items-center gap-2 text-[#FAF9F6]/85 md:flex">
+        <Code2 size={13} className="text-[#D97757]" />
 
         <span className="truncate">
           {selectedSkill
@@ -72,11 +69,9 @@ export default function StatusBar() {
         </span>
       </div>
 
-      {/* =====================================================
-          RIGHT
-      ====================================================== */}
+      {/* RIGHT */}
 
-      <div className="flex items-center gap-4 overflow-hidden">
+      <div className="flex items-center gap-4 overflow-hidden text-[#FAF9F6]/85">
         <StatusItem
           icon={Cpu}
           label={language}
@@ -108,14 +103,20 @@ export default function StatusBar() {
 interface StatusItemProps {
   icon: React.ElementType;
   label: string;
+  accent?: boolean;
 }
 
 function StatusItem({
   icon: Icon,
   label,
+  accent,
 }: StatusItemProps) {
   return (
-    <div className="flex items-center gap-1 rounded px-1.5 py-0.5 transition hover:bg-white/10">
+    <div
+      className={`flex items-center gap-1 rounded px-1.5 py-0.5 transition hover:bg-[#33312E] ${
+        accent ? "text-[#D97757]" : ""
+      }`}
+    >
       <Icon size={13} />
 
       <span>{label}</span>

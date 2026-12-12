@@ -31,13 +31,12 @@ export function Navigation() {
         justify-between
         rounded-2xl
         border
-        border-slate-200/90
-        bg-slate-50/90
+        border-[#E5E0D8]
+        bg-[#FAF9F6]
         px-5
         py-4
-        backdrop-blur-md
-        dark:border-white/10
-        dark:bg-white/[0.03]
+        dark:border-[#FAF9F6]/12
+        dark:bg-[#262624]
       "
     >
       {/* Previous */}
@@ -55,11 +54,11 @@ export function Navigation() {
           gap-2
           text-sm
           font-medium
-          text-slate-700
+          text-[#68635C]
           transition-colors
-          hover:text-slate-950
-          dark:text-zinc-300
-          dark:hover:text-white
+          hover:text-[#D97757]
+          dark:text-[#A39D94]
+          dark:hover:text-[#D97757]
         "
       >
         <ChevronLeft size={18} />
@@ -72,17 +71,17 @@ export function Navigation() {
         className="
           rounded-full
           border
-          border-slate-200
-          bg-white
+          border-[#E5E0D8]
+          bg-[#FFFFFF]
           px-4
           py-1.5
           text-xs
           font-medium
           tracking-wider
-          text-slate-600
-          dark:border-white/10
-          dark:bg-white/5
-          dark:text-zinc-400
+          text-[#262624]
+          dark:border-[#FAF9F6]/12
+          dark:bg-[#33312E]
+          dark:text-[#FAF9F6]
         "
       >
         {String(activeIndex + 1).padStart(2, "0")}
@@ -105,11 +104,11 @@ export function Navigation() {
           gap-2
           text-sm
           font-medium
-          text-slate-700
+          text-[#68635C]
           transition-colors
-          hover:text-slate-950
-          dark:text-zinc-300
-          dark:hover:text-white
+          hover:text-[#D97757]
+          dark:text-[#A39D94]
+          dark:hover:text-[#D97757]
         "
       >
         Next

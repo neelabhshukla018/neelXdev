@@ -37,11 +37,11 @@ export default function DeveloperScene() {
         justify-center
       "
     >
-      {/* Ambient Glow */}
+      {/* Subtle Warm Ambient Depth */}
 
       <div className="absolute inset-0 -z-10">
-        <div className="absolute left-20 top-12 h-96 w-96 rounded-full bg-cyan-500/15 blur-[170px]" />
-        <div className="absolute right-20 bottom-12 h-96 w-96 rounded-full bg-violet-500/15 blur-[170px]" />
+        <div className="absolute left-20 top-12 h-96 w-96 rounded-full bg-[#F0EAE0]/75 blur-[170px] dark:bg-[#33312E]/50" />
+        <div className="absolute right-20 bottom-12 h-96 w-96 rounded-full bg-[#D97757]/[0.06] blur-[170px] dark:bg-[#D97757]/[0.06]" />
       </div>
 
       {/* ================= Monitor ================= */}

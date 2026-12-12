@@ -78,7 +78,7 @@ ${
               {active && (
                 <motion.div
                   layoutId="active-tab"
-                  className="absolute left-0 top-0 h-[2px] w-full bg-[#007ACC]"
+                  className="absolute left-0 top-0 h-[2px] w-full bg-[#D97757]"
                 />
               )}
 
@@ -88,7 +88,7 @@ ${
 
             <Icon
   className="h-4 w-4"
-  color={active ? "#4FC1FF" : "#7BA7F7"}
+  color={active ? "#D97757" : "#827D75"}
 />
 
               {/* ===================================

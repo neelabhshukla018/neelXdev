@@ -17,11 +17,11 @@ export default function MobileDeveloperScene() {
         px-3
       "
     >
-      {/* Ambient Glow */}
+      {/* Subtle Warm Ambient Depth */}
 
       <div className="absolute inset-0 -z-10">
-        <div className="absolute left-0 top-0 h-72 w-72 rounded-full bg-cyan-500/15 blur-[120px]" />
-        <div className="absolute right-0 top-20 h-72 w-72 rounded-full bg-violet-500/15 blur-[120px]" />
+        <div className="absolute left-0 top-0 h-72 w-72 rounded-full bg-[#F0EAE0]/70 blur-[120px] dark:bg-[#33312E]/45" />
+        <div className="absolute right-0 top-20 h-72 w-72 rounded-full bg-[#D97757]/[0.06] blur-[120px] dark:bg-[#D97757]/[0.06]" />
       </div>
 
       {/* ================= Mac ================= */}

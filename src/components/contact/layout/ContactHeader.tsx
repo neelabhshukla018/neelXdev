@@ -50,11 +50,11 @@ export function ContactHeader({
             delay: 0.1,
             duration: 0.4,
           }}
-          className="inline-flex items-center gap-2 rounded-full border border-primary/20 bg-primary/10 px-4 py-2"
+          className="inline-flex items-center gap-2 rounded-full border border-[#E5E0D8] bg-[#F0EAE0] px-4 py-2 dark:border-[#FAF9F6]/12 dark:bg-[#33312E]"
         >
-          <Mail className="h-4 w-4 text-primary" />
+          <Mail className="h-4 w-4 text-[#D97757]" />
 
-          <span className="text-sm font-medium text-primary">
+          <span className="text-sm font-medium text-[#D97757]">
             {CONTACT_CONTENT.badge}
           </span>
         </motion.div>
@@ -79,9 +79,12 @@ export function ContactHeader({
           }}
           className="
             mt-6
+            font-serif
             text-3xl
-            font-bold
+            font-semibold
             tracking-tight
+            text-[#262624]
+            dark:text-[#FAF9F6]
 
             sm:text-4xl
 
@@ -117,7 +120,8 @@ export function ContactHeader({
             max-w-2xl
             text-sm
             leading-7
-            text-muted-foreground
+            text-[#68635C]
+            dark:text-[#A39D94]
 
             sm:text-base
 

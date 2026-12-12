@@ -4,23 +4,23 @@ import { FolderGit2 } from "lucide-react";
 
 const SidebarHeader = () => {
   return (
-    <div className="border-b border-slate-200 px-6 py-5 dark:border-[#30363d]">
+    <div className="border-b border-[#E5E0D8] px-6 py-5 dark:border-[#FAF9F6]/10">
       <div className="flex items-center gap-3">
         {/* Folder Icon */}
-        <div className="flex h-10 w-10 items-center justify-center rounded-lg border border-slate-200 bg-white shadow-sm dark:border-[#30363d] dark:bg-[#161b22] dark:shadow-none">
+        <div className="flex h-10 w-10 items-center justify-center rounded-xl border border-[#E5E0D8] bg-[#FFFFFF] shadow-xs dark:border-[#FAF9F6]/12 dark:bg-[#33312E] dark:shadow-none">
           <FolderGit2
             size={20}
-            className="text-emerald-600 dark:text-[#3FB950]"
+            className="text-[#D97757]"
           />
         </div>
 
         {/* Text */}
         <div>
-          <h2 className="font-mono text-lg font-semibold text-slate-900 dark:text-white">
+          <h2 className="font-mono text-lg font-semibold text-[#262624] dark:text-[#FAF9F6]">
             ~/about
           </h2>
 
-          <p className="font-mono text-xs text-slate-500 dark:text-gray-500">
+          <p className="font-mono text-xs text-[#827D75] dark:text-[#A39D94]">
             Interactive Developer Profile
           </p>
         </div>

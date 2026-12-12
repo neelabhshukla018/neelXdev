@@ -98,7 +98,7 @@ export default function TerminalPrompt({
       <div className="flex items-center gap-3 font-mono text-[13px]">
         {/* Prompt */}
 
-        <span className="select-none whitespace-nowrap text-[#4EC9B0]">
+        <span className="select-none whitespace-nowrap text-[#D97757]">
           {prompt}
         </span>
 

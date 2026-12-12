@@ -17,55 +17,46 @@ const desktopApps = [
   {
     name: "Instagram",
     icon: FaInstagram,
-    color: "text-pink-500",
     href: "https://www.instagram.com/arjun_dream_1845/",
   },
   {
     name: "Chrome",
     icon: FaChrome,
-    color: "text-red-400",
     href: "https://www.google.com",
   },
   {
     name: "Blogs",
     icon: FaGlobe,
-    color: "text-cyan-400",
     href: "https://despire-blogsmt.netlify.app/",
   },
   {
     name: "Canva",
     icon: RiBrushAiFill,
-    color: "text-[#00C4CC]",
     href: "https://www.canva.com/",
   },
   {
     name: "Spotify",
     icon: FaSpotify,
-    color: "text-green-500",
     href: "https://open.spotify.com/",
   },
   {
     name: "Movies",
     icon: FaFilm,
-    color: "text-red-500",
     href: "https://new2.hdhub4u.cl/?utm=mn1",
   },
   {
     name: "LeetCode",
     icon: SiLeetcode,
-    color: "text-[#FFA116]",
     href: "https://leetcode.com/u/neelabhshukla018/",
   },
   {
     name: "Twitter",
     icon: FaXTwitter,
-    color: "text-slate-900 dark:text-white",
     href: "https://x.com/Neelabh01845",
   },
   {
     name: "Facebook",
     icon: FaFacebook,
-    color: "text-blue-500",
     href: "https://www.facebook.com/profile.php?id=61575832483919",
   },
 ];
@@ -74,49 +65,41 @@ const mobileApps = [
   {
     name: "Instagram",
     icon: FaInstagram,
-    color: "text-pink-500",
     href: "https://www.instagram.com/arjun_dream_1845/",
   },
   {
     name: "Chrome",
     icon: FaChrome,
-    color: "text-red-400",
     href: "https://www.google.com",
   },
   {
     name: "Blogs",
     icon: FaGlobe,
-    color: "text-cyan-400",
     href: "https://despire-blogsmt.netlify.app/",
   },
   {
     name: "Spotify",
     icon: FaSpotify,
-    color: "text-green-500",
     href: "https://open.spotify.com/",
   },
   {
     name: "Movies",
     icon: FaFilm,
-    color: "text-red-500",
     href: "https://new2.hdhub4u.cl/?utm=mn1",
   },
   {
     name: "LeetCode",
     icon: SiLeetcode,
-    color: "text-[#FFA116]",
     href: "https://leetcode.com/u/neelabhshukla018/",
   },
   {
     name: "Twitter",
     icon: FaXTwitter,
-    color: "text-slate-900 dark:text-white",
     href: "https://x.com/Neelabh01845",
   },
   {
     name: "Facebook",
     icon: FaFacebook,
-    color: "text-blue-500",
     href: "https://www.facebook.com/profile.php?id=61575832483919",
   },
 ];
@@ -136,17 +119,17 @@ export default function Dock() {
 
           rounded-[28px]
           border
-          border-slate-200/90
-          bg-white/80
+          border-[#E5E0D8]
+          bg-[#FFFFFF]/92
 
           px-5
           py-3
 
-          backdrop-blur-3xl
-          shadow-[0_20px_50px_rgba(15,23,42,0.14)]
-          dark:border-white/10
-          dark:bg-zinc-900/65
-          dark:shadow-[0_20px_60px_rgba(0,0,0,.45)]
+          backdrop-blur-md
+          shadow-[0_18px_44px_rgba(38,38,36,0.1)]
+          dark:border-[#FAF9F6]/12
+          dark:bg-[#33312E]/92
+          dark:shadow-[0_20px_50px_rgba(0,0,0,0.45)]
         "
       >
         {desktopApps.map((app) => {
@@ -168,9 +151,10 @@ export default function Dock() {
                   whitespace-nowrap
                   rounded-lg
 
-                  bg-slate-900
-                  text-white
-                  dark:bg-black/90
+                  bg-[#262624]
+                  text-[#FAF9F6]
+                  dark:bg-[#FAF9F6]
+                  dark:text-[#262624]
 
                   px-3
                   py-1
@@ -207,31 +191,30 @@ export default function Dock() {
                   rounded-2xl
 
                   border
-                  border-slate-200/80
-                  bg-gradient-to-br
-                  from-white
-                  to-slate-100/90
+                  border-[#E5E0D8]
+                  bg-[#FAF9F6]
                   shadow-sm
-
-                  backdrop-blur-xl
 
                   transition-all
                   duration-300
 
                   group-hover:-translate-y-3
-                  group-hover:scale-125
+                  group-hover:scale-120
+                  group-hover:border-[#D97757]/55
+                  group-hover:bg-[#F0EAE0]
 
                   active:scale-95
 
-                  dark:border-white/10
-                  dark:from-white/10
-                  dark:to-white/5
+                  dark:border-[#FAF9F6]/12
+                  dark:bg-[#262624]
                   dark:shadow-none
+                  dark:group-hover:border-[#D97757]/60
+                  dark:group-hover:bg-[#3D3A36]
                 "
               >
                 <Icon
-                  size={28}
-                  className={app.color}
+                  size={26}
+                  className="text-[#262624] transition-colors duration-300 group-hover:text-[#D97757] dark:text-[#FAF9F6] dark:group-hover:text-[#D97757]"
                 />
               </a>
 
@@ -244,18 +227,21 @@ export default function Dock() {
                   w-1.5
 
                   rounded-full
-                  bg-slate-700/75
-                  dark:bg-white/80
+                  bg-[#827D75]/70
+                  dark:bg-[#A39D94]/70
 
                   transition-all
 
                   group-hover:w-3
+                  group-hover:bg-[#D97757]
                 "
               />
             </div>
           );
         })}
-      </div>      {/* ================= Mobile Launchpad ================= */}
+      </div>
+
+      {/* ================= Mobile Launchpad ================= */}
 
       <div
         className="
@@ -265,19 +251,19 @@ export default function Dock() {
 
           lg:hidden
 
-          rounded-[30px]
+          rounded-[28px]
           border
-          border-slate-200/90
-          bg-white/75
+          border-[#E5E0D8]
+          bg-[#FFFFFF]/90
 
-          backdrop-blur-3xl
+          backdrop-blur-md
 
           p-4
 
-          shadow-[0_20px_50px_rgba(15,23,42,0.12)]
-          dark:border-white/10
-          dark:bg-black/25
-          dark:shadow-[0_20px_60px_rgba(0,0,0,.45)]
+          shadow-[0_18px_40px_rgba(38,38,36,0.08)]
+          dark:border-[#FAF9F6]/12
+          dark:bg-[#33312E]/90
+          dark:shadow-[0_20px_50px_rgba(0,0,0,0.45)]
         "
       >
         {mobileApps.map((app) => {
@@ -304,8 +290,8 @@ export default function Dock() {
                 transition-all
                 duration-300
 
-                hover:bg-slate-900/5
-                dark:hover:bg-white/10
+                hover:bg-[#F0EAE0]
+                dark:hover:bg-[#3D3A36]
                 active:scale-95
               "
             >
@@ -323,27 +309,24 @@ export default function Dock() {
                   rounded-xl
 
                   border
-                  border-slate-200/80
-                  bg-gradient-to-br
-                  from-white
-                  to-slate-100
+                  border-[#E5E0D8]
+                  bg-[#FAF9F6]
                   shadow-sm
 
                   transition-all
                   duration-300
 
-                  group-hover:scale-110
-                  group-hover:shadow-lg
+                  group-hover:scale-105
+                  group-hover:border-[#D97757]/55
 
-                  dark:border-white/10
-                  dark:from-white/10
-                  dark:to-white/5
+                  dark:border-[#FAF9F6]/12
+                  dark:bg-[#262624]
                   dark:shadow-none
                 "
               >
                 <Icon
                   size={22}
-                  className={app.color}
+                  className="text-[#262624] transition-colors group-hover:text-[#D97757] dark:text-[#FAF9F6] dark:group-hover:text-[#D97757]"
                 />
               </div>
 
@@ -354,8 +337,8 @@ export default function Dock() {
                   text-center
                   text-[10px]
                   font-medium
-                  text-slate-700
-                  dark:text-zinc-300
+                  text-[#68635C]
+                  dark:text-[#A39D94]
                 "
               >
                 {app.name}

@@ -9,7 +9,7 @@ import MonitorStand from "./MonitorStand";
 export default function MacWindow() {
   return (
     <div className="relative flex w-full flex-col items-center">
-      {/* Ambient Glow */}
+      {/* Subtle Ambient Shadow */}
 
       <div
         className="
@@ -18,7 +18,7 @@ export default function MacWindow() {
           h-[650px]
           w-[950px]
           rounded-full
-          bg-violet-500/15
+          bg-[#D97757]/[0.05]
           blur-[180px]
         "
       />
@@ -41,11 +41,12 @@ export default function MacWindow() {
             inset-0
             rounded-[30px]
             bg-gradient-to-b
-            from-[#555]
-            via-[#313131]
-            to-[#1b1b1b]
+            from-[#403E3B]
+            via-[#2A2826]
+            to-[#1E1D1B]
             p-[10px]
-            shadow-[0_60px_140px_rgba(0,0,0,.55)]
+            shadow-[0_40px_110px_rgba(38,38,36,0.28)]
+            dark:shadow-[0_50px_120px_rgba(0,0,0,0.55)]
           "
         >
           {/* Camera */}
@@ -59,8 +60,8 @@ export default function MacWindow() {
               -translate-x-1/2
             "
           >
-            <div className="relative h-[10px] w-[10px] rounded-full bg-black">
-              <div className="absolute left-1/2 top-1/2 h-[3px] w-[3px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-zinc-700" />
+            <div className="relative h-[10px] w-[10px] rounded-full bg-[#161514]">
+              <div className="absolute left-1/2 top-1/2 h-[3px] w-[3px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#524E48]" />
             </div>
           </div>
 
@@ -73,10 +74,10 @@ export default function MacWindow() {
               overflow-hidden
               rounded-[22px]
               border
-              border-black/15
-              bg-slate-100
-              dark:border-black/40
-              dark:bg-black
+              border-[#262624]/15
+              bg-[#FAF9F6]
+              dark:border-[#FAF9F6]/10
+              dark:bg-[#1E1D1B]
             "
           >
             <Wallpaper />
@@ -116,9 +117,9 @@ export default function MacWindow() {
               justify-center
               rounded-b-[30px]
               bg-gradient-to-b
-              from-[#dddddd]
-              via-[#bbbbbb]
-              to-[#939393]
+              from-[#EFECE6]
+              via-[#E2DCD2]
+              to-[#CFC8BC]
             "
           >
             <Image
@@ -126,7 +127,7 @@ export default function MacWindow() {
               alt="Apple"
               width={20}
               height={20}
-              className="opacity-60"
+              className="opacity-55"
             />
           </div>
         </div>

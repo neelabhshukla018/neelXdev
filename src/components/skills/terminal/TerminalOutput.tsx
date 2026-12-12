@@ -101,7 +101,7 @@ function OutputLine({
     color = "#EF4444";
   } else if (isInfo) {
     Icon = Info;
-    color = "#3B82F6";
+    color = "#D97757";
   }
 
   return (

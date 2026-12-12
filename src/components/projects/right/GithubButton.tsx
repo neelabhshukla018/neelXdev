@@ -11,7 +11,7 @@ export function GithubButton() {
 
   return (
     <motion.div
-      whileHover={{ y: -3 }}
+      whileHover={{ y: -2 }}
       whileTap={{ scale: 0.98 }}
       className="w-full"
     >
@@ -29,22 +29,18 @@ export function GithubButton() {
           gap-3
           rounded-xl
           border
-          border-slate-200
-          bg-white
-          text-slate-800
-          shadow-sm
+          border-[#E5E0D8]
+          bg-[#FAF9F6]
+          text-[#262624]
           transition-all
           duration-300
-          hover:border-slate-300
-          hover:bg-slate-50
-          hover:text-slate-950
-          dark:border-zinc-700
-          dark:bg-zinc-900
-          dark:text-zinc-200
-          dark:shadow-none
-          dark:hover:border-white/20
-          dark:hover:bg-zinc-800
-          dark:hover:text-white
+          hover:border-[#D97757]/60
+          hover:bg-[#F0EAE0]
+          dark:border-[#FAF9F6]/15
+          dark:bg-[#262624]
+          dark:text-[#FAF9F6]
+          dark:hover:border-[#D97757]/60
+          dark:hover:bg-[#3D3A36]
         "
       >
         <FaGithub
@@ -53,6 +49,7 @@ export function GithubButton() {
             transition-transform
             duration-300
             group-hover:rotate-12
+            group-hover:text-[#D97757]
           "
         />
 

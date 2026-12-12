@@ -12,22 +12,22 @@ const TerminalPrompt = ({
   return (
     <div className="mb-6 flex flex-wrap items-center gap-2 font-mono text-[15px] leading-7">
       {/* Username */}
-      <span className="font-semibold text-emerald-700 dark:font-normal dark:text-[#3FB950]">
+      <span className="font-semibold text-[#262624] dark:text-[#FAF9F6]">
         neelabh@portfolio
       </span>
 
       {/* Current Directory */}
-      <span className="text-blue-600 dark:text-[#58A6FF]">
+      <span className="font-medium text-[#D97757]">
         ~/about
       </span>
 
       {/* Prompt */}
-      <span className="text-slate-900 dark:text-white">
+      <span className="text-[#827D75] dark:text-[#A39D94]">
         %
       </span>
 
       {/* Command */}
-      <span className="text-slate-800 dark:text-[#C9D1D9]">
+      <span className="text-[#262624] dark:text-[#FAF9F6]">
         {command}
       </span>
 

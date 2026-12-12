@@ -342,11 +342,11 @@ export default function SkillGraph() {
             >
               <stop
                 offset="0%"
-                stopColor="#3794FF"
+                stopColor="#D97757"
               >
                 <animate
                   attributeName="stop-color"
-                  values="#3794FF;#4FC3F7;#3794FF"
+                  values="#D97757;#FAF9F6;#D97757"
                   dur="5s"
                   repeatCount="indefinite"
                 />
@@ -354,11 +354,11 @@ export default function SkillGraph() {
 
               <stop
                 offset="100%"
-                stopColor="#8B5CF6"
+                stopColor="#827D75"
               >
                 <animate
                   attributeName="stop-color"
-                  values="#8B5CF6;#3794FF;#8B5CF6"
+                  values="#827D75;#D97757;#827D75"
                   dur="5s"
                   repeatCount="indefinite"
                 />
@@ -372,13 +372,13 @@ export default function SkillGraph() {
             <radialGradient id="nodeGradient">
               <stop
                 offset="0%"
-                stopColor="#FFFFFF"
+                stopColor="#FAF9F6"
                 stopOpacity={0.95}
               />
 
               <stop
                 offset="100%"
-                stopColor="#3794FF"
+                stopColor="#D97757"
                 stopOpacity={0}
               />
             </radialGradient>
@@ -649,31 +649,31 @@ export default function SkillGraph() {
           {[
             {
               name: "Frontend",
-              color: "#61DAFB",
+              color: "#D97757",
             },
             {
               name: "Backend",
-              color: "#68A063",
+              color: "#FAF9F6",
             },
             {
               name: "Database",
-              color: "#336791",
+              color: "#A39D94",
             },
             {
               name: "Deployment",
-              color: "#000000",
+              color: "#68635C",
             },
             {
               name: "API",
-              color: "#FF9800",
+              color: "#D97757",
             },
             {
               name: "UI / UX",
-              color: "#E91E63",
+              color: "#827D75",
             },
             {
               name: "AI",
-              color: "#8B5CF6",
+              color: "#D97757",
             },
           ].map((item) => (
             <div

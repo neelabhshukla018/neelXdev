@@ -15,7 +15,6 @@ import {
   Cpu,
   Cloud,
   FileJson,
-  Code2,
 } from "lucide-react";
 
 /* ==========================================================
@@ -100,13 +99,13 @@ export const TAB_ICONS: Record<TabCategory, LucideIcon> = {
  */
 
 export const TAB_COLORS: Record<TabCategory, string> = {
-  frontend: "#61DAFB",
-  backend: "#68A063",
-  database: "#13AA52",
-  deployment: "#8B5CF6",
-  ui: "#EC4899",
-  api: "#F59E0B",
-  ai: "#8B5CF6",
+  frontend: "#D97757",
+  backend: "#262624",
+  database: "#827D75",
+  deployment: "#68635C",
+  ui: "#D97757",
+  api: "#827D75",
+  ai: "#D97757",
 };
 
 /* ==========================================================

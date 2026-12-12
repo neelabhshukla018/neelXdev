@@ -44,17 +44,16 @@ export function ContactInfo() {
               gap-4
               rounded-xl
               border
-              border-slate-200/90
-              bg-slate-50/80
+              border-[#E5E0D8]
+              bg-[#FAF9F6]
               p-4
-              backdrop-blur-md
               transition-colors
-              hover:border-blue-500/40
-              hover:bg-white
-              dark:border-white/10
-              dark:bg-white/[0.04]
-              dark:hover:border-blue-500/40
-              dark:hover:bg-white/[0.07]
+              hover:border-[#D97757]/55
+              hover:bg-[#F0EAE0]
+              dark:border-[#FAF9F6]/12
+              dark:bg-[#262624]
+              dark:hover:border-[#D97757]/55
+              dark:hover:bg-[#3D3A36]
             "
           >
             {/* Icon */}
@@ -67,8 +66,9 @@ export function ContactInfo() {
                 items-center
                 justify-center
                 rounded-lg
-                bg-primary/10
-                text-primary
+                bg-[#F0EAE0]
+                text-[#D97757]
+                dark:bg-[#33312E]
               "
             >
               <Icon className="h-5 w-5" />
@@ -77,11 +77,11 @@ export function ContactInfo() {
             {/* Text */}
 
             <div className="min-w-0 flex-1">
-              <p className="text-xs uppercase tracking-wider text-muted-foreground">
+              <p className="text-xs uppercase tracking-wider text-[#827D75] dark:text-[#A39D94]">
                 {item.label}
               </p>
 
-              <p className="truncate font-medium">
+              <p className="truncate font-medium text-[#262624] dark:text-[#FAF9F6]">
                 {item.value}
               </p>
             </div>
@@ -97,39 +97,27 @@ export function ContactInfo() {
                 }}
                 className={cn(
                   "rounded-md p-2 transition-colors",
-                  "hover:bg-primary/10"
+                  "hover:bg-[#D97757]/10"
                 )}
               >
                 <AnimatePresence mode="wait">
                   {copied === item.id ? (
                     <motion.div
                       key="check"
-                      initial={{
-                        scale: 0,
-                      }}
-                      animate={{
-                        scale: 1,
-                      }}
-                      exit={{
-                        scale: 0,
-                      }}
+                      initial={{ scale: 0 }}
+                      animate={{ scale: 1 }}
+                      exit={{ scale: 0 }}
                     >
-                      <Check className="h-4 w-4 text-green-500" />
+                      <Check className="h-4 w-4 text-[#D97757]" />
                     </motion.div>
                   ) : (
                     <motion.div
                       key="copy"
-                      initial={{
-                        scale: 0,
-                      }}
-                      animate={{
-                        scale: 1,
-                      }}
-                      exit={{
-                        scale: 0,
-                      }}
+                      initial={{ scale: 0 }}
+                      animate={{ scale: 1 }}
+                      exit={{ scale: 0 }}
                     >
-                      <Copy className="h-4 w-4 text-muted-foreground" />
+                      <Copy className="h-4 w-4 text-[#827D75] dark:text-[#A39D94]" />
                     </motion.div>
                   )}
                 </AnimatePresence>
@@ -139,7 +127,7 @@ export function ContactInfo() {
             {/* External Link */}
 
             {item.href && (
-              <ExternalLink className="h-4 w-4 text-muted-foreground transition group-hover:text-primary" />
+              <ExternalLink className="h-4 w-4 text-[#827D75] transition group-hover:text-[#D97757] dark:text-[#A39D94]" />
             )}
           </motion.div>
         );

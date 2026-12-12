@@ -8,7 +8,6 @@ import { AvailabilityBadge } from "./AvailabilityBadge";
 import { ContactInfo } from "./ContactInfo";
 import { ResumeButton } from "./ResumeButton";
 
-
 interface DeveloperCardProps {
   className?: string;
 }
@@ -34,11 +33,10 @@ export function DeveloperCard({
       }}
       className={[
         "rounded-3xl",
-        "border border-slate-200/90 dark:border-white/10",
-        "bg-white/85 dark:bg-zinc-900/70",
-        "backdrop-blur-xl",
+        "border border-[#E5E0D8] dark:border-[#FAF9F6]/12",
+        "bg-[#FFFFFF] dark:bg-[#33312E]",
         "p-5 sm:p-6 lg:p-7",
-        "shadow-[0_20px_60px_rgba(15,23,42,0.08)] dark:shadow-[0_25px_70px_rgba(0,0,0,0.45)]",
+        "shadow-[0_18px_48px_rgba(38,38,36,0.06)] dark:shadow-[0_24px_60px_rgba(0,0,0,0.4)]",
         "space-y-8",
         className,
       ]
@@ -49,13 +47,13 @@ export function DeveloperCard({
 
       <div className="flex flex-col items-center text-center">
         <div className="relative">
-          {/* Glow */}
+          {/* Subtle Warm Backdrop */}
 
-          <div className="absolute inset-0 rounded-full bg-primary/20 blur-3xl" />
+          <div className="absolute inset-0 rounded-full bg-[#D97757]/12 blur-3xl" />
 
           {/* Avatar */}
 
-          <div className="relative h-32 w-32 overflow-hidden rounded-full border-4 border-primary/20 sm:h-36 sm:w-36">
+          <div className="relative h-32 w-32 overflow-hidden rounded-full border-4 border-[#F0EAE0] dark:border-[#FAF9F6]/15 sm:h-36 sm:w-36">
             <Image
               src="/images/profile/profile.jpeg"
               alt="Neelabh Shukla"
@@ -66,15 +64,15 @@ export function DeveloperCard({
           </div>
         </div>
 
-        <h2 className="mt-6 text-2xl font-bold">
+        <h2 className="mt-6 font-serif text-2xl font-semibold text-[#262624] dark:text-[#FAF9F6]">
           Neelabh Shukla
         </h2>
 
-        <p className="mt-2 text-sm text-muted-foreground">
+        <p className="mt-2 text-sm text-[#68635C] dark:text-[#A39D94]">
           Full Stack Developer
         </p>
 
-        <p className="mt-1 text-sm text-muted-foreground">
+        <p className="mt-1 text-sm text-[#827D75] dark:text-[#A39D94]">
           React • Next.js • Node.js • TypeScript
         </p>
       </div>
@@ -90,8 +88,6 @@ export function DeveloperCard({
       {/* Contact Info */}
 
       <ContactInfo />
-
-    
 
       {/* Resume */}
 

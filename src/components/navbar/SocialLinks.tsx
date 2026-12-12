@@ -52,34 +52,28 @@ export default function SocialLinks() {
               justify-center
               rounded-2xl
               border
-              border-slate-200/80
-              bg-white/75
-              shadow-sm
-              backdrop-blur-xl
+              border-[#E5E0D8]
+              bg-[#FFFFFF]
               transition-all
               duration-300
-              hover:-translate-y-1
-              hover:border-blue-500/40
-              hover:bg-blue-50
-              hover:shadow-lg
-              hover:shadow-blue-500/15
-              dark:border-white/10
-              dark:bg-white/5
-              dark:shadow-none
-              dark:hover:border-blue-500/50
-              dark:hover:bg-blue-500/10
-              dark:hover:shadow-blue-500/20
+              hover:-translate-y-0.5
+              hover:border-[#D97757]/55
+              hover:bg-[#F0EAE0]
+              dark:border-[#FAF9F6]/12
+              dark:bg-[#33312E]
+              dark:hover:border-[#D97757]/60
+              dark:hover:bg-[#3D3A36]
             "
           >
             <Icon
               size={18}
               className="
-                text-slate-600
+                text-[#827D75]
                 transition-colors
                 duration-300
-                group-hover:text-blue-600
-                dark:text-zinc-400
-                dark:group-hover:text-white
+                group-hover:text-[#D97757]
+                dark:text-[#A39D94]
+                dark:group-hover:text-[#D97757]
               "
             />
           </Link>

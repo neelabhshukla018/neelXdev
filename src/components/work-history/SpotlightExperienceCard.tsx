@@ -25,32 +25,32 @@ interface SpotlightExperienceCardProps {
 
 const accentStyles = {
   blue: {
-    spotlight: "rgba(59, 130, 246, 0.14)",
-    borderGlow: "rgba(59, 130, 246, 0.35)",
+    spotlight: "rgba(217, 119, 87, 0.08)",
+    borderGlow: "rgba(217, 119, 87, 0.35)",
     iconWrap:
-      "border-blue-500/25 bg-blue-500/10 text-blue-600 dark:border-blue-400/25 dark:bg-blue-500/15 dark:text-blue-400",
+      "border-[#E5E0D8] bg-[#F0EAE0] text-[#D97757] dark:border-[#FAF9F6]/12 dark:bg-[#3D3A36] dark:text-[#D97757]",
     linkText:
-      "text-blue-600 hover:text-indigo-600 dark:text-blue-400 dark:hover:text-cyan-300",
+      "text-[#262624] hover:text-[#D97757] dark:text-[#FAF9F6] dark:hover:text-[#D97757]",
     pillAccent:
-      "border-blue-600/20 bg-blue-500/10 text-blue-700 dark:border-blue-400/25 dark:bg-blue-500/10 dark:text-blue-300",
-    bulletIcon: "text-blue-600 dark:text-blue-400",
-    dotRing: "border-blue-500/40 bg-blue-500/15",
-    dotCore: "bg-blue-600 dark:bg-blue-400",
-    topLine: "from-blue-500/70 via-cyan-400/50 to-transparent",
+      "border-[#D97757]/30 bg-[#D97757]/10 text-[#262624] dark:border-[#D97757]/35 dark:bg-[#D97757]/15 dark:text-[#FAF9F6]",
+    bulletIcon: "text-[#D97757]",
+    dotRing: "border-[#D97757]/40 bg-[#F0EAE0] dark:bg-[#33312E]",
+    dotCore: "bg-[#D97757]",
+    topLine: "from-[#D97757]/70 via-[#E5E0D8] to-transparent dark:via-[#FAF9F6]/15",
   },
   violet: {
-    spotlight: "rgba(139, 92, 246, 0.14)",
-    borderGlow: "rgba(139, 92, 246, 0.35)",
+    spotlight: "rgba(217, 119, 87, 0.08)",
+    borderGlow: "rgba(217, 119, 87, 0.35)",
     iconWrap:
-      "border-violet-500/25 bg-violet-500/10 text-violet-600 dark:border-violet-400/25 dark:bg-violet-500/15 dark:text-violet-400",
+      "border-[#E5E0D8] bg-[#F0EAE0] text-[#262624] dark:border-[#FAF9F6]/12 dark:bg-[#3D3A36] dark:text-[#FAF9F6]",
     linkText:
-      "text-violet-600 hover:text-indigo-600 dark:text-violet-400 dark:hover:text-indigo-300",
+      "text-[#262624] hover:text-[#D97757] dark:text-[#FAF9F6] dark:hover:text-[#D97757]",
     pillAccent:
-      "border-violet-600/20 bg-violet-500/10 text-violet-700 dark:border-violet-400/25 dark:bg-violet-500/10 dark:text-violet-300",
-    bulletIcon: "text-violet-600 dark:text-violet-400",
-    dotRing: "border-violet-500/40 bg-violet-500/15",
-    dotCore: "bg-violet-600 dark:bg-violet-400",
-    topLine: "from-violet-500/70 via-indigo-400/50 to-transparent",
+      "border-[#D97757]/30 bg-[#D97757]/10 text-[#262624] dark:border-[#D97757]/35 dark:bg-[#D97757]/15 dark:text-[#FAF9F6]",
+    bulletIcon: "text-[#D97757]",
+    dotRing: "border-[#D97757]/40 bg-[#F0EAE0] dark:bg-[#33312E]",
+    dotCore: "bg-[#D97757]",
+    topLine: "from-[#D97757]/70 via-[#E5E0D8] to-transparent dark:via-[#FAF9F6]/15",
   },
 } as const;
 
@@ -108,7 +108,7 @@ export function SpotlightExperienceCard({
         transition={{ duration: 0.4, delay: index * 0.1 }}
         aria-hidden="true"
         className={cn(
-          "absolute left-0 top-7 flex h-7 w-7 -translate-x-1/2 items-center justify-center rounded-full border backdrop-blur-md",
+          "absolute left-0 top-7 flex h-7 w-7 -translate-x-1/2 items-center justify-center rounded-full border",
           styles.dotRing
         )}
       >
@@ -121,7 +121,7 @@ export function SpotlightExperienceCard({
         />
         <span
           className={cn(
-            "relative h-2.5 w-2.5 rounded-full shadow-sm",
+            "relative h-2.5 w-2.5 rounded-full shadow-xs",
             styles.dotCore
           )}
         />
@@ -147,20 +147,19 @@ export function SpotlightExperienceCard({
           overflow-hidden
           rounded-3xl
           border
-          border-slate-200/90
-          bg-white/85
+          border-[#E5E0D8]
+          bg-[#FFFFFF]
           p-6
-          shadow-[0_20px_60px_rgba(15,23,42,0.08)]
-          backdrop-blur-xl
+          shadow-[0_14px_40px_rgba(38,38,36,0.05)]
           transition-all
           duration-300
           hover:-translate-y-1
-          hover:border-slate-300/90
-          hover:shadow-[0_25px_70px_rgba(15,23,42,0.12)]
-          dark:border-white/10
-          dark:bg-[#0D1117]/80
-          dark:shadow-[0_25px_70px_rgba(0,0,0,0.45)]
-          dark:hover:border-white/20
+          hover:border-[#D97757]/45
+          hover:shadow-[0_20px_54px_rgba(38,38,36,0.08)]
+          dark:border-[#FAF9F6]/12
+          dark:bg-[#33312E]
+          dark:shadow-[0_20px_50px_rgba(0,0,0,0.35)]
+          dark:hover:border-[#D97757]/50
           sm:p-8
         "
       >
@@ -209,7 +208,7 @@ export function SpotlightExperienceCard({
               </div>
 
               <div>
-                <h3 className="text-xl font-bold tracking-tight text-slate-900 dark:text-white sm:text-2xl">
+                <h3 className="font-serif text-xl font-semibold tracking-tight text-[#262624] dark:text-[#FAF9F6] sm:text-2xl">
                   {experience.position}
                 </h3>
 
@@ -220,7 +219,7 @@ export function SpotlightExperienceCard({
                     target="_blank"
                     rel="noopener noreferrer"
                     className={cn(
-                      "inline-flex items-center gap-1 font-semibold transition-colors duration-200 hover:underline",
+                      "inline-flex items-center gap-1 font-semibold underline decoration-[#D97757]/60 underline-offset-4 transition-colors duration-200",
                       styles.linkText
                     )}
                   >
@@ -232,7 +231,7 @@ export function SpotlightExperienceCard({
                     <>
                       <span
                         aria-hidden="true"
-                        className="text-slate-400 dark:text-zinc-600"
+                        className="text-[#827D75] dark:text-[#A39D94]"
                       >
                         •
                       </span>
@@ -246,7 +245,7 @@ export function SpotlightExperienceCard({
                         )}
                       >
                         <span>Brand: {experience.brand}</span>
-                        <ArrowUpRight className="h-3 w-3" />
+                        <ArrowUpRight className="h-3 w-3 text-[#D97757]" />
                       </Link>
                     </>
                   )}
@@ -255,8 +254,8 @@ export function SpotlightExperienceCard({
             </div>
 
             {/* Duration Pill */}
-            <div className="inline-flex w-fit items-center gap-2 rounded-full border border-slate-200/90 bg-slate-100/80 px-3.5 py-1.5 font-mono text-xs font-medium text-slate-700 dark:border-white/10 dark:bg-white/5 dark:text-zinc-300">
-              <Calendar className="h-3.5 w-3.5 text-slate-500 dark:text-zinc-400" />
+            <div className="inline-flex w-fit items-center gap-2 rounded-full border border-[#E5E0D8] bg-[#F0EAE0] px-3.5 py-1.5 font-mono text-xs font-medium text-[#262624] dark:border-[#FAF9F6]/12 dark:bg-[#262624] dark:text-[#FAF9F6]">
+              <Calendar className="h-3.5 w-3.5 text-[#D97757]" />
               <span>{experience.duration}</span>
             </div>
           </div>
@@ -264,35 +263,35 @@ export function SpotlightExperienceCard({
           {/* Metadata Pills */}
           <div className="mt-4 flex flex-wrap items-center gap-2.5">
             {experience.workMode && (
-              <span className="inline-flex items-center gap-1.5 rounded-full border border-slate-200/90 bg-slate-50/90 px-3 py-1 text-xs font-medium text-slate-700 dark:border-white/10 dark:bg-white/[0.04] dark:text-zinc-300">
-                <Globe className="h-3.5 w-3.5 text-emerald-600 dark:text-emerald-400" />
+              <span className="inline-flex items-center gap-1.5 rounded-full border border-[#E5E0D8] bg-[#FAF9F6] px-3 py-1 text-xs font-medium text-[#262624] dark:border-[#FAF9F6]/12 dark:bg-[#262624] dark:text-[#FAF9F6]">
+                <Globe className="h-3.5 w-3.5 text-[#D97757]" />
                 <span>Work Mode: {experience.workMode}</span>
               </span>
             )}
 
             {experience.employmentType && (
-              <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-600/20 bg-emerald-500/10 px-3 py-1 text-xs font-medium text-emerald-700 dark:border-emerald-500/20 dark:text-emerald-400">
-                <BadgeCheck className="h-3.5 w-3.5" />
+              <span className="inline-flex items-center gap-1.5 rounded-full border border-[#D97757]/30 bg-[#D97757]/10 px-3 py-1 text-xs font-medium text-[#262624] dark:border-[#D97757]/35 dark:bg-[#D97757]/15 dark:text-[#FAF9F6]">
+                <BadgeCheck className="h-3.5 w-3.5 text-[#D97757]" />
                 <span>{experience.employmentType}</span>
               </span>
             )}
 
             {experience.workFocus && (
-              <span className="inline-flex items-center gap-1.5 rounded-full border border-violet-600/20 bg-violet-500/10 px-3 py-1 text-xs font-medium text-violet-700 dark:border-violet-400/25 dark:text-violet-300">
-                <Layers className="h-3.5 w-3.5" />
+              <span className="inline-flex items-center gap-1.5 rounded-full border border-[#E5E0D8] bg-[#F0EAE0] px-3 py-1 text-xs font-medium text-[#262624] dark:border-[#FAF9F6]/12 dark:bg-[#3D3A36] dark:text-[#FAF9F6]">
+                <Layers className="h-3.5 w-3.5 text-[#D97757]" />
                 <span>{experience.workFocus}</span>
               </span>
             )}
           </div>
 
           {/* Description */}
-          <p className="mt-5 text-sm leading-7 text-slate-600 dark:text-zinc-300 sm:text-base">
+          <p className="mt-5 text-sm leading-7 text-[#68635C] dark:text-[#A39D94] sm:text-base">
             {experience.description}
           </p>
 
           {/* Responsibilities */}
-          <div className="mt-6 border-t border-slate-200/80 pt-5 dark:border-white/10">
-            <p className="font-mono text-xs font-semibold uppercase tracking-[0.2em] text-slate-500 dark:text-zinc-400">
+          <div className="mt-6 border-t border-[#E5E0D8] pt-5 dark:border-[#FAF9F6]/12">
+            <p className="font-mono text-xs font-semibold uppercase tracking-[0.2em] text-[#827D75] dark:text-[#A39D94]">
               Key Responsibilities
             </p>
 
@@ -308,7 +307,7 @@ export function SpotlightExperienceCard({
                     delay: 0.12 + itemIdx * 0.06,
                     ease: "easeOut",
                   }}
-                  className="flex items-start gap-2.5 text-sm leading-6 text-slate-700 dark:text-zinc-300"
+                  className="flex items-start gap-2.5 text-sm leading-6 text-[#262624] dark:text-[#FAF9F6]"
                 >
                   <CheckCircle2
                     className={cn(
@@ -329,7 +328,7 @@ export function SpotlightExperienceCard({
               target="_blank"
               rel="noopener noreferrer"
               className={cn(
-                "inline-flex items-center gap-1.5 rounded-xl border border-slate-200/90 bg-slate-50/80 px-3.5 py-2 text-xs font-semibold transition-all duration-200 hover:-translate-y-0.5 hover:shadow-sm dark:border-white/10 dark:bg-white/[0.04]",
+                "inline-flex items-center gap-1.5 rounded-xl border border-[#E5E0D8] bg-[#FAF9F6] px-3.5 py-2 text-xs font-semibold transition-all duration-200 hover:-translate-y-0.5 hover:border-[#D97757]/55 hover:bg-[#F0EAE0] dark:border-[#FAF9F6]/12 dark:bg-[#262624] dark:hover:border-[#D97757]/60 dark:hover:bg-[#3D3A36]",
                 styles.linkText
               )}
             >
@@ -338,7 +337,7 @@ export function SpotlightExperienceCard({
                   ? `Visit ${experience.brand} (${experience.company})`
                   : `Visit ${experience.company}`}
               </span>
-              <ArrowUpRight className="h-3.5 w-3.5" />
+              <ArrowUpRight className="h-3.5 w-3.5 text-[#D97757]" />
             </Link>
           </div>
         </div>

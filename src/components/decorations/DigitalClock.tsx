@@ -63,14 +63,16 @@ export default function DigitalClock() {
         overflow-hidden
         rounded-3xl
         border
-        border-white/10
-        bg-white/5
+        border-[#E5E0D8]
+        bg-[#FFFFFF]
         p-5
-        backdrop-blur-2xl
-        shadow-[0_20px_60px_rgba(0,0,0,.35)]
+        shadow-[0_14px_40px_rgba(38,38,36,0.06)]
+        dark:border-[#FAF9F6]/12
+        dark:bg-[#33312E]
+        dark:shadow-[0_20px_50px_rgba(0,0,0,0.35)]
       "
     >
-      {/* Glow */}
+      {/* Subtle Warm Accent */}
       <div
         className="
           absolute
@@ -79,7 +81,7 @@ export default function DigitalClock() {
           h-24
           w-24
           rounded-full
-          bg-cyan-500/20
+          bg-[#D97757]/12
           blur-3xl
         "
       />
@@ -89,10 +91,10 @@ export default function DigitalClock() {
       <div className="mb-5 flex items-center gap-2">
         <Clock3
           size={18}
-          className="text-cyan-400"
+          className="text-[#D97757]"
         />
 
-        <span className="text-sm font-semibold text-zinc-300">
+        <span className="text-sm font-semibold text-[#262624] dark:text-[#FAF9F6]">
           Local Time
         </span>
       </div>
@@ -105,7 +107,8 @@ export default function DigitalClock() {
           text-3xl
           font-bold
           tracking-widest
-          text-white
+          text-[#262624]
+          dark:text-[#FAF9F6]
         "
       >
         {time}
@@ -117,10 +120,10 @@ export default function DigitalClock() {
 
         <CalendarDays
           size={16}
-          className="text-zinc-400"
+          className="text-[#827D75] dark:text-[#A39D94]"
         />
 
-        <span className="text-sm text-zinc-400">
+        <span className="text-sm text-[#68635C] dark:text-[#A39D94]">
           {date}
         </span>
 
@@ -128,7 +131,7 @@ export default function DigitalClock() {
 
       {/* Bottom Divider */}
 
-      <div className="mt-5 h-px bg-gradient-to-r from-transparent via-white/15 to-transparent" />
+      <div className="mt-5 h-px bg-gradient-to-r from-transparent via-[#E5E0D8] to-transparent dark:via-[#FAF9F6]/15" />
     </motion.div>
   );
 }

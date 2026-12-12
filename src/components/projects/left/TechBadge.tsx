@@ -27,110 +27,41 @@ interface TechBadgeProps {
 }
 
 const techMap = {
-  React: {
-    icon: SiReact,
-    color: "#61DAFB",
-  },
-
-  "Next.js": {
-    icon: SiNextdotjs,
-    color: "#FFFFFF",
-  },
-
-  TypeScript: {
-    icon: SiTypescript,
-    color: "#3178C6",
-  },
-
-  JavaScript: {
-    icon: SiJavascript,
-    color: "#F7DF1E",
-  },
-
-  "Tailwind CSS": {
-    icon: SiTailwindcss,
-    color: "#06B6D4",
-  },
-
-  "Node.js": {
-    icon: SiNodedotjs,
-    color: "#5FA04E",
-  },
-
-  "Express.js": {
-    icon: SiExpress,
-    color: "#FFFFFF",
-  },
-
-  Prisma: {
-    icon: SiPrisma,
-    color: "#5A67D8",
-  },
-
-  PostgreSQL: {
-    icon: SiPostgresql,
-    color: "#336791",
-  },
-
-  MongoDB: {
-    icon: SiMongodb,
-    color: "#47A248",
-  },
-
-  Firebase: {
-    icon: SiFirebase,
-    color: "#FFCA28",
-  },
-
-  Vite: {
-    icon: SiVite,
-    color: "#646CFF",
-  },
-
-  Cloudinary: {
-    icon: SiCloudinary,
-    color: "#3448C5",
-  },
-
-  "Socket.IO": {
-    icon: SiSocketdotio,
-    color: "#FFFFFF",
-  },
-
-  MapLibre: {
-    icon: SiMaplibre,
-    color: "#00BFA5",
-  },
-
-  Clerk: {
-    icon: Bot,
-    color: "#7C3AED",
-  },
-
-  "Groq AI": {
-    icon: Bot,
-    color: "#00E676",
-  },
+  React: { icon: SiReact },
+  "Next.js": { icon: SiNextdotjs },
+  TypeScript: { icon: SiTypescript },
+  JavaScript: { icon: SiJavascript },
+  "Tailwind CSS": { icon: SiTailwindcss },
+  "Node.js": { icon: SiNodedotjs },
+  "Express.js": { icon: SiExpress },
+  Prisma: { icon: SiPrisma },
+  PostgreSQL: { icon: SiPostgresql },
+  MongoDB: { icon: SiMongodb },
+  Firebase: { icon: SiFirebase },
+  Vite: { icon: SiVite },
+  Cloudinary: { icon: SiCloudinary },
+  "Socket.IO": { icon: SiSocketdotio },
+  MapLibre: { icon: SiMaplibre },
+  Clerk: { icon: Bot },
+  "Groq AI": { icon: Bot },
 } as const;
 
 export function TechBadge({ tech }: TechBadgeProps) {
   const item =
     techMap[tech.name as keyof typeof techMap] ?? {
       icon: Bot,
-      color: "#A1A1AA",
     };
 
   const Icon = item.icon;
-  const isMonochromeWhite = item.color.toUpperCase() === "#FFFFFF";
 
   return (
     <motion.div
       whileHover={{
-        y: -4,
-        scale: 1.05,
+        y: -3,
+        scale: 1.03,
       }}
       whileTap={{
-        scale: 0.96,
+        scale: 0.97,
       }}
       transition={{
         type: "spring",
@@ -146,44 +77,38 @@ export function TechBadge({ tech }: TechBadgeProps) {
         overflow-hidden
         rounded-xl
         border
-        border-slate-200/90
-        bg-slate-50/90
+        border-[#E5E0D8]
+        bg-[#FAF9F6]
         px-4
         py-3
-        shadow-xs
-        backdrop-blur-md
         transition-all
         duration-300
-        hover:border-slate-300
-        dark:border-white/10
-        dark:bg-white/[0.03]
-        dark:shadow-none
-        dark:hover:border-white/20
+        hover:border-[#D97757]/55
+        hover:bg-[#F0EAE0]
+        dark:border-[#FAF9F6]/12
+        dark:bg-[#262624]
+        dark:hover:border-[#D97757]/55
+        dark:hover:bg-[#3D3A36]
       "
     >
-      {/* Glow */}
-      <div
-        className="absolute inset-0 opacity-0 transition-opacity duration-300 group-hover:opacity-100"
-        style={{
-          background: `linear-gradient(90deg, transparent, ${
-            isMonochromeWhite ? "rgba(59,130,246,0.16)" : `${item.color}22`
-          }, transparent)`,
-        }}
-      />
+      {/* Subtle Warm Hover Tint */}
+      <div className="absolute inset-0 bg-[#D97757]/[0.05] opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
 
-      {/* Icon */}
+      {/* Monochromatic Icon */}
       <Icon
-        size={22}
-        style={isMonochromeWhite ? undefined : { color: item.color }}
-        className={`
+        size={20}
+        className="
           relative
           z-10
-          transition-transform
+          text-[#262624]
+          transition-all
           duration-300
           group-hover:rotate-6
-          group-hover:scale-125
-          ${isMonochromeWhite ? "text-slate-900 dark:text-white" : ""}
-        `}
+          group-hover:scale-110
+          group-hover:text-[#D97757]
+          dark:text-[#FAF9F6]
+          dark:group-hover:text-[#D97757]
+        "
       />
 
       {/* Name */}
@@ -194,12 +119,10 @@ export function TechBadge({ tech }: TechBadgeProps) {
           whitespace-nowrap
           text-sm
           font-medium
-          text-slate-800
+          text-[#262624]
           transition-colors
           duration-300
-          group-hover:text-slate-950
-          dark:text-zinc-200
-          dark:group-hover:text-white
+          dark:text-[#FAF9F6]
         "
       >
         {tech.name}
