@@ -1,6 +1,7 @@
 import Navbar from "@/components/navbar/Navbar";
 import Hero from "@/components/hero/Hero";
 import About from "@/components/about/AboutSection";
+import ExperienceSection from "@/components/experience/ExperienceSection";
 import SkillSection from "@/components/skills/SkillSection";
 import ProjectSection from "@/components/projects/ProjectSection";
 import ContactSection from "@/components/contact/ContactSection";
@@ -20,6 +21,8 @@ export default function Home() {
         <Hero />
 
         <About />
+
+        <ExperienceSection />
 
         <SkillSection />
 

@@ -10,6 +10,11 @@ export const navigation = [
   },
 
   {
+    title: "Experience",
+    href: "#experience",
+  },
+
+  {
     title: "Skills",
     href: "#skills",
   },
@@ -17,11 +22,6 @@ export const navigation = [
   {
     title: "Projects",
     href: "#projects",
-  },
-
-  {
-    title: "Experience",
-    href: "#experience",
   },
 
   {
