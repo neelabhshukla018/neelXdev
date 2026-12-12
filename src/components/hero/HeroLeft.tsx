@@ -33,39 +33,6 @@ export default function HeroLeft() {
         lg:py-0
       "
     >
-      {/* ================= Availability Badge ================= */}
-
-      <div
-        className="
-          mb-6
-          lg:mb-8
-
-          inline-flex
-          w-fit
-          items-center
-          gap-3
-
-          rounded-full
-          border
-          border-[#E5E0D8]
-          bg-[#F0EAE0]
-
-          px-4
-          py-2
-
-          dark:border-[#FAF9F6]/15
-          dark:bg-[#33312E]
-
-          sm:px-5
-        "
-      >
-        <span className="h-2 w-2 animate-pulse rounded-full bg-[#D97757]" />
-
-        <span className="text-xs font-medium tracking-wide text-[#262624] dark:text-[#FAF9F6] sm:text-sm">
-          Open to Internships • Freelance • Full-Time
-        </span>
-      </div>
-
       {/* ================= Name ================= */}
 
       <TypingName />

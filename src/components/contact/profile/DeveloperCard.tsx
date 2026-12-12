@@ -3,8 +3,6 @@
 import Image from "next/image";
 import { motion } from "framer-motion";
 
-import { AVAILABILITY } from "../constants/contact";
-import { AvailabilityBadge } from "./AvailabilityBadge";
 import { ContactInfo } from "./ContactInfo";
 import { ResumeButton } from "./ResumeButton";
 
@@ -76,14 +74,6 @@ export function DeveloperCard({
           React • Next.js • Node.js • TypeScript
         </p>
       </div>
-
-      {/* Availability */}
-
-      <AvailabilityBadge
-        status={AVAILABILITY.status}
-        label={AVAILABILITY.label}
-        description={AVAILABILITY.description}
-      />
 
       {/* Contact Info */}
 
