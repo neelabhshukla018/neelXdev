@@ -111,6 +111,7 @@ export const DEFAULT_FORM_VALUES: ContactFormData = {
   email: "",
   subject: "",
   message: "",
+  website: "",
 };
 
 /* ==========================================================
@@ -134,8 +135,8 @@ export const TERMINAL_COMMANDS: Omit<TerminalStep, "status">[] = [
     output: "Connecting to remote repository...",
   },
   {
-    id: "emailjs",
-    command: "emailjs send",
+    id: "resend",
+    command: "resend send",
     output: "Sending email...",
   },
   {
@@ -159,22 +160,13 @@ export const CONTACT_CONTENT = {
 
   submitText: "Send Message",
 
-  sendingText: "Sending...",
+  sendingText: "Sending Message...",
 
   successTitle: "Message Sent Successfully",
 
   successDescription:
-    "Thanks for reaching out! I'll get back to you as soon as possible.",
-};
+    "Message sent successfully! I'll get back to you soon.",
 
-/* ==========================================================
-   EMAILJS ENVIRONMENT KEYS
-========================================================== */
-
-export const EMAILJS_CONFIG = {
-  serviceId: process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID ?? "",
-
-  templateId: process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_ID ?? "",
-
-  publicKey: process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY ?? "",
+  errorMessage:
+    "Unable to send your message. Please try again.",
 };

@@ -7,6 +7,7 @@ export interface ContactFormData {
   email: string;
   subject: string;
   message: string;
+  website?: string;
 }
 
 /* ==========================================================
@@ -71,16 +72,6 @@ export interface Availability {
 }
 
 /* ==========================================================
-   EMAILJS CONFIG
-========================================================== */
-
-export interface EmailConfig {
-  serviceId: string;
-  templateId: string;
-  publicKey: string;
-}
-
-/* ==========================================================
    CONTACT STATE
 ========================================================== */
 
@@ -96,4 +87,5 @@ export interface ContactState {
 export interface SendEmailResult {
   success: boolean;
   message: string;
+  fieldErrors?: Partial<Record<keyof ContactFormData, string>>;
 }

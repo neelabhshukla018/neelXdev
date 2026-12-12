@@ -1,20 +1,26 @@
 "use client";
 
-import { useCallback, useState } from "react";
+import { useCallback, useRef, useState } from "react";
 
-import { sendEmail } from "./emailjs";
-import type { ContactFormData, EmailStatus } from "../types/contact";
+import { CONTACT_CONTENT } from "../constants/contact";
+import type {
+  ContactFormData,
+  EmailStatus,
+  SendEmailResult,
+} from "../types/contact";
+import { sendEmail } from "./contactApi";
 
 interface UseEmailReturn {
   status: EmailStatus;
   error: string | null;
-  send: (data: ContactFormData) => Promise<boolean>;
+  send: (data: ContactFormData) => Promise<SendEmailResult>;
   reset: () => void;
 }
 
 export const useEmail = (): UseEmailReturn => {
   const [status, setStatus] = useState<EmailStatus>("idle");
   const [error, setError] = useState<string | null>(null);
+  const inFlightRef = useRef(false);
 
   const reset = useCallback(() => {
     setStatus("idle");
@@ -22,7 +28,16 @@ export const useEmail = (): UseEmailReturn => {
   }, []);
 
   const send = useCallback(
-    async (data: ContactFormData): Promise<boolean> => {
+    async (data: ContactFormData): Promise<SendEmailResult> => {
+      if (inFlightRef.current) {
+        return {
+          success: false,
+          message: "Your message is already being sent.",
+        };
+      }
+
+      inFlightRef.current = true;
+
       try {
         setStatus("sending");
         setError(null);
@@ -31,23 +46,24 @@ export const useEmail = (): UseEmailReturn => {
 
         if (response.success) {
           setStatus("success");
-          return true;
+          return response;
         }
 
         setStatus("error");
         setError(response.message);
 
-        return false;
-      } catch (err) {
-        const message =
-          err instanceof Error
-            ? err.message
-            : "Something went wrong while sending your message.";
-
+        return response;
+      } catch {
+        const message = CONTACT_CONTENT.errorMessage;
         setStatus("error");
         setError(message);
 
-        return false;
+        return {
+          success: false,
+          message,
+        };
+      } finally {
+        inFlightRef.current = false;
       }
     },
     []

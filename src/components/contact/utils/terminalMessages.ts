@@ -25,7 +25,7 @@ export const INITIAL_TERMINAL_STEPS: TerminalStep[] = [
   },
   {
     id: "email",
-    command: "emailjs send",
+    command: "resend send",
     output: "Preparing email payload...",
     status: "pending",
   },
@@ -48,7 +48,7 @@ export const SUCCESS_OUTPUTS: Record<string, string> = {
 
   push: "✔ Connected to remote repository.",
 
-  email: "✔ Email sent through EmailJS.",
+  email: "✔ Email sent through Resend.",
 
   deliver: "✔ Message delivered successfully.",
 };
@@ -64,7 +64,7 @@ export const ERROR_OUTPUTS: Record<string, string> = {
 
   push: "✖ Remote connection failed.",
 
-  email: "✖ EmailJS request failed.",
+  email: "✖ Resend request failed.",
 
   deliver: "✖ Message delivery failed.",
 };

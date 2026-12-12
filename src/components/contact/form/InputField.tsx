@@ -34,6 +34,8 @@ export function InputField({
         <input
           {...registration}
           {...props}
+          aria-invalid={Boolean(error)}
+          aria-required={props.required}
           className={cn(
             "h-12 w-full rounded-xl border",
             "border-[#E5E0D8] dark:border-[#FAF9F6]/12",

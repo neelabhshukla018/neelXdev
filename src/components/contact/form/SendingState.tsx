@@ -73,12 +73,11 @@ export function SendingState({
 
         <div className="space-y-2">
           <h3 className="font-serif text-xl font-semibold text-[#262624] dark:text-[#FAF9F6]">
-            Deploying Message
+            Sending Message...
           </h3>
 
           <p className="text-sm text-[#68635C] dark:text-[#A39D94]">
-            Please wait while your message is securely
-            delivered using EmailJS.
+            Please wait while your message is securely delivered.
           </p>
         </div>
 

@@ -18,13 +18,15 @@ export function SubmitButton({
 }: SubmitButtonProps) {
   const isSending = status === "sending";
   const isSuccess = status === "success";
+  const isDisabled = Boolean(disabled || isSending || isSuccess);
 
   return (
     <motion.button
       type="submit"
-      disabled={disabled || isSending}
-      whileHover={!disabled && !isSending ? { y: -2 } : undefined}
-      whileTap={!disabled && !isSending ? { scale: 0.98 } : undefined}
+      disabled={isDisabled}
+      aria-busy={isSending}
+      whileHover={!isDisabled ? { y: -2 } : undefined}
+      whileTap={!isDisabled ? { scale: 0.98 } : undefined}
       transition={{ duration: 0.2 }}
       className={cn(
         `
@@ -81,7 +83,7 @@ export function SubmitButton({
             className="relative z-10 flex items-center gap-2"
           >
             <Loader2 className="h-5 w-5 animate-spin" />
-            <span className="font-medium">Sending...</span>
+            <span className="font-medium">Sending Message...</span>
           </motion.div>
         ) : isSuccess ? (
           <motion.div

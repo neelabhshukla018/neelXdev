@@ -78,13 +78,11 @@ export function SuccessState({
             {/* Heading */}
 
             <h2 className="font-serif text-2xl font-semibold text-[#262624] dark:text-[#FAF9F6]">
-              Message Delivered
+              Message Sent Successfully
             </h2>
 
             <p className="mt-3 text-sm leading-6 text-[#68635C] dark:text-[#A39D94]">
-              Thank you for reaching out.
-              <br />
-              I'll get back to you as soon as possible.
+              Message sent successfully! I&apos;ll get back to you soon.
             </p>
 
             {/* Decorative Badge */}

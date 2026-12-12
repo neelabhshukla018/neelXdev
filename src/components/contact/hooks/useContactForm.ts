@@ -12,6 +12,13 @@ import {
   MAX_MESSAGE_LENGTH,
 } from "../utils/validation";
 
+const FORM_FIELDS: Array<"name" | "email" | "subject" | "message"> = [
+  "name",
+  "email",
+  "subject",
+  "message",
+];
+
 export const useContactForm = () => {
   const email = useEmail();
 
@@ -24,6 +31,7 @@ export const useContactForm = () => {
   const {
     watch,
     reset,
+    setError,
     formState: { errors, isSubmitting, isValid },
   } = form;
 
@@ -41,45 +49,42 @@ export const useContactForm = () => {
     [characterCount]
   );
 
-  /**
-   * Plain submit function.
-   * ContactForm decides when to call it.
-   */
-  const submit = async (values: ContactFormValues) => {
-    const success = await email.send(values);
+  const submit = async (values: ContactFormValues): Promise<boolean> => {
+    const result = await email.send(values);
 
-    if (success) {
+    if (result.success) {
       reset(DEFAULT_FORM_VALUES);
+      return true;
     }
 
-    return success;
+    if (result.fieldErrors) {
+      for (const field of FORM_FIELDS) {
+        const fieldMessage = result.fieldErrors[field];
+        if (fieldMessage) {
+          setError(field, {
+            type: "server",
+            message: fieldMessage,
+          });
+        }
+      }
+    }
+
+    return false;
   };
 
   return {
     form,
-
     errors,
-
     submit,
-
     reset,
-
     status: email.status,
-
     error: email.error,
-
     resetStatus: email.reset,
-
     isSubmitting,
-
     isValid,
-
     message,
-
     characterCount,
-
     remainingCharacters,
-
     progress,
   };
 };

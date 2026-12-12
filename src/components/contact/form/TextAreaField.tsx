@@ -71,6 +71,8 @@ export function TextAreaField({
         <textarea
           {...registration}
           {...props}
+          aria-invalid={Boolean(error)}
+          aria-required={props.required}
           ref={(element) => {
             registration.ref(element);
             textareaRef.current = element;
