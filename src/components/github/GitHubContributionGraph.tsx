@@ -53,13 +53,13 @@ const LEVEL_ORDER: ContributionLevel[] = [
 const LEVEL_STYLES: Record<ContributionLevel, string> = {
   NONE: "bg-[#F0EAE0] border-[#E5E0D8] dark:bg-[#2A2825] dark:border-[#FAF9F6]/10",
   FIRST_QUARTILE:
-    "bg-[#F3D5C8] border-[#E8C0AE] dark:bg-[#5C382C] dark:border-[#78493A]",
+    "bg-[#9be9a8] border-[#84d892] dark:bg-[#0e4429] dark:border-[#185d39]",
   SECOND_QUARTILE:
-    "bg-[#E8A88F] border-[#DC9478] dark:bg-[#8F4F39] dark:border-[#AD6147]",
+    "bg-[#40c463] border-[#30b052] dark:bg-[#006d32] dark:border-[#098440]",
   THIRD_QUARTILE:
-    "bg-[#D97757] border-[#C56343] dark:bg-[#C46849] dark:border-[#D97757]",
+    "bg-[#30a14e] border-[#268b40] dark:bg-[#26a641] dark:border-[#34bd51]",
   FOURTH_QUARTILE:
-    "bg-[#A84E32] border-[#8E3F26] dark:bg-[#E58A6B] dark:border-[#F2A388]",
+    "bg-[#216e39] border-[#19582c] dark:bg-[#39d353] dark:border-[#52e26b]",
 };
 
 const MONTH_NAMES = [
