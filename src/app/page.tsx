@@ -4,6 +4,7 @@ import About from "@/components/about/AboutSection";
 import ExperienceSection from "@/components/experience/ExperienceSection";
 import SkillSection from "@/components/skills/SkillSection";
 import ProjectSection from "@/components/projects/ProjectSection";
+import GitHubActivitySection from "@/components/github/GitHubActivitySection";
 import ContactSection from "@/components/contact/ContactSection";
 
 import GlobalBackground from "@/components/background/GlobalBackground";
@@ -27,6 +28,8 @@ export default function Home() {
         <SkillSection />
 
         <ProjectSection />
+
+        <GitHubActivitySection />
 
         <ContactSection />
       </div>
