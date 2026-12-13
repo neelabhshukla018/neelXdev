@@ -14,28 +14,7 @@ export interface ContactFormData {
    EMAIL STATUS
 ========================================================== */
 
-export type EmailStatus =
-  | "idle"
-  | "sending"
-  | "success"
-  | "error";
-
-/* ==========================================================
-   TERMINAL
-========================================================== */
-
-export type TerminalStepStatus =
-  | "pending"
-  | "running"
-  | "completed"
-  | "failed";
-
-export interface TerminalStep {
-  id: string;
-  command: string;
-  output?: string;
-  status: TerminalStepStatus;
-}
+export type EmailStatus = "idle" | "sending" | "success" | "error";
 
 /* ==========================================================
    CONTACT INFO
@@ -47,6 +26,7 @@ export interface ContactInfoItem {
   value: string;
   href?: string;
   copyable?: boolean;
+  meta?: string;
   icon: React.ElementType;
 }
 
@@ -57,27 +37,9 @@ export interface ContactInfoItem {
 export interface SocialLink {
   id: string;
   name: string;
+  handle: string;
   url: string;
   icon: React.ElementType;
-}
-
-/* ==========================================================
-   AVAILABILITY
-========================================================== */
-
-export interface Availability {
-  status: "available" | "busy" | "offline";
-  label: string;
-  description: string;
-}
-
-/* ==========================================================
-   CONTACT STATE
-========================================================== */
-
-export interface ContactState {
-  status: EmailStatus;
-  error: string | null;
 }
 
 /* ==========================================================

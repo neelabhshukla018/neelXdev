@@ -1,80 +1,66 @@
-import {
-  Briefcase,
-  FileText,
-  Mail,
-  MapPin,
-  Phone,
-} from "lucide-react";
-
-import {
-  FaGithub,
-  FaLinkedin,
-  FaGlobe,
-} from "react-icons/fa6";
+import { FileText, Mail, MapPin } from "lucide-react";
+import { FaGithub, FaGlobe, FaLinkedin } from "react-icons/fa6";
 
 import type {
-  Availability,
   ContactFormData,
   ContactInfoItem,
   SocialLink,
-  TerminalStep,
 } from "../types/contact";
 
 /* ==========================================================
-   CONTACT INFORMATION
+   DIRECT CONTACT DETAILS
 ========================================================== */
 
-export const CONTACT_INFO: ContactInfoItem[] = [
+export const DIRECT_EMAIL = "neelabhshukla79@gmail.com";
+
+export const CONTACT_DETAILS: ContactInfoItem[] = [
   {
     id: "email",
-    label: "Email",
-    value: "neelabhshukla79@gmail.com",
-    href: "mailto:neelabhshukla79@gmail.com",
+    label: "Direct Email",
+    value: DIRECT_EMAIL,
+    href: `mailto:${DIRECT_EMAIL}`,
     copyable: true,
     icon: Mail,
   },
   {
-    id: "phone",
-    label: "Phone",
-    value: "+91 7307551612",
-    href: "tel:+917307551612",
-    copyable: true,
-    icon: Phone,
+    id: "github",
+    label: "GitHub",
+    value: "github.com/neelabhshukla018",
+    href: "https://github.com/neelabhshukla018",
+    icon: FaGithub,
   },
   {
     id: "location",
     label: "Location",
-    value: "Lucknow, Uttar Pradesh, India",
+    value: "Lucknow, India",
+    meta: "IST (UTC+5:30)",
     icon: MapPin,
-  },
-  {
-    id: "work",
-    label: "Open For",
-    value: "Full Stack Development • Freelance • Internship",
-    icon: Briefcase,
   },
 ];
 
 /* ==========================================================
-   SOCIAL LINKS
+   MINIMAL SOCIAL LINKS
 ========================================================== */
 
 export const SOCIAL_LINKS: SocialLink[] = [
   {
     id: "github",
     name: "GitHub",
+    handle: "@neelabhshukla018",
     url: "https://github.com/neelabhshukla018",
     icon: FaGithub,
   },
   {
     id: "linkedin",
     name: "LinkedIn",
+    handle: "in/neelabh18shukla",
     url: "https://www.linkedin.com/in/neelabh18shukla/",
     icon: FaLinkedin,
   },
   {
     id: "blogs",
-    name: "Blogs",
+    name: "Writing",
+    handle: "despire-blogsmt",
     url: "https://despire-blogsmt.netlify.app/",
     icon: FaGlobe,
   },
@@ -85,21 +71,10 @@ export const SOCIAL_LINKS: SocialLink[] = [
 ========================================================== */
 
 export const RESUME = {
-  title: "Resume",
-  description: "Download my latest resume",
+  title: "Curriculum Vitae",
+  subtitle: "PDF Resume",
   url: "/resume/Neelabh's_Resume.pdf",
   icon: FileText,
-};
-
-/* ==========================================================
-   AVAILABILITY
-========================================================== */
-
-export const AVAILABILITY: Availability = {
-  status: "available",
-  label: "Available for Opportunities",
-  description:
-    "Currently open for internships, freelance, and full-time roles.",
 };
 
 /* ==========================================================
@@ -115,58 +90,23 @@ export const DEFAULT_FORM_VALUES: ContactFormData = {
 };
 
 /* ==========================================================
-   TERMINAL COMMANDS
-========================================================== */
-
-export const TERMINAL_COMMANDS: Omit<TerminalStep, "status">[] = [
-  {
-    id: "stage",
-    command: "git add .",
-    output: "Changes staged successfully.",
-  },
-  {
-    id: "commit",
-    command: 'git commit -m "New Portfolio Inquiry"',
-    output: "Commit created successfully.",
-  },
-  {
-    id: "push",
-    command: "git push origin main",
-    output: "Connecting to remote repository...",
-  },
-  {
-    id: "resend",
-    command: "resend send",
-    output: "Sending email...",
-  },
-  {
-    id: "success",
-    command: "✔ Delivery Complete",
-    output: "Message delivered successfully.",
-  },
-];
-
-/* ==========================================================
-   SECTION CONTENT
+   EDITORIAL SECTION COPY
 ========================================================== */
 
 export const CONTACT_CONTENT = {
-  badge: "Get In Touch",
-
-  heading: "Let's Build Something Amazing Together",
-
-  description:
-    "Whether you have a project, an idea, or just want to connect, I'd love to hear from you. Fill out the form and I'll get back to you as soon as possible.",
-
+  eyebrow: "Contact & Collaboration",
+  headingStart: "Let's Build Something",
+  headingEmphasis: "Meaningful.",
+  intro:
+    "Whether you are shaping an ambitious product, looking for a dedicated full-stack engineer, or want to explore an idea together — my inbox is always open for thoughtful conversations.",
+  formEyebrow: "Direct Dispatch",
+  formTitle: "Start a Conversation",
+  formSubtitle:
+    "Share a bit of context around your timeline, goals, or role. Expect a personal reply within 24 hours.",
   submitText: "Send Message",
-
-  sendingText: "Sending Message...",
-
-  successTitle: "Message Sent Successfully",
-
+  sendingText: "Delivering Message...",
+  successTitle: "Note Received",
   successDescription:
-    "Message sent successfully! I'll get back to you soon.",
-
-  errorMessage:
-    "Unable to send your message. Please try again.",
+    "Your message has been delivered directly to my inbox. I'll review it and reply shortly.",
+  errorMessage: "Unable to send your message. Please try again.",
 };
