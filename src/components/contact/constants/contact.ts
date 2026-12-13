@@ -119,3 +119,5 @@ export const CONTACT_CONTENT = {
     "Your message has been delivered directly to my inbox. I'll review it and reply shortly.",
   errorMessage: "Unable to send your message. Please try again.",
 };
+
+

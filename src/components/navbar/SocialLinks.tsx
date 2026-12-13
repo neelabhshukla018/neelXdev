@@ -13,21 +13,35 @@ const socialLinks = [
     name: "GitHub",
     href: "https://github.com/neelabhshukla018",
     icon: FaGithub,
+    hoverClassName:
+      "hover:border-[#181717]/40 hover:bg-[#F0EAE0] dark:hover:border-[#FAF9F6]/40 dark:hover:bg-[#3D3A36]",
+    iconClassName: "text-[#181717] dark:text-[#FFFFFF]",
   },
   {
     name: "LinkedIn",
     href: "https://www.linkedin.com/in/neelabh18shukla/",
     icon: FaLinkedinIn,
+    hoverClassName:
+      "hover:border-[#0A66C2]/55 hover:bg-[#F0EAE0] dark:hover:border-[#3897F0]/55 dark:hover:bg-[#3D3A36]",
+    iconClassName: "text-[#0A66C2] dark:text-[#3897F0]",
   },
   {
     name: "Email",
     href: "mailto:neelabhshukla79@email.com",
     icon: HiOutlineMail,
+    hoverClassName:
+      "hover:border-[#D97757]/55 hover:bg-[#F0EAE0] dark:hover:border-[#D97757]/60 dark:hover:bg-[#3D3A36]",
+    iconClassName:
+      "text-[#827D75] group-hover:text-[#D97757] dark:text-[#A39D94] dark:group-hover:text-[#D97757]",
   },
   {
     name: "Resume",
     href: "/resume/Neelabh's_Resume.pdf",
     icon: FiDownload,
+    hoverClassName:
+      "hover:border-[#D97757]/55 hover:bg-[#F0EAE0] dark:hover:border-[#D97757]/60 dark:hover:bg-[#3D3A36]",
+    iconClassName:
+      "text-[#827D75] group-hover:text-[#D97757] dark:text-[#A39D94] dark:group-hover:text-[#D97757]",
   },
 ];
 
@@ -43,7 +57,7 @@ export default function SocialLinks() {
             href={item.href}
             target={item.name !== "Resume" ? "_blank" : "_self"}
             aria-label={item.name}
-            className="
+            className={`
               group
               flex
               h-11
@@ -57,24 +71,14 @@ export default function SocialLinks() {
               transition-all
               duration-300
               hover:-translate-y-0.5
-              hover:border-[#D97757]/55
-              hover:bg-[#F0EAE0]
               dark:border-[#FAF9F6]/12
               dark:bg-[#33312E]
-              dark:hover:border-[#D97757]/60
-              dark:hover:bg-[#3D3A36]
-            "
+              ${item.hoverClassName}
+            `}
           >
             <Icon
               size={18}
-              className="
-                text-[#827D75]
-                transition-colors
-                duration-300
-                group-hover:text-[#D97757]
-                dark:text-[#A39D94]
-                dark:group-hover:text-[#D97757]
-              "
+              className={`transition-colors duration-300 ${item.iconClassName}`}
             />
           </Link>
         );
