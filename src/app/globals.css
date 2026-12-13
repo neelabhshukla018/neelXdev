@@ -65,6 +65,7 @@
   --beige: #f0eae0;
   --muted-grey: #827d75;
   --soft-border: #e5e0d8;
+  --motion-grid-line: 38, 38, 36;
 
   --background: #faf9f6;
   --foreground: #262624;
@@ -107,6 +108,7 @@
   --beige: #33312e;
   --muted-grey: #a39d94;
   --soft-border: rgba(250, 249, 246, 0.12);
+  --motion-grid-line: 250, 249, 246;
 
   --background: #262624;
   --foreground: #faf9f6;
@@ -418,4 +420,30 @@ body {
 
 .animate-cursor-blink {
   animation: cursor-blink 1s infinite;
+}
+
+@keyframes diagonal-grid-move-right {
+  0% {
+    background-position: 0 0;
+  }
+
+  100% {
+    background-position: 40px 40px;
+  }
+}
+
+@keyframes diagonal-grid-move-left {
+  0% {
+    background-position: 0 0;
+  }
+
+  100% {
+    background-position: -40px -40px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .motion-grid-animated {
+    animation: none !important;
+  }
 }
