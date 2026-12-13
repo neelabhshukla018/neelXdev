@@ -40,6 +40,8 @@ export interface SocialLink {
   handle: string;
   url: string;
   icon: React.ElementType;
+  iconClassName?: string;
+  hoverClassName?: string;
 }
 
 /* ==========================================================

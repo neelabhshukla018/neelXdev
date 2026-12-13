@@ -49,6 +49,9 @@ export const SOCIAL_LINKS: SocialLink[] = [
     handle: "@neelabhshukla018",
     url: "https://github.com/neelabhshukla018",
     icon: FaGithub,
+    iconClassName: "text-[#181717] dark:text-[#FFFFFF]",
+    hoverClassName:
+      "hover:border-[#181717]/40 hover:bg-[#181717]/[0.06] dark:hover:border-[#FAF9F6]/40 dark:hover:bg-[#FAF9F6]/[0.08]",
   },
   {
     id: "linkedin",
@@ -56,6 +59,9 @@ export const SOCIAL_LINKS: SocialLink[] = [
     handle: "in/neelabh18shukla",
     url: "https://www.linkedin.com/in/neelabh18shukla/",
     icon: FaLinkedin,
+    iconClassName: "text-[#0A66C2] dark:text-[#3897F0]",
+    hoverClassName:
+      "hover:border-[#0A66C2]/50 hover:bg-[#0A66C2]/[0.08] hover:text-[#0A66C2] dark:hover:border-[#3897F0]/55 dark:hover:bg-[#0A66C2]/[0.18] dark:hover:text-[#70B5F9]",
   },
   {
     id: "blogs",
@@ -63,6 +69,9 @@ export const SOCIAL_LINKS: SocialLink[] = [
     handle: "despire-blogsmt",
     url: "https://despire-blogsmt.netlify.app/",
     icon: FaGlobe,
+    iconClassName: "text-[#D97757] dark:text-[#E58A6C]",
+    hoverClassName:
+      "hover:border-[#D97757]/55 hover:bg-[#D97757]/[0.08] hover:text-[#D97757] dark:hover:border-[#D97757]/55 dark:hover:bg-[#D97757]/[0.15] dark:hover:text-[#E58A6C]",
   },
 ];
 

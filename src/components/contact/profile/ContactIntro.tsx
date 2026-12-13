@@ -11,6 +11,7 @@ import {
   RESUME,
   SOCIAL_LINKS,
 } from "../constants/contact";
+import { cn } from "@/lib/utils";
 
 const ITEM_TRANSITION = {
   duration: 0.55,
@@ -293,18 +294,17 @@ export function ContactIntro() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={social.name}
-                  className="
-                    inline-flex min-h-[40px] items-center gap-2 rounded-full
-                    border border-[#E5E0D8] bg-[#FFFFFF]/80 px-3.5 py-2
-                    text-xs font-medium text-[#262624]
-                    transition-colors duration-200
-                    hover:border-[#D97757]/55 hover:bg-[#F0EAE0] hover:text-[#D97757]
-                    focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D97757]/40
-                    dark:border-[#FAF9F6]/12 dark:bg-[#33312E]/80 dark:text-[#FAF9F6]
-                    dark:hover:border-[#D97757]/55 dark:hover:bg-[#3D3A36] dark:hover:text-[#D97757]
-                  "
+                  className={cn(
+                    "inline-flex min-h-[40px] items-center gap-2 rounded-full",
+                    "border border-[#E5E0D8] bg-[#FFFFFF]/80 px-3.5 py-2",
+                    "text-xs font-medium text-[#262624]",
+                    "transition-colors duration-200",
+                    "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D97757]/40",
+                    "dark:border-[#FAF9F6]/12 dark:bg-[#33312E]/80 dark:text-[#FAF9F6]",
+                    social.hoverClassName
+                  )}
                 >
-                  <Icon className="h-3.5 w-3.5" />
+                  <Icon className={cn("h-3.5 w-3.5", social.iconClassName)} />
                   <span>{social.name}</span>
                 </Link>
               </motion.div>
