@@ -27,12 +27,11 @@ const socialLinks = [
   },
   {
     name: "Email",
-    href: "mailto:neelabhshukla79@email.com",
+    href: "mailto:neelabhshukla79@gmail.com",
     icon: HiOutlineMail,
     hoverClassName:
-      "hover:border-[#D97757]/55 hover:bg-[#F0EAE0] dark:hover:border-[#D97757]/60 dark:hover:bg-[#3D3A36]",
-    iconClassName:
-      "text-[#827D75] group-hover:text-[#D97757] dark:text-[#A39D94] dark:group-hover:text-[#D97757]",
+      "hover:border-[#EA4335]/55 hover:bg-[#F0EAE0] dark:hover:border-[#F26B5E]/55 dark:hover:bg-[#3D3A36]",
+    iconClassName: "text-[#EA4335] dark:text-[#F26B5E]",
   },
   {
     name: "Resume",
