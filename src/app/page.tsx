@@ -6,6 +6,7 @@ import SkillSection from "@/components/skills/SkillSection";
 import ProjectSection from "@/components/projects/ProjectSection";
 import GitHubActivitySection from "@/components/github/GitHubActivitySection";
 import LeetCodeActivitySection from "@/components/leetcode/LeetCodeActivitySection";
+import CertificateWallSection from "@/components/certificates/CertificateWallSection";
 import ContactSection from "@/components/contact/ContactSection";
 
 import GlobalBackground from "@/components/background/GlobalBackground";
@@ -33,6 +34,8 @@ export default function Home() {
         <GitHubActivitySection />
 
         <LeetCodeActivitySection />
+
+        <CertificateWallSection />
 
         <ContactSection />
       </div>
