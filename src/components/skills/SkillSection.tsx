@@ -27,12 +27,11 @@ export default function SkillSection() {
       id="skills"
       className="
         relative
-        min-h-screen
         w-full
         overflow-hidden
-        py-12
-        sm:py-16
-        lg:py-20
+        py-10
+        sm:py-12
+        lg:py-14
       "
     >
       {/* ==================================================

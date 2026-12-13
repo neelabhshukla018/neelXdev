@@ -6,7 +6,7 @@ export default function ContactSection() {
   return (
     <section
       id="contact"
-      className="relative py-20 sm:py-24 lg:py-28"
+      className="relative py-6 sm:py-8 lg:py-10"
     >
       <ContactLayout />
     </section>

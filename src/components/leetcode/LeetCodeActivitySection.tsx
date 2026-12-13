@@ -9,7 +9,7 @@ export function LeetCodeActivitySection() {
   return (
     <section
       id="leetcode-activity"
-      className="relative w-full scroll-mt-20 overflow-hidden py-20 sm:py-24 lg:py-28"
+      className="relative w-full scroll-mt-20 overflow-hidden py-10 sm:py-12 lg:py-14"
     >
       {/* Subtle Warm Background Depth */}
       <div
@@ -24,18 +24,18 @@ export function LeetCodeActivitySection() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.3 }}
           transition={{ duration: 0.55, ease: "easeOut" }}
-          className="mx-auto mb-12 max-w-3xl text-center sm:mb-14"
+          className="mx-auto mb-8 max-w-3xl text-center sm:mb-10"
         >
           <div className="inline-flex items-center gap-2 rounded-full border border-[#E5E0D8] bg-[#F0EAE0] px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.22em] text-[#D97757] dark:border-[#FAF9F6]/12 dark:bg-[#33312E] dark:text-[#D97757]">
             <Code2 className="h-3.5 w-3.5" />
             <span>Problem Solving &amp; DSA</span>
           </div>
 
-          <h2 className="mt-6 font-serif text-4xl font-semibold tracking-tight text-[#262624] sm:text-5xl lg:text-6xl dark:text-[#FAF9F6]">
+          <h2 className="mt-4 font-serif text-4xl font-semibold tracking-tight text-[#262624] sm:text-5xl lg:text-6xl dark:text-[#FAF9F6]">
             LeetCode <span className="italic text-[#D97757]">Activity</span>
           </h2>
 
-          <p className="mx-auto mt-5 max-w-2xl text-base leading-8 text-[#827D75] sm:text-lg dark:text-[#A39D94]">
+          <p className="mx-auto mt-3 max-w-2xl text-base leading-7 text-[#827D75] sm:text-lg dark:text-[#A39D94]">
             Consistent algorithmic practice across data structures, dynamic
             programming, and competitive contests.
           </p>

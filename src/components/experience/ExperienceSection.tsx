@@ -12,9 +12,9 @@ export function ExperienceSection() {
         w-full
         scroll-mt-20
         overflow-hidden
-        py-20
-        sm:py-24
-        lg:py-28
+        py-10
+        sm:py-12
+        lg:py-14
       "
     >
       {/* Subtle Warm Background Depth */}

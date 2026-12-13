@@ -129,12 +129,12 @@ export function CertificateCard({
 
   return (
     <motion.article
-      initial={prefersReducedMotion ? { opacity: 0 } : { opacity: 0, y: 28 }}
+      initial={prefersReducedMotion ? { opacity: 0 } : { opacity: 0, y: 16 }}
       whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, amount: 0.12 }}
+      viewport={{ once: true, amount: 0.02 }}
       transition={{
-        duration: 0.55,
-        delay: Math.min((index % 3) * 0.09, 0.25),
+        duration: 0.45,
+        delay: Math.min((index % 3) * 0.07, 0.18),
         ease: [0.22, 1, 0.36, 1],
       }}
       className="group flex flex-col"

@@ -14,21 +14,21 @@ const AboutSection = () => {
   return (
     <section
       id="about"
-      className="relative w-full overflow-hidden pt-8 pb-24 lg:pt-12 lg:pb-32"
+      className="relative w-full overflow-hidden pt-6 pb-10 lg:pt-8 lg:pb-14"
     >
       <div className="relative z-10 mx-auto max-w-[1700px] px-5 lg:px-10 xl:px-16">
         {/* Heading */}
         <FadeIn>
-          <div className="mb-16 text-center">
+          <div className="mb-8 text-center sm:mb-10">
             <p className="font-mono text-xs uppercase tracking-[0.35em] text-[#D97757]">
               DEVELOPER WORKSPACE
             </p>
 
-            <h2 className="mt-4 font-serif text-4xl font-semibold tracking-tight text-[#262624] dark:text-[#FAF9F6] md:text-5xl">
+            <h2 className="mt-3 font-serif text-4xl font-semibold tracking-tight text-[#262624] dark:text-[#FAF9F6] md:text-5xl">
               About Me
             </h2>
 
-            <p className="mx-auto mt-6 max-w-3xl text-lg leading-8 text-[#68635C] dark:text-[#A39D94]">
+            <p className="mx-auto mt-3 max-w-3xl text-lg leading-7 text-[#68635C] dark:text-[#A39D94]">
               Navigate through my developer profile using terminal commands.
             </p>
           </div>

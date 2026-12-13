@@ -35,20 +35,20 @@ export function ContactLayout({
           max-w-7xl
 
           px-4
-          py-16
+          py-8
 
           sm:px-6
-          md:py-20
+          md:py-10
 
           lg:px-8
-          lg:py-24
+          lg:py-12
 
-          xl:py-28
+          xl:py-14
         "
       >
         {/* Header */}
 
-        <ContactHeader className="mb-12 lg:mb-16" />
+        <ContactHeader className="mb-8 lg:mb-10" />
 
         {/* Responsive Layouts */}
 

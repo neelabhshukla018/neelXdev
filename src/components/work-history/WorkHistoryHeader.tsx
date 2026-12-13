@@ -10,7 +10,7 @@ export function WorkHistoryHeader() {
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.3 }}
       transition={{ duration: 0.55, ease: "easeOut" }}
-      className="mx-auto mb-16 max-w-3xl text-center"
+      className="mx-auto mb-8 max-w-3xl text-center sm:mb-10"
     >
       {/* Eyebrow Pill */}
       <motion.div
@@ -45,7 +45,7 @@ export function WorkHistoryHeader() {
       {/* Main Heading */}
       <h2
         className="
-          mt-6
+          mt-4
           font-serif
           text-4xl
           font-semibold
@@ -64,10 +64,10 @@ export function WorkHistoryHeader() {
       <p
         className="
           mx-auto
-          mt-5
+          mt-3
           max-w-2xl
           text-base
-          leading-8
+          leading-7
           text-[#68635C]
           dark:text-[#A39D94]
           sm:text-lg

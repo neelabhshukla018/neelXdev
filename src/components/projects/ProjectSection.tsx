@@ -14,9 +14,9 @@ export function ProjectSection() {
           relative
           w-full
           overflow-hidden
-          py-24
-          sm:py-28
-          lg:py-32
+          py-10
+          sm:py-12
+          lg:py-14
         "
       >
         {/* Subtle Warm Background Depth */}
@@ -65,7 +65,7 @@ export function ProjectSection() {
             transition={{
               duration: 0.6,
             }}
-            className="mb-14 text-center"
+            className="mb-8 text-center sm:mb-10"
           >
             <span
               className="
@@ -91,7 +91,7 @@ export function ProjectSection() {
 
             <h2
               className="
-                mt-6
+                mt-4
                 font-serif
                 text-4xl
                 font-semibold
@@ -108,10 +108,10 @@ export function ProjectSection() {
             <p
               className="
                 mx-auto
-                mt-5
+                mt-3
                 max-w-3xl
                 text-base
-                leading-8
+                leading-7
                 text-[#68635C]
                 dark:text-[#A39D94]
                 sm:text-lg
