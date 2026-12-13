@@ -1,4 +1,5 @@
 export type CertificateFrameStyle = "charcoal" | "walnut";
+export type CertificateAspectRatio = "landscape" | "poster";
 
 export interface CertificateItem {
   /** Unique identifier for the certificate frame */
@@ -25,6 +26,8 @@ export interface CertificateItem {
   verificationUrl?: string;
   /** Physical frame finish: "charcoal" or "walnut" */
   frameStyle?: CertificateFrameStyle;
+  /** Frame proportion: "landscape" (7:5, default) or "poster" (935:1024) */
+  aspectRatio?: CertificateAspectRatio;
   /** Marks clearly labeled sample slots before real certificates are added */
   isPlaceholder?: boolean;
 }
@@ -70,6 +73,16 @@ export function hasCertificateMedia(cert: CertificateItem): boolean {
  *   frameStyle: "charcoal",
  * }
  */
+export const featuredAchievement: CertificateItem = {
+  id: "gssoc-2026-top-50-rank-31",
+  title: "Top 50 Contributors · Rank 31",
+  issuer: "GSSoC × Smartly AI Agents Track",
+  image: "/certificates/Gssoc_top50.jpg",
+  issueDate: "2026",
+  frameStyle: "charcoal",
+  aspectRatio: "poster",
+};
+
 export const certificates: CertificateItem[] = [
   {
     id: "gssoc-2026-participation",

@@ -100,15 +100,15 @@ function CertificateModalViewport({
         {/* Warm Ivory Museum Mat */}
         <div className="bg-[#F4EFE4] p-3.5 sm:p-5 lg:p-6">
           <div className="bg-[#DDD4C5] p-[1.5px]">
-            {/* Full Landscape Certificate Viewport */}
+            {/* Certificate Viewport */}
             <div
-              className="
+              className={`
                 relative
-                aspect-[7/5]
+                ${certificate.aspectRatio === "poster" ? "aspect-[935/1024]" : "aspect-[7/5]"}
                 w-full
                 overflow-hidden
                 bg-[#FAF9F6]
-              "
+              `}
               style={{
                 boxShadow: "inset 0 2px 10px rgba(38, 38, 36, 0.2)",
               }}
@@ -442,7 +442,11 @@ export function CertificateModal({
                   stiffness: 260,
                   damping: 26,
                 }}
-                className="w-full max-w-[min(56rem,calc((100dvh-15rem)*1.32))]"
+                className={
+                  activeCertificate.aspectRatio === "poster"
+                    ? "w-full max-w-[min(34rem,calc((100dvh-15rem)*0.86))]"
+                    : "w-full max-w-[min(56rem,calc((100dvh-15rem)*1.32))]"
+                }
               >
                 <CertificateModalViewport
                   key={activeCertificate.id}

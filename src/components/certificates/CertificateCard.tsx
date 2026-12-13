@@ -119,9 +119,10 @@ export function CertificateCard({
 
   const frameStyle = certificate.frameStyle ?? (index % 2 === 0 ? "charcoal" : "walnut");
   const isWalnut = frameStyle === "walnut";
+  const isPoster = certificate.aspectRatio === "poster";
   const imageSizes =
     desktopColumns === 1
-      ? "(max-width: 767px) 92vw, 768px"
+      ? "(max-width: 767px) 92vw, (max-width: 1023px) 540px, 54vw"
       : desktopColumns === 2
         ? "(max-width: 767px) 92vw, 46vw"
         : "(max-width: 767px) 92vw, (max-width: 1023px) 46vw, 31vw";
@@ -292,15 +293,15 @@ export function CertificateCard({
                       p-[1.5px]
                     "
                   >
-                    {/* Landscape Certificate Artwork Viewport */}
+                    {/* Certificate Artwork Viewport */}
                     <div
-                      className="
+                      className={`
                         relative
-                        aspect-[7/5]
+                        ${isPoster ? "aspect-[935/1024]" : "aspect-[7/5]"}
                         w-full
                         overflow-hidden
                         bg-[#FAF9F6]
-                      "
+                      `}
                       style={{
                         boxShadow:
                           "inset 0 2px 7px rgba(38, 38, 36, 0.2), inset 0 0 0 1px rgba(38, 38, 36, 0.07)",

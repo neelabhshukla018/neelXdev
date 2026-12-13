@@ -4,7 +4,7 @@ import { useCallback, useRef, useState } from "react";
 import { motion, useReducedMotion } from "framer-motion";
 import { Frame } from "lucide-react";
 
-import { certificates } from "@/data/certificates";
+import { certificates, featuredAchievement } from "@/data/certificates";
 import { CertificateCard } from "./CertificateCard";
 import { CertificateModal } from "./CertificateModal";
 
@@ -25,14 +25,17 @@ export function CertificateWallSection() {
     setSelectedIndex(null);
   }, []);
 
-  const totalDisplayed = certificates.length;
-  const desktopColumns: 1 | 2 | 3 =
-    totalDisplayed === 1 ? 1 : totalDisplayed === 2 ? 2 : 3;
+  const modalItems = [featuredAchievement, ...certificates];
+  const stackedCertificates = certificates.slice(0, 2);
+  const additionalCertificates = certificates.slice(2);
+  const additionalCount = additionalCertificates.length;
+  const additionalColumns: 1 | 2 | 3 =
+    additionalCount === 1 ? 1 : additionalCount === 2 ? 2 : 3;
 
-  const gridClassName =
-    desktopColumns === 1
+  const additionalGridClassName =
+    additionalColumns === 1
       ? "mx-auto grid max-w-3xl grid-cols-1 gap-10"
-      : desktopColumns === 2
+      : additionalColumns === 2
         ? "grid grid-cols-1 gap-x-8 gap-y-12 md:grid-cols-2 md:gap-x-10 md:gap-y-14 lg:gap-x-12 xl:gap-x-16"
         : "grid grid-cols-1 gap-x-8 gap-y-12 md:grid-cols-2 md:gap-x-9 md:gap-y-14 lg:grid-cols-3 lg:gap-x-10 lg:gap-y-16 xl:gap-x-12";
 
@@ -155,23 +158,79 @@ export function CertificateWallSection() {
             "
           />
 
-          <div className={gridClassName}>
-            {certificates.map((certificate, index) => (
+          {/* Featured Open Source Contribution Achievements Heading */}
+          <div className="mx-auto mb-10 max-w-2xl text-center sm:mb-12">
+            <h3 className="font-serif text-2xl font-semibold tracking-tight text-[#262624] sm:text-3xl dark:text-[#FAF9F6]">
+              GSSoC &apos;26 &amp; Open Source Contribution{" "}
+              <span className="italic text-[#D97757]">Achievements</span>
+            </h3>
+            <p className="mt-2.5 text-sm text-[#827D75] sm:text-base dark:text-[#A39D94]">
+              Ranked #31 among 5,000+ participants in the GirlScript Summer of
+              Code × Smartly AI Agents Track 2026.
+            </p>
+          </div>
+
+          {/* Left: Top 50 Rank 31 Spotlight Frame | Right: Two Stacked Certificates */}
+          <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-[1.16fr_0.84fr] lg:gap-12 xl:gap-14">
+            <div className="mx-auto w-full max-w-[540px] lg:max-w-none">
               <CertificateCard
-                key={certificate.id}
-                certificate={certificate}
-                index={index}
-                desktopColumns={desktopColumns}
+                certificate={featuredAchievement}
+                index={0}
+                desktopColumns={1}
                 onSelect={handleSelectCertificate}
               />
-            ))}
+            </div>
+
+            <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-1 lg:gap-8 xl:gap-10">
+              {stackedCertificates.map((certificate, index) => (
+                <CertificateCard
+                  key={certificate.id}
+                  certificate={certificate}
+                  index={index + 1}
+                  desktopColumns={2}
+                  onSelect={handleSelectCertificate}
+                />
+              ))}
+            </div>
           </div>
+
+          {/* Additional Certificates Row(s) if more than 2 are added later */}
+          {additionalCertificates.length > 0 && (
+            <>
+              <div
+                aria-hidden="true"
+                className="
+                  mx-auto
+                  my-12
+                  h-px
+                  w-full
+                  bg-gradient-to-r
+                  from-transparent
+                  via-[#E5E0D8]
+                  to-transparent
+                  sm:my-14
+                  dark:via-[#FAF9F6]/14
+                "
+              />
+              <div className={additionalGridClassName}>
+                {additionalCertificates.map((certificate, index) => (
+                  <CertificateCard
+                    key={certificate.id}
+                    certificate={certificate}
+                    index={index + 3}
+                    desktopColumns={additionalColumns}
+                    onSelect={handleSelectCertificate}
+                  />
+                ))}
+              </div>
+            </>
+          )}
         </div>
       </div>
 
       {/* Cinematic Landscape Preview Modal */}
       <CertificateModal
-        certificates={certificates}
+        certificates={modalItems}
         activeIndex={selectedIndex}
         onClose={handleCloseModal}
         onNavigate={setSelectedIndex}
