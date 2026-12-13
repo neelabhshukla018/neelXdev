@@ -387,20 +387,11 @@ export function CertificateCard({
         </button>
       </div>
 
-      {/* Minimal Museum Exhibition Wall Placard Below Frame */}
-      <div className="mt-4 px-1">
-        <h3 className="font-serif text-base font-medium leading-snug tracking-tight text-[#262624] sm:text-lg dark:text-[#FAF9F6]">
+      {/* Centered Museum Exhibition Caption Below Frame */}
+      <div className="mt-4 px-2 text-center">
+        <h3 className="font-serif text-base font-medium italic leading-snug tracking-tight text-[#262624] sm:text-lg dark:text-[#FAF9F6]">
           {certificate.title}
         </h3>
-        <p className="mt-0.5 text-xs leading-relaxed text-[#827D75] sm:text-[13px] dark:text-[#A39D94]">
-          <span>{certificate.issuer}</span>
-          {certificate.issueDate ? (
-            <>
-              <span className="mx-1.5 text-[#D97757]">·</span>
-              <span>{certificate.issueDate}</span>
-            </>
-          ) : null}
-        </p>
       </div>
     </motion.article>
   );

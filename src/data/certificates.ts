@@ -73,7 +73,7 @@ export function hasCertificateMedia(cert: CertificateItem): boolean {
 export const certificates: CertificateItem[] = [
   {
     id: "gssoc-2026-participation",
-    title: "GirlScript Summer of Code 2026",
+    title: "GSSoC 2026 Certificate",
     issuer: "GirlScript Foundation",
     image: "/certificates/Gssoc_26.jpg",
     issueDate: "2026",
@@ -81,7 +81,7 @@ export const certificates: CertificateItem[] = [
   },
   {
     id: "gssoc-2026-smartly-ai-track",
-    title: "GSSoC 2026 AI Track",
+    title: "Smartly Labs Certificate",
     issuer: "Smartly & GS Labs (GirlScript Foundation)",
     image: "/certificates/Smartly_in.jpg",
     issueDate: "2026",
