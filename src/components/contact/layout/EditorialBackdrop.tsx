@@ -45,7 +45,7 @@ export function EditorialBackdrop() {
           sm:text-[11rem] lg:text-[15rem]
         "
       >
-        Dialogue
+        Neelabh
       </motion.div>
 
       {/* Subtle floating terracotta accent line */}
