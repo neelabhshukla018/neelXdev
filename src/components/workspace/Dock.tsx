@@ -1,62 +1,61 @@
 "use client";
 
 import {
-  FaChrome,
-  FaSpotify,
-  FaInstagram,
-  FaFacebook,
-  FaFilm,
-  FaGlobe,
-} from "react-icons/fa";
-
-import { FaXTwitter } from "react-icons/fa6";
-import { SiLeetcode } from "react-icons/si";
-import { RiBrushAiFill } from "react-icons/ri";
+  BlogsIcon,
+  CanvaIcon,
+  ChromeIcon,
+  FacebookIcon,
+  InstagramIcon,
+  LeetCodeIcon,
+  MoviesIcon,
+  SpotifyIcon,
+  XIcon,
+} from "./DockIcons";
 
 const desktopApps = [
   {
     name: "Instagram",
-    icon: FaInstagram,
+    icon: InstagramIcon,
     href: "https://www.instagram.com/arjun_dream_1845/",
   },
   {
     name: "Chrome",
-    icon: FaChrome,
+    icon: ChromeIcon,
     href: "https://www.google.com",
   },
   {
     name: "Blogs",
-    icon: FaGlobe,
+    icon: BlogsIcon,
     href: "https://despire-blogsmt.netlify.app/",
   },
   {
     name: "Canva",
-    icon: RiBrushAiFill,
+    icon: CanvaIcon,
     href: "https://www.canva.com/",
   },
   {
     name: "Spotify",
-    icon: FaSpotify,
+    icon: SpotifyIcon,
     href: "https://open.spotify.com/",
   },
   {
     name: "Movies",
-    icon: FaFilm,
+    icon: MoviesIcon,
     href: "https://new2.hdhub4u.cl/?utm=mn1",
   },
   {
     name: "LeetCode",
-    icon: SiLeetcode,
+    icon: LeetCodeIcon,
     href: "https://leetcode.com/u/neelabhshukla018/",
   },
   {
     name: "Twitter",
-    icon: FaXTwitter,
+    icon: XIcon,
     href: "https://x.com/Neelabh01845",
   },
   {
     name: "Facebook",
-    icon: FaFacebook,
+    icon: FacebookIcon,
     href: "https://www.facebook.com/profile.php?id=61575832483919",
   },
 ];
@@ -64,42 +63,42 @@ const desktopApps = [
 const mobileApps = [
   {
     name: "Instagram",
-    icon: FaInstagram,
+    icon: InstagramIcon,
     href: "https://www.instagram.com/arjun_dream_1845/",
   },
   {
     name: "Chrome",
-    icon: FaChrome,
+    icon: ChromeIcon,
     href: "https://www.google.com",
   },
   {
     name: "Blogs",
-    icon: FaGlobe,
+    icon: BlogsIcon,
     href: "https://despire-blogsmt.netlify.app/",
   },
   {
     name: "Spotify",
-    icon: FaSpotify,
+    icon: SpotifyIcon,
     href: "https://open.spotify.com/",
   },
   {
     name: "Movies",
-    icon: FaFilm,
+    icon: MoviesIcon,
     href: "https://new2.hdhub4u.cl/?utm=mn1",
   },
   {
     name: "LeetCode",
-    icon: SiLeetcode,
+    icon: LeetCodeIcon,
     href: "https://leetcode.com/u/neelabhshukla018/",
   },
   {
     name: "Twitter",
-    icon: FaXTwitter,
+    icon: XIcon,
     href: "https://x.com/Neelabh01845",
   },
   {
     name: "Facebook",
-    icon: FaFacebook,
+    icon: FacebookIcon,
     href: "https://www.facebook.com/profile.php?id=61575832483919",
   },
 ];
@@ -213,8 +212,8 @@ export default function Dock() {
                 "
               >
                 <Icon
-                  size={26}
-                  className="text-[#262624] transition-colors duration-300 group-hover:text-[#D97757] dark:text-[#FAF9F6] dark:group-hover:text-[#D97757]"
+                  size={28}
+                  className="transition-transform duration-300 group-hover:scale-105"
                 />
               </a>
 
@@ -325,8 +324,8 @@ export default function Dock() {
                 "
               >
                 <Icon
-                  size={22}
-                  className="text-[#262624] transition-colors group-hover:text-[#D97757] dark:text-[#FAF9F6] dark:group-hover:text-[#D97757]"
+                  size={24}
+                  className="transition-transform duration-300 group-hover:scale-105"
                 />
               </div>
 
